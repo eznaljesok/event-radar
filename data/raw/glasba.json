@@ -1,173 +1,155 @@
 [
   {
-    "kategorija": "glasba",
-    "naslov": "Hamo & Tribute 2 Love - 20 years",
-    "datum": "2026-09-12",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Rekviem v belem - umirajoči ledeniki",
-    "datum": "2026-09-12",
-    "ura": "20:00",
-    "prizorisce": "Kosovelova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "POPPY BY CVETLIČARNA",
-    "datum": "2026-09-12",
-    "ura": "22:00",
-    "prizorisce": "Cvetličarna",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.entrio.si/en/venue/ljubljana/cvetlicarna", "https://www.eventim.si/city/ljubljana-5738/venue/klub-cvetlicarna-92438/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "The Rumjacks",
-    "datum": "2026-09-12",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.songkick.com/venues/2206978-orto-bar"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Global Kryner",
-    "datum": "2026-09-13",
-    "ura": "20:00",
-    "prizorisce": "Linhartova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Iztok Kocen: Klik za Ljubezen - operna komedija",
-    "datum": "2026-09-13",
-    "ura": "19:30",
-    "prizorisce": "Štihova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Iztok Kocen: Klik za Ljubezen - operna komedija",
-    "datum": "2026-09-14",
-    "ura": "19:30",
-    "prizorisce": "Štihova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html"]
-  },
-  {
-    "kategorija": "glasba",
     "naslov": "Summer in Šiška 2026: NUHARA",
     "datum": "2026-09-16",
     "ura": "20:00",
     "prizorisce": "Kino Šiška",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "viri": ["https://www.kinosiska.si/en/dogodek/"],
+    "kategorija": "glasba"
   },
   {
-    "kategorija": "glasba",
-    "naslov": "AGELAST & DUBIOZA KOLEKTIV: MOJE DUBIOZE",
+    "naslov": "AGELAST & Dubioza Kolektiv: Moje Dubioze",
     "datum": "2026-09-17",
     "ura": "19:00",
     "prizorisce": "Kino Šiška",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "viri": ["https://www.kinosiska.si/en/dogodek/"],
+    "kategorija": "glasba"
   },
   {
-    "kategorija": "glasba",
     "naslov": "Kino Šiška 17. rojstni dan: Orchestre Tout Puissant Marcel Duchamp + Etceteral",
     "datum": "2026-09-17",
     "ura": "20:00",
     "prizorisce": "Kino Šiška",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "viri": ["https://www.kinosiska.si/en/dogodek/", "https://www.songkick.com/metro-areas/32259-slovenia-ljubljana/2026"],
+    "kategorija": "glasba"
   },
   {
-    "kategorija": "glasba",
-    "naslov": "Curbrigen, Bad Time",
-    "datum": "2026-09-17",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.orto-bar.com/en/dogodki/koncerti/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "SMS 1: Katarza (Slovenska filharmonija)",
-    "datum": "2026-09-17",
-    "ura": "19:30",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html", "https://filharmonija.si/en/concerts/program/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Batista Cadillac",
-    "datum": "2026-09-17",
-    "ura": "20:00",
-    "prizorisce": "Križanke",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.koncertnik.si/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "SMS 1: Katarza (Slovenska filharmonija)",
-    "datum": "2026-09-18",
-    "ura": "19:30",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html", "https://filharmonija.si/en/concerts/program/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "REMINISCENCE – Evanescence Tribute Band",
-    "datum": "2026-09-18",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.orto-bar.com/en/dogodki/koncerti/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "KonsX - Linija 6, Emona, Erida",
-    "datum": "2026-09-18",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.orto-bar.com/en/dogodki/koncerti/"]
-  },
-  {
-    "kategorija": "glasba",
-    "naslov": "Šiška Open x Summer in Šiška 2026: ĐOKO & Linija 6",
+    "naslov": "Šiška Open x Summer in Šiška 2026: Đoko & Linija 6",
     "datum": "2026-09-19",
     "ura": "20:00",
     "prizorisce": "Kino Šiška",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "viri": ["https://www.kinosiska.si/en/dogodek/"],
+    "kategorija": "glasba"
   },
   {
-    "kategorija": "glasba",
-    "naslov": "FLIRRT, na štiri oči",
-    "datum": "2026-09-19",
-    "ura": "20:00",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
+    "naslov": "Descartes A Kant, koncert",
+    "datum": "2026-09-17",
+    "ura": "21:00",
+    "prizorisce": "Klub Gromka, Metelkova",
     "kraj": "Ljubljana",
-    "viri": ["https://vstopnice.cd-cc.si/en/all.html"]
+    "viri": ["https://www.mojekarte.si/si/descartes-a-kant/vstopnice-1213384.html", "https://skuc.org/Descartes-a-Kant-koncert-2026"],
+    "kategorija": "glasba"
   },
   {
-    "kategorija": "glasba",
-    "naslov": "Tenside, Aurorawave, Sugar Spine",
-    "datum": "2026-09-19",
-    "ura": null,
+    "naslov": "Batista Cadillac, koncert (izid albuma II)",
+    "datum": "2026-09-17",
+    "ura": "20:00",
+    "prizorisce": "Križanke",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.koncertnik.si/dogodek/batista-cadillac/", "https://www.eventim.si/artist/batista-cadillac/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Plečnik & A-Cappella 2026: AVE Chamber Choir",
+    "datum": "2026-09-16",
+    "ura": "20:30",
+    "prizorisce": "NUK - Velika čitalnica",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/plecnik-and-a-cappella-2026-ave-chamber-choir-choir-conductor-ambroz-copi", "https://www.plecnikinacappella.si/en"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "KonsX: Linija 6, Emona, Erida",
+    "datum": "2026-09-18",
+    "ura": "19:30",
     "prizorisce": "Orto Bar",
     "kraj": "Ljubljana",
-    "viri": ["https://www.orto-bar.com/en/dogodki/koncerti/"]
+    "viri": ["https://www.orto-bar.com/en/dogodki/koncerti/konsx-linija-6emonaerida/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Evanescence Tribute Night",
+    "datum": "2026-09-18",
+    "ura": "20:00",
+    "prizorisce": "Orto Bar",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.orto-bar.com/en/category/koncerti/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Tenside, AuroraWave, Sugar Spine",
+    "datum": "2026-09-19",
+    "ura": "19:00",
+    "prizorisce": "Orto Bar",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.orto-bar.com/en/category/koncerti/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Žan Serčič, koncert",
+    "datum": "2026-09-18",
+    "ura": null,
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "viri": ["https://www.songkick.com/metro-areas/32259-slovenia-ljubljana/2026"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Mi2: NATUR(i), koncert",
+    "datum": "2026-09-19",
+    "ura": "20:30",
+    "prizorisce": "Letno gledališče Studenec",
+    "kraj": "Domžale",
+    "viri": ["https://stayhappening.com/e/mi2-naturi-dom%C5%BEale-19-9-2026-E2ISY4NFC8F"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Evropski teden mobilnosti: Godba Domžale (Zeleni dan)",
+    "datum": "2026-09-18",
+    "ura": "11:00",
+    "prizorisce": "Kolodvorska ulica",
+    "kraj": "Domžale",
+    "viri": ["https://domzalec.si/kultura/napovednik/evropski-teden-mobilnosti-v-domzalah-prinasa-zeleni-dan-glasbo-in-karavano-okusov/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Družabno, glasba, zabava",
+    "datum": "2026-09-20",
+    "ura": "18:00",
+    "prizorisce": "OŠ Antona Martina Slomška",
+    "kraj": "Vrhnika",
+    "viri": ["https://www.mojaobcina.si/vrhnika/dogodki/druzabni-dogodki/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Grosuplje v jeseni: Koncert pod zvezdami (Big Band Grosuplje & Rok Ferengja)",
+    "datum": "2026-09-18",
+    "ura": "19:00",
+    "prizorisce": "Prizorišče ob parkirni hiši, Taborska ulica",
+    "kraj": "Grosuplje",
+    "viri": ["https://grosuplje.si/objava/1155923", "https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Grosuplje v jeseni: Vlado Kreslin, Mali bogovi, Društvo mrtvih pesnikov",
+    "datum": "2026-09-19",
+    "ura": "19:00",
+    "prizorisce": "Center Grosuplje",
+    "kraj": "Grosuplje",
+    "viri": ["https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/"],
+    "kategorija": "glasba"
+  },
+  {
+    "naslov": "Grosuplje v jeseni: Nina Pušlar (predskupina Luka + band)",
+    "datum": "2026-09-20",
+    "ura": "19:30",
+    "prizorisce": "Center Grosuplje",
+    "kraj": "Grosuplje",
+    "viri": ["https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/"],
+    "kategorija": "glasba"
   }
 ]

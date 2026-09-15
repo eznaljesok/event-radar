@@ -1,200 +1,200 @@
 [
   {
+    "naslov": "Open Kitchen (Odprta kuhna)",
+    "datum": "2026-09-18",
+    "ura": "10:00-21:00",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
     "kategorija": "kultura",
-    "naslov": "ARTish – umetniška tržnica",
-    "datum": "2026-09-12",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events"]
+  },
+  {
+    "naslov": "ARTish - Exhibition Sales Art Festival",
+    "datum": "2026-09-19",
     "ura": "10:00-17:00",
     "prizorisce": "Gallusovo nabrežje",
     "kraj": "Ljubljana",
-    "viri": ["https://www.visitljubljana.com/sl/obiskovalci/prireditve"]
+    "kategorija": "kultura",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Gorenjski slavček (opera, A. Foerster)",
-    "datum": "2026-09-12",
-    "ura": "18:00",
-    "prizorisce": "SNG Opera in balet Ljubljana",
+    "naslov": "Nedeljski bolšji sejem (Sunday Flea Market)",
+    "datum": "2026-09-20",
+    "ura": "08:00-15:00",
+    "prizorisce": "Breg",
     "kraj": "Ljubljana",
-    "viri": ["https://opera.mojekarte.si/en/all.html"]
+    "kategorija": "kultura",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Iztok Kocen: Klik za ljubezen",
-    "datum": "2026-09-12",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
+    "naslov": "Nedeljski koncerti ljubljanskih pihalnih orkestrov",
+    "datum": "2026-09-20",
+    "ura": "11:00-12:00",
+    "prizorisce": "Novi trg / Breg",
     "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
+    "kategorija": "kultura",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
-    "datum": "2026-09-12",
-    "ura": "11:00 in 17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
+    "naslov": "Poljanska fest",
+    "datum": "2026-09-20",
+    "ura": "10:00-22:00",
+    "prizorisce": "Poljanska cesta",
     "kraj": "Ljubljana",
-    "viri": ["https://www.lgl.si/si/predstave/vse-predstave"]
+    "kategorija": "kultura",
+    "viri": ["https://www.visitljubljana.com/en/visitors/events"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Hamo & Tribute 2 Love – 20 let",
-    "datum": "2026-09-12",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Global Kryner",
-    "datum": "2026-09-13",
-    "ura": "19:30",
-    "prizorisce": "Cankarjev dom, Gallusova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Iztok Kocen: Klik za ljubezen",
-    "datum": "2026-09-13",
-    "ura": "20:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Iztok Kocen: Klik za ljubezen",
-    "datum": "2026-09-14",
-    "ura": "19:30",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Neustrašna raziskovalka",
-    "datum": "2026-09-15",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
-    "datum": "2026-09-15",
-    "ura": "17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.lgl.si/si/predstave/vse-predstave"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Moški so z Marsa, ženske so z Venere 2",
-    "datum": "2026-09-15",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom Vrhnika",
-    "kraj": "Vrhnika",
-    "viri": ["https://www.napovednikdogodkov.si/venue/cankarjev-dom-vrhnika/"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Prof. Brian Cox: Emergence",
-    "datum": "2026-09-16",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Gallusova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
-    "datum": "2026-09-16",
-    "ura": "17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.lgl.si/si/predstave/vse-predstave"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Summer in Šiška 2026: NUHARA",
-    "datum": "2026-09-16",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Na Luno!",
-    "datum": "2026-09-17",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.cd-cc.si/en/monthly-events-calendar"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Agelast & Dubioza kolektiv: Moje dubioze",
-    "datum": "2026-09-17",
-    "ura": "19:00",
-    "prizorisce": "Kino Šiška",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Kino Šiška 17. rojstni dan: Orchestre Tout Puissant Marcel Duchamp + Etceteral",
-    "datum": "2026-09-17",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Žan Serčič – koncert (Na ulicah srca, turneja 2026)",
-    "datum": "2026-09-18",
-    "ura": "20:00",
-    "prizorisce": "Poletno gledališče Studenec",
-    "kraj": "Domžale",
-    "viri": ["https://dogodki.kulturnik.si/?where=Dom%C5%BEale"]
-  },
-  {
-    "kategorija": "kultura",
-    "naslov": "Lutkovna predstava (Grajsko gledališče)",
+    "naslov": "Candlelight: A Tribute to Queen",
     "datum": "2026-09-19",
-    "ura": "11:00",
-    "prizorisce": "Ljubljanski grad, Grajsko gledališče",
+    "ura": "18:30",
+    "prizorisce": "Ljubljanski grad",
     "kraj": "Ljubljana",
-    "viri": ["https://shop.ljubljanskigrad.si/si/skupina/3103/predstave.html", "https://dogodki.kulturnik.si/?where=Ljubljanski+grad"]
+    "kategorija": "kultura",
+    "viri": ["https://feverup.com/en/ljubljana-slovenija/candlelight"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Mi2 – koncert",
+    "naslov": "Candlelight: Michael Jackson Tribute",
     "datum": "2026-09-19",
     "ura": "20:30",
-    "prizorisce": "Poletno gledališče Studenec",
-    "kraj": "Domžale",
-    "viri": ["https://dogodki.kulturnik.si/?where=Dom%C5%BEale"]
+    "prizorisce": "Ljubljanski grad",
+    "kraj": "Ljubljana",
+    "kategorija": "kultura",
+    "viri": ["https://feverup.com/en/ljubljana-slovenija/candlelight"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Šiška Open 2026",
-    "datum": "2026-09-19",
-    "ura": "10:00",
-    "prizorisce": "Kino Šiška",
+    "naslov": "Borut Krajnc - razstava (odprtje)",
+    "datum": "2026-09-17",
+    "ura": "n/a",
+    "prizorisce": "Mestna galerija Ljubljana",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "kategorija": "kultura",
+    "viri": ["https://mgml.si/sl/mestna-galerija/", "https://mgml.si/en/city-art-gallery/"]
   },
   {
-    "kategorija": "kultura",
-    "naslov": "Šiška Open x Summer in Šiška: Đoko & Linija 6",
-    "datum": "2026-09-19",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
+    "naslov": "Kolesarska delavnica (Evropski teden mobilnosti)",
+    "datum": "2026-09-16",
+    "ura": "12:00-18:00",
+    "prizorisce": "pred Hišo EU",
     "kraj": "Ljubljana",
-    "viri": ["https://www.kinosiska.si/en/dogodek/"]
+    "kategorija": "kultura",
+    "viri": ["https://slovenia.representation.ec.europa.eu/novice-dogodki/dogodki/napovednik-dogodkov-2026-09-14_sl"]
+  },
+  {
+    "naslov": "Javno vodstvo po razstavah (Dušan Letnar, Umetnost na razglednici)",
+    "datum": "2026-09-18",
+    "ura": "19:00-20:00",
+    "prizorisce": "Galerija Miha Maleš",
+    "kraj": "Kamnik",
+    "kategorija": "kultura",
+    "viri": ["https://www.muzej-kamnik-on.net/dogodki/koledar-dogodkov-september-2026/"]
+  },
+  {
+    "naslov": "Zeliščarski pripravki - delavnica",
+    "datum": "2026-09-17",
+    "ura": "17:00-20:00",
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "kategorija": "kultura",
+    "viri": ["https://www.domkulture.org/sl/koledar-prireditev/"]
+  },
+  {
+    "naslov": "Oto Pestner & band - koncert",
+    "datum": "2026-09-17",
+    "ura": "19:00-20:30",
+    "prizorisce": "Golf Resort Arboretum",
+    "kraj": "Kamnik",
+    "kategorija": "kultura",
+    "viri": ["https://www.domkulture.org/sl/koledar-prireditev/"]
+  },
+  {
+    "naslov": "Tkanje sedežev za Thonetov stol - delavnica",
+    "datum": "2026-09-19",
+    "ura": "10:00-14:00",
+    "prizorisce": "Medobčinski muzej Kamnik",
+    "kraj": "Kamnik",
+    "kategorija": "kultura",
+    "viri": ["https://www.domkulture.org/sl/koledar-prireditev/"]
+  },
+  {
+    "naslov": "Praznik drobnice",
+    "datum": "2026-09-19",
+    "ura": "10:00-17:00",
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "kategorija": "kultura",
+    "viri": ["https://www.domkulture.org/sl/koledar-prireditev/"]
+  },
+  {
+    "naslov": "Kino Vrhnika - filmska predstava",
+    "datum": "2026-09-19",
+    "ura": "18:00, 20:00",
+    "prizorisce": "Kino Vrhnika",
+    "kraj": "Vrhnika",
+    "kategorija": "kultura",
+    "viri": ["https://kino-vrhnika.si/"]
+  },
+  {
+    "naslov": "Kino Vrhnika - filmska predstava",
+    "datum": "2026-09-20",
+    "ura": "18:00, 20:00",
+    "prizorisce": "Kino Vrhnika",
+    "kraj": "Vrhnika",
+    "kategorija": "kultura",
+    "viri": ["https://kino-vrhnika.si/"]
+  },
+  {
+    "naslov": "Dogodek v Kulturnem domu Medvode",
+    "datum": "2026-09-16",
+    "ura": "19:30",
+    "prizorisce": "Kulturni dom Medvode",
+    "kraj": "Medvode",
+    "kategorija": "kultura",
+    "viri": ["https://dogodki.kulturnik.si/?where=Kulturni+dom+Medvode"]
+  },
+  {
+    "naslov": "Dogodek v Kulturnem domu Medvode",
+    "datum": "2026-09-20",
+    "ura": "18:00",
+    "prizorisce": "Kulturni dom Medvode",
+    "kraj": "Medvode",
+    "kategorija": "kultura",
+    "viri": ["https://dogodki.kulturnik.si/?where=Kulturni+dom+Medvode"]
+  },
+  {
+    "naslov": "Koncert pod zvezdami: Big Band Grosuplje in Rok Ferengja",
+    "datum": "2026-09-18",
+    "ura": "19:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
+    "kategorija": "kultura",
+    "viri": ["https://www.grosuplje.si/objava/1339976"]
+  },
+  {
+    "naslov": "Mesto na ulici (Grosuplje v jeseni)",
+    "datum": "2026-09-19",
+    "ura": "09:00-13:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
+    "kategorija": "kultura",
+    "viri": ["https://www.grosuplje.si/objava/1339976", "https://www.zazdravje.net/event/festival-grosuplje-v-jeseni-mesto-na-ulici/"]
+  },
+  {
+    "naslov": "2. Glasbeni sejem Grosuplje",
+    "datum": "2026-09-19",
+    "ura": "09:00-14:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
+    "kategorija": "kultura",
+    "viri": ["https://www.grosuplje.si/objava/1339976"]
+  },
+  {
+    "naslov": "Koncertni večer: Društvo mrtvih pesnikov, Vlado Kreslin, Mali bogovi",
+    "datum": "2026-09-19",
+    "ura": "19:00-23:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
+    "kategorija": "kultura",
+    "viri": ["https://www.grosuplje.si/objava/1339976"]
   }
 ]

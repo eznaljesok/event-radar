@@ -1,231 +1,15 @@
 [
   {
-    "id": "6ae76655b8bb3647e11e1234185625bf88e7239c",
+    "id": "37c704f135ca609b29312e331867b47faf3e79bf",
     "kategorija": "glasba",
-    "naslov": "Hamo & Tribute 2 Love - 20 years",
-    "datum": "2026-09-12",
-    "ura": "20:00",
-    "prizorisce": "Kino Šiška",
+    "naslov": "Plečnik & A-Cappella 2026: AVE Chamber Choir",
+    "datum": "2026-09-16",
+    "ura": "20:30",
+    "prizorisce": "NUK - Velika čitalnica",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.kinosiska.si/en/dogodek/"
-    ]
-  },
-  {
-    "id": "a0622131ed5171a379d7dced9c5bacba67c512e0",
-    "kategorija": "glasba",
-    "naslov": "POPPY BY CVETLIČARNA",
-    "datum": "2026-09-12",
-    "ura": "22:00",
-    "prizorisce": "Cvetličarna",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.entrio.si/en/venue/ljubljana/cvetlicarna",
-      "https://www.eventim.si/city/ljubljana-5738/venue/klub-cvetlicarna-92438/"
-    ]
-  },
-  {
-    "id": "c6491d46b0d4be9a5f119eab94208917a2a6b930",
-    "kategorija": "glasba",
-    "naslov": "Rekviem v belem - umirajoči ledeniki",
-    "datum": "2026-09-12",
-    "ura": "20:00",
-    "prizorisce": "Kosovelova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "181cf2619bd1e34100626a37b38fe2e28042c2f2",
-    "kategorija": "glasba",
-    "naslov": "The Rumjacks",
-    "datum": "2026-09-12",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.songkick.com/venues/2206978-orto-bar"
-    ]
-  },
-  {
-    "id": "c7fa62135ae0dbd0b47a4f57f20a0b97dee6b440",
-    "kategorija": "kultura",
-    "naslov": "ARTish – umetniška tržnica",
-    "datum": "2026-09-12",
-    "ura": "10:00-17:00",
-    "prizorisce": "Gallusovo nabrežje",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve"
-    ]
-  },
-  {
-    "id": "8ddb3b6f5d071e5af8b1f0a172e9bdae742f3522",
-    "kategorija": "kultura",
-    "naslov": "Gorenjski slavček (opera, A. Foerster)",
-    "datum": "2026-09-12",
-    "ura": "18:00",
-    "prizorisce": "SNG Opera in balet Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://opera.mojekarte.si/en/all.html"
-    ]
-  },
-  {
-    "id": "e92199ed36707b3e85ab55be4df9eca4042f0562",
-    "kategorija": "kultura",
-    "naslov": "Iztok Kocen: Klik za ljubezen",
-    "datum": "2026-09-12",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.cd-cc.si/en/monthly-events-calendar"
-    ]
-  },
-  {
-    "id": "ffed6264d4e7317931e55f31bf09cfc7c9d4e9f5",
-    "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
-    "datum": "2026-09-12",
-    "ura": "11:00 in 17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.lgl.si/si/predstave/vse-predstave"
-    ]
-  },
-  {
-    "id": "eaf199db23ebf6dbd98d4387940556e5d61fb9d0",
-    "kategorija": "sport",
-    "naslov": "NK Bravo : NK Celje (Prva liga Telemach, 9. krog)",
-    "datum": "2026-09-12",
-    "ura": "20:15",
-    "prizorisce": "Stadion Stožice",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://planetnogomet.si/novice/ticklio-9-26-27-bravo-celje-stozice/",
-      "https://www.nzs.si/novica/Pred_tekmo_Bravo_-_Celje?id=62690&id_landing=&id_objekta=3",
-      "https://www.sport-ljubljana.si/nk-bravo-nk-celje-prva-slovenska-nogometna-liga/"
-    ]
-  },
-  {
-    "id": "bb602567d02e4c5c9d66e7b7aab8bb9044f5f034",
-    "kategorija": "sport",
-    "naslov": "Nočni tek Ljubljanica 2026",
-    "datum": "2026-09-12",
-    "ura": "večer (ni natančnega podatka)",
-    "prizorisce": "Stritarjeva ulica, center Ljubljane",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/program/",
-      "https://ljubljanica.net/trail-ljubljana/",
-      "https://trail-ljubljana.eu/en/home-2/",
-      "https://www.24ur.com/novice/slovenija/sportni-vikend-ljubljanica-2026-bo-med-11-in-13-septembrom-v-sredisce-ljubljane-pripeljal-nocni-tek-trail-pohodnistvo-kolesarjenje-in-pestro-druzinsko-sportno-dogajanje.html",
-      "https://ljubljanica.net/nocni-tek-ljubljanica/",
-      "https://ljubljanica.net/bike-festival-ljubljana/"
-    ]
-  },
-  {
-    "id": "381ac1e3427e0b1d3e9fc34b5100fddadeca06a0",
-    "kategorija": "glasba",
-    "naslov": "Global Kryner",
-    "datum": "2026-09-13",
-    "ura": "20:00",
-    "prizorisce": "Linhartova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html",
-      "https://www.cd-cc.si/en/monthly-events-calendar"
-    ]
-  },
-  {
-    "id": "df381a9e1b2643553c8d53acb51ddd05053ef426",
-    "kategorija": "glasba",
-    "naslov": "Iztok Kocen: Klik za Ljubezen - operna komedija",
-    "datum": "2026-09-13",
-    "ura": "19:30",
-    "prizorisce": "Štihova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html",
-      "https://www.cd-cc.si/en/monthly-events-calendar"
-    ]
-  },
-  {
-    "id": "ba58f2c721e36e47bc07958bd3fa569a9e663b5f",
-    "kategorija": "sport",
-    "naslov": "Otroški teki Povodnega moža (Športni vikend Ljubljanica)",
-    "datum": "2026-09-13",
-    "ura": "ni natančnega podatka",
-    "prizorisce": "center Ljubljane",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/otroski-teki-povodnega-moza/",
-      "https://ljubljanica.net/program/"
-    ]
-  },
-  {
-    "id": "e8a043e47f78694b7aaf8ebabca62c3fba1f2d8b",
-    "kategorija": "sport",
-    "naslov": "Skupinski tek NLB Ljubljanskega maratona",
-    "datum": "2026-09-13",
-    "ura": "ni natančnega podatka",
-    "prizorisce": "Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.timingljubljana.si/Koledar.aspx",
-      "https://ljubljanskimaraton.si/"
-    ]
-  },
-  {
-    "id": "63610465eeda36927d15ccd0c5914d096c1fbd2b",
-    "kategorija": "glasba",
-    "naslov": "Iztok Kocen: Klik za Ljubezen - operna komedija",
-    "datum": "2026-09-14",
-    "ura": "19:30",
-    "prizorisce": "Štihova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html",
-      "https://www.cd-cc.si/en/monthly-events-calendar"
-    ]
-  },
-  {
-    "id": "a2564b941e247aaa98be22c802f037c67a363533",
-    "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
-    "datum": "2026-09-15",
-    "ura": "17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.lgl.si/si/predstave/vse-predstave"
-    ]
-  },
-  {
-    "id": "a2b127f0370545dcff2419e6a7c5f724ebbd2083",
-    "kategorija": "kultura",
-    "naslov": "Moški so z Marsa, ženske so z Venere 2",
-    "datum": "2026-09-15",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom Vrhnika",
-    "kraj": "Vrhnika",
-    "viri": [
-      "https://www.napovednikdogodkov.si/venue/cankarjev-dom-vrhnika/"
-    ]
-  },
-  {
-    "id": "7fa046d46304e89a0037af8b91b28189cd2fe0bc",
-    "kategorija": "kultura",
-    "naslov": "Neustrašna raziskovalka",
-    "datum": "2026-09-15",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.cd-cc.si/en/monthly-events-calendar"
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/plecnik-and-a-cappella-2026-ave-chamber-choir-choir-conductor-ambroz-copi",
+      "https://www.plecnikinacappella.si/en"
     ]
   },
   {
@@ -241,33 +25,33 @@
     ]
   },
   {
-    "id": "a52988632fcd93882dca54569ff7768712534b90",
+    "id": "339befe5aafd299603c5faefd1ae98a1597f50c2",
     "kategorija": "kultura",
-    "naslov": "Mala čarovnica (lutkovna predstava)",
+    "naslov": "Dogodek v Kulturnem domu Medvode",
     "datum": "2026-09-16",
-    "ura": "17:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana",
-    "kraj": "Ljubljana",
+    "ura": "19:30",
+    "prizorisce": "Kulturni dom Medvode",
+    "kraj": "Medvode",
     "viri": [
-      "https://www.lgl.si/si/predstave/vse-predstave"
+      "https://dogodki.kulturnik.si/?where=Kulturni+dom+Medvode"
     ]
   },
   {
-    "id": "45b238dc89d46281005659645545f005424c71d7",
+    "id": "72a579c40e1529cd44778839b714771919c883ee",
     "kategorija": "kultura",
-    "naslov": "Prof. Brian Cox: Emergence",
+    "naslov": "Kolesarska delavnica (Evropski teden mobilnosti)",
     "datum": "2026-09-16",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "ura": "12:00-18:00",
+    "prizorisce": "pred Hišo EU",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.cd-cc.si/en/monthly-events-calendar"
+      "https://slovenia.representation.ec.europa.eu/novice-dogodki/dogodki/napovednik-dogodkov-2026-09-14_sl"
     ]
   },
   {
-    "id": "96c965c8fd44e82fa52e2d4971d1563b14f955d4",
+    "id": "db10fe01d19dc895181b15b4f326e9d672a5a79a",
     "kategorija": "glasba",
-    "naslov": "AGELAST & DUBIOZA KOLEKTIV: MOJE DUBIOZE",
+    "naslov": "AGELAST & Dubioza Kolektiv: Moje Dubioze",
     "datum": "2026-09-17",
     "ura": "19:00",
     "prizorisce": "Kino Šiška",
@@ -277,27 +61,29 @@
     ]
   },
   {
-    "id": "46f4579d384eb124c1b4a78d065ce0560c118796",
+    "id": "97fd1ea25a669da15c18012f8a0813699fbaac06",
     "kategorija": "glasba",
-    "naslov": "Batista Cadillac",
+    "naslov": "Batista Cadillac, koncert (izid albuma II)",
     "datum": "2026-09-17",
     "ura": "20:00",
     "prizorisce": "Križanke",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.koncertnik.si/"
+      "https://www.koncertnik.si/dogodek/batista-cadillac/",
+      "https://www.eventim.si/artist/batista-cadillac/"
     ]
   },
   {
-    "id": "5659f9a2a9111ad83b6a645f8082ed72a9a7c740",
+    "id": "96c7902033530506408956298748b1e2167ca36a",
     "kategorija": "glasba",
-    "naslov": "Curbrigen, Bad Time",
+    "naslov": "Descartes A Kant, koncert",
     "datum": "2026-09-17",
-    "ura": null,
-    "prizorisce": "Orto Bar",
+    "ura": "21:00",
+    "prizorisce": "Klub Gromka, Metelkova",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.orto-bar.com/en/dogodki/koncerti/"
+      "https://www.mojekarte.si/si/descartes-a-kant/vstopnice-1213384.html",
+      "https://skuc.org/Descartes-a-Kant-koncert-2026"
     ]
   },
   {
@@ -309,87 +95,150 @@
     "prizorisce": "Kino Šiška",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.kinosiska.si/en/dogodek/"
+      "https://www.kinosiska.si/en/dogodek/",
+      "https://www.songkick.com/metro-areas/32259-slovenia-ljubljana/2026"
     ]
   },
   {
-    "id": "802713dc4ea3ad75c14e74a3d733e124afb12475",
-    "kategorija": "glasba",
-    "naslov": "SMS 1: Katarza (Slovenska filharmonija)",
-    "datum": "2026-09-17",
-    "ura": "19:30",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html",
-      "https://filharmonija.si/en/concerts/program/"
-    ]
-  },
-  {
-    "id": "68e24ad207da03595961cb407bb30975b7b59cb7",
+    "id": "1f7574b4e08c03446bd22d1dd53b16c3c68a5603",
     "kategorija": "kultura",
-    "naslov": "Na Luno!",
+    "naslov": "Borut Krajnc - razstava (odprtje)",
     "datum": "2026-09-17",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Štihova dvorana",
+    "ura": "n/a",
+    "prizorisce": "Mestna galerija Ljubljana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.cd-cc.si/en/monthly-events-calendar"
+      "https://mgml.si/sl/mestna-galerija/",
+      "https://mgml.si/en/city-art-gallery/"
     ]
   },
   {
-    "id": "27bd537462c66f5b60d22c56b9a5fdf3935a73db",
+    "id": "891a58cf9fea6b38861fad50a815b371e62bec14",
+    "kategorija": "kultura",
+    "naslov": "Oto Pestner & band - koncert",
+    "datum": "2026-09-17",
+    "ura": "19:00-20:30",
+    "prizorisce": "Golf Resort Arboretum",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev/"
+    ]
+  },
+  {
+    "id": "be919f642881e8b28322826dcd6be40ac7db5b82",
+    "kategorija": "kultura",
+    "naslov": "Zeliščarski pripravki - delavnica",
+    "datum": "2026-09-17",
+    "ura": "17:00-20:00",
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev/"
+    ]
+  },
+  {
+    "id": "cb8846f3987367a97fefbb364754b6311bf4da1a",
     "kategorija": "glasba",
-    "naslov": "KonsX - Linija 6, Emona, Erida",
+    "naslov": "Evanescence Tribute Night",
     "datum": "2026-09-18",
-    "ura": null,
+    "ura": "20:00",
     "prizorisce": "Orto Bar",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.orto-bar.com/en/dogodki/koncerti/"
+      "https://www.orto-bar.com/en/category/koncerti/"
     ]
   },
   {
-    "id": "0eaf6f269c9cb6d5af5160e9e90171602963e505",
+    "id": "0a7dd6430d8684ab479e854df07e3be151f03c07",
     "kategorija": "glasba",
-    "naslov": "REMINISCENCE – Evanescence Tribute Band",
+    "naslov": "Grosuplje v jeseni: Koncert pod zvezdami (Big Band Grosuplje & Rok Ferengja)",
     "datum": "2026-09-18",
-    "ura": null,
-    "prizorisce": "Orto Bar",
-    "kraj": "Ljubljana",
+    "ura": "19:00",
+    "prizorisce": "Prizorišče ob parkirni hiši, Taborska ulica",
+    "kraj": "Grosuplje",
     "viri": [
-      "https://www.orto-bar.com/en/dogodki/koncerti/"
+      "https://grosuplje.si/objava/1155923",
+      "https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/"
     ]
   },
   {
-    "id": "95ae40eae5938124a433fad1421dc75d47677f2d",
+    "id": "b6a63151602e0a82980d78d5bd4bab5a4473423b",
     "kategorija": "glasba",
-    "naslov": "SMS 1: Katarza (Slovenska filharmonija)",
+    "naslov": "KonsX: Linija 6, Emona, Erida",
     "datum": "2026-09-18",
     "ura": "19:30",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
+    "prizorisce": "Orto Bar",
     "kraj": "Ljubljana",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html",
-      "https://filharmonija.si/en/concerts/program/"
+      "https://www.orto-bar.com/en/dogodki/koncerti/konsx-linija-6emonaerida/"
     ]
   },
   {
-    "id": "4cdfe852c708735f1ff74e52f0f00e5b07dc1004",
+    "id": "b901a0d20122c79d7cbb7c2fd6932ffcb57fbef1",
     "kategorija": "glasba",
-    "naslov": "FLIRRT, na štiri oči",
+    "naslov": "Žan Serčič, koncert",
+    "datum": "2026-09-18",
+    "ura": null,
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.songkick.com/metro-areas/32259-slovenia-ljubljana/2026"
+    ]
+  },
+  {
+    "id": "70a4436681fc5cdfb003cb339395d3900a81d9d6",
+    "kategorija": "kultura",
+    "naslov": "Javno vodstvo po razstavah (Dušan Letnar, Umetnost na razglednici)",
+    "datum": "2026-09-18",
+    "ura": "19:00-20:00",
+    "prizorisce": "Galerija Miha Maleš",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.muzej-kamnik-on.net/dogodki/koledar-dogodkov-september-2026/"
+    ]
+  },
+  {
+    "id": "b4b8c1fea480f7f0a26174e7a57d0f48520ab5c5",
+    "kategorija": "kultura",
+    "naslov": "Koncert pod zvezdami: Big Band Grosuplje in Rok Ferengja",
+    "datum": "2026-09-18",
+    "ura": "19:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
+    "viri": [
+      "https://www.grosuplje.si/objava/1339976"
+    ]
+  },
+  {
+    "id": "dbe0b3890cacf2267ba602298dc86b7014bbb1ca",
+    "kategorija": "kultura",
+    "naslov": "Open Kitchen (Odprta kuhna)",
+    "datum": "2026-09-18",
+    "ura": "10:00-21:00",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events"
+    ]
+  },
+  {
+    "id": "ca09387050833a0b5ec6b7f600ad40e3528b920f",
+    "kategorija": "glasba",
+    "naslov": "Grosuplje v jeseni: Vlado Kreslin, Mali bogovi, Društvo mrtvih pesnikov",
     "datum": "2026-09-19",
-    "ura": "20:00",
-    "prizorisce": "Gallusova dvorana, Cankarjev dom",
-    "kraj": "Ljubljana",
+    "ura": "19:00",
+    "prizorisce": "Center Grosuplje",
+    "kraj": "Grosuplje",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/",
+      "https://www.grosuplje.si/objava/1339976",
+      "https://www.zazdravje.net/event/festival-grosuplje-v-jeseni-mesto-na-ulici/"
     ]
   },
   {
-    "id": "81d4d10d91da4a8449af15b49db5f93a68687c44",
+    "id": "ee6abda7f290fdcb57b7b6d642a30add4ffb3281",
     "kategorija": "glasba",
-    "naslov": "Šiška Open x Summer in Šiška 2026: ĐOKO & Linija 6",
+    "naslov": "Šiška Open x Summer in Šiška 2026: Đoko & Linija 6",
     "datum": "2026-09-19",
     "ura": "20:00",
     "prizorisce": "Kino Šiška",
@@ -399,40 +248,225 @@
     ]
   },
   {
-    "id": "2dcb708bd94341a56e066ba7913365a458285361",
+    "id": "ad692159370796a26a0ea4d87ae7cd34e69c6dc9",
     "kategorija": "glasba",
-    "naslov": "Tenside, Aurorawave, Sugar Spine",
+    "naslov": "Tenside, AuroraWave, Sugar Spine",
     "datum": "2026-09-19",
-    "ura": null,
+    "ura": "19:00",
     "prizorisce": "Orto Bar",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.orto-bar.com/en/dogodki/koncerti/"
+      "https://www.orto-bar.com/en/category/koncerti/"
     ]
   },
   {
-    "id": "2835fdae39416fb28cbd3fb4b6bf947c7d467330",
+    "id": "a959f4501a780eaa9ff834fdffd9fb83c6ddf4f7",
     "kategorija": "kultura",
-    "naslov": "Lutkovna predstava (Grajsko gledališče)",
+    "naslov": "2. Glasbeni sejem Grosuplje",
     "datum": "2026-09-19",
-    "ura": "11:00",
-    "prizorisce": "Ljubljanski grad, Grajsko gledališče",
-    "kraj": "Ljubljana",
+    "ura": "09:00-14:00",
+    "prizorisce": "center Grosuplje",
+    "kraj": "Grosuplje",
     "viri": [
-      "https://shop.ljubljanskigrad.si/si/skupina/3103/predstave.html",
-      "https://dogodki.kulturnik.si/?where=Ljubljanski+grad"
+      "https://www.grosuplje.si/objava/1339976"
     ]
   },
   {
-    "id": "418f12184ba4f857c07586b1c4a8605a2ac5a2e1",
-    "kategorija": "sport",
-    "naslov": "RK Krim Mercator : Team Esbjerg (EHF Liga prvakinj, 3. krog)",
+    "id": "c382f0f01b9857b0396f9e97122a4b8355a36ae5",
+    "kategorija": "kultura",
+    "naslov": "ARTish - Exhibition Sales Art Festival",
     "datum": "2026-09-19",
-    "ura": "18:00",
-    "prizorisce": "Hala Tivoli",
+    "ura": "10:00-17:00",
+    "prizorisce": "Gallusovo nabrežje",
     "kraj": "Ljubljana",
     "viri": [
-      "https://rkkrim.com/tekme/"
+      "https://www.visitljubljana.com/en/visitors/events"
+    ]
+  },
+  {
+    "id": "345f98e7ad2095d9c2eec32e06be1da398b319d0",
+    "kategorija": "kultura",
+    "naslov": "Candlelight: A Tribute to Queen",
+    "datum": "2026-09-19",
+    "ura": "18:30",
+    "prizorisce": "Ljubljanski grad",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://feverup.com/en/ljubljana-slovenija/candlelight"
+    ]
+  },
+  {
+    "id": "adda1f7aca55f68b1156136990e1da114a589e53",
+    "kategorija": "kultura",
+    "naslov": "Kino Vrhnika - filmska predstava",
+    "datum": "2026-09-19",
+    "ura": "18:00, 20:00",
+    "prizorisce": "Kino Vrhnika",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://kino-vrhnika.si/"
+    ]
+  },
+  {
+    "id": "b1335ae11bca1dcdaed3990ed733d36f3ea3bde1",
+    "kategorija": "kultura",
+    "naslov": "Praznik drobnice",
+    "datum": "2026-09-19",
+    "ura": "10:00-17:00",
+    "prizorisce": "Samostan Mekinje",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev/"
+    ]
+  },
+  {
+    "id": "c0a9db4eea818ed531ef9cea2db76a0f0949ad2d",
+    "kategorija": "kultura",
+    "naslov": "Tkanje sedežev za Thonetov stol - delavnica",
+    "datum": "2026-09-19",
+    "ura": "10:00-14:00",
+    "prizorisce": "Medobčinski muzej Kamnik",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev/"
+    ]
+  },
+  {
+    "id": "ff3e4034f1b30fabba984a544170ab9fd4d9a72f",
+    "kategorija": "sport",
+    "naslov": "1. SNL: NK Bravo – NK Olimpija Ljubljana (10. krog)",
+    "datum": "2026-09-19",
+    "ura": "18:00 (neuradno, termin ob objavi članka NK Olimpija še ni bil dokončno potrjen)",
+    "prizorisce": "Stadion Stožice",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.thefootballfinder.com/stadium/stadion-stozice-ljubljana-slovenia",
+      "https://www.365scores.com/football/match/prvaliga-170/bravo-nk-olimpija-ljubljana-5986-48632-170",
+      "https://nkolimpija.si/septembrski-razpored-zmajev/"
+    ]
+  },
+  {
+    "id": "84e9cd9d632ed200188c6d827d6756e45f071e36",
+    "kategorija": "sport",
+    "naslov": "2. SNL: ND Ilirija 1911 – NK Krško",
+    "datum": "2026-09-19",
+    "ura": "16:30",
+    "prizorisce": "Stadion Ilirija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.flashscore.si/nogomet/slovenija/2-snl/razpored/",
+      "https://ilirija1911.com/",
+      "https://www.nkvrhnika.si/"
+    ]
+  },
+  {
+    "id": "4ce4f923255d0987543a6b8108515a2e4f95f0f2",
+    "kategorija": "sport",
+    "naslov": "Gremo v Ljubljano: skupinski tek Kamnik",
+    "datum": "2026-09-19",
+    "ura": "09:00",
+    "prizorisce": "EcoResort, Godič pri Kamniku (start ob Kamniški Bistrici)",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://ljubljanskimaraton.si/novice/gremo-v-ljubljano-zenski-tek-v-kamniku",
+      "https://ljubljanskimaraton.si/priprave/brezplacni-skupinski-teki"
+    ]
+  },
+  {
+    "id": "b798e6724f139f7eb112db22e3b7d92e44969de3",
+    "kategorija": "glasba",
+    "naslov": "Družabno, glasba, zabava",
+    "datum": "2026-09-20",
+    "ura": "18:00",
+    "prizorisce": "OŠ Antona Martina Slomška",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://www.mojaobcina.si/vrhnika/dogodki/druzabni-dogodki/"
+    ]
+  },
+  {
+    "id": "0acdb2109c0a5a2142c7cd7a776201c062db329f",
+    "kategorija": "glasba",
+    "naslov": "Grosuplje v jeseni: Nina Pušlar (predskupina Luka + band)",
+    "datum": "2026-09-20",
+    "ura": "19:30",
+    "prizorisce": "Center Grosuplje",
+    "kraj": "Grosuplje",
+    "viri": [
+      "https://radio.zelenival.com/2026/09/08/14-festival-grosuplje-v-jeseni/"
+    ]
+  },
+  {
+    "id": "927f60da2ba2f60c733faef4398ab554d4f35c3f",
+    "kategorija": "kultura",
+    "naslov": "Dogodek v Kulturnem domu Medvode",
+    "datum": "2026-09-20",
+    "ura": "18:00",
+    "prizorisce": "Kulturni dom Medvode",
+    "kraj": "Medvode",
+    "viri": [
+      "https://dogodki.kulturnik.si/?where=Kulturni+dom+Medvode"
+    ]
+  },
+  {
+    "id": "e66ff8f354e5241c6e6ace39218346ee256ce2b3",
+    "kategorija": "kultura",
+    "naslov": "Kino Vrhnika - filmska predstava",
+    "datum": "2026-09-20",
+    "ura": "18:00, 20:00",
+    "prizorisce": "Kino Vrhnika",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://kino-vrhnika.si/"
+    ]
+  },
+  {
+    "id": "3bf1fe10fdf8c2428c313785535831585f565bf3",
+    "kategorija": "kultura",
+    "naslov": "Nedeljski bolšji sejem (Sunday Flea Market)",
+    "datum": "2026-09-20",
+    "ura": "08:00-15:00",
+    "prizorisce": "Breg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events"
+    ]
+  },
+  {
+    "id": "09656f6289b3e3ff9da25ed9c8d3781e4b6c84d3",
+    "kategorija": "kultura",
+    "naslov": "Nedeljski koncerti ljubljanskih pihalnih orkestrov",
+    "datum": "2026-09-20",
+    "ura": "11:00-12:00",
+    "prizorisce": "Novi trg / Breg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events"
+    ]
+  },
+  {
+    "id": "45c800f537e42a7d0e619546570f4d6dec46a1e0",
+    "kategorija": "kultura",
+    "naslov": "Poljanska fest",
+    "datum": "2026-09-20",
+    "ura": "10:00-22:00",
+    "prizorisce": "Poljanska cesta",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events"
+    ]
+  },
+  {
+    "id": "16c1e9cefc78ac77f0a76b326a3f8634eaf8c9dd",
+    "kategorija": "sport",
+    "naslov": "8. Skok na Rožnik",
+    "datum": "2026-09-20",
+    "ura": "08:30",
+    "prizorisce": "Rožnik",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.rekreacija.si/koledar/",
+      "https://prijavim.se/calendar/checkings/6269/8__Skok_na_Roznik_2026"
     ]
   }
 ]

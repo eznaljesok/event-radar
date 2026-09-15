@@ -1,88 +1,63 @@
 [
   {
     "kategorija": "sport",
-    "naslov": "NK Bravo : NK Celje (Prva liga Telemach, 9. krog)",
-    "datum": "2026-09-12",
-    "ura": "20:15",
+    "naslov": "1. SNL: NK Bravo – NK Olimpija Ljubljana (10. krog)",
+    "datum": "2026-09-19",
+    "ura": "18:00 (neuradno, termin ob objavi članka NK Olimpija še ni bil dokončno potrjen)",
     "prizorisce": "Stadion Stožice",
     "kraj": "Ljubljana",
     "viri": [
-      "https://planetnogomet.si/novice/ticklio-9-26-27-bravo-celje-stozice/",
-      "https://www.nzs.si/novica/Pred_tekmo_Bravo_-_Celje?id=62690&id_landing=&id_objekta=3",
-      "https://www.sport-ljubljana.si/nk-bravo-nk-celje-prva-slovenska-nogometna-liga/"
+      "https://www.thefootballfinder.com/stadium/stadion-stozice-ljubljana-slovenia",
+      "https://www.365scores.com/football/match/prvaliga-170/bravo-nk-olimpija-ljubljana-5986-48632-170",
+      "https://nkolimpija.si/septembrski-razpored-zmajev/"
     ]
   },
   {
     "kategorija": "sport",
-    "naslov": "Trail Ljubljana 2026 (Športni vikend Ljubljanica)",
-    "datum": "2026-09-12",
-    "ura": "od 07:30",
-    "prizorisce": "Stritarjeva ulica / Mestni trg",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/program/",
-      "https://ljubljanica.net/trail-ljubljana/",
-      "https://trail-ljubljana.eu/en/home-2/",
-      "https://www.24ur.com/novice/slovenija/sportni-vikend-ljubljanica-2026-bo-med-11-in-13-septembrom-v-sredisce-ljubljane-pripeljal-nocni-tek-trail-pohodnistvo-kolesarjenje-in-pestro-druzinsko-sportno-dogajanje.html"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "Nočni tek Ljubljanica 2026",
-    "datum": "2026-09-12",
-    "ura": "večer (ni natančnega podatka)",
-    "prizorisce": "Stritarjeva ulica, center Ljubljane",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/nocni-tek-ljubljanica/",
-      "https://ljubljanica.net/program/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "Bike Festival Ljubljana 2026 (Športni vikend Ljubljanica)",
-    "datum": "2026-09-12",
-    "ura": "ni natančnega podatka",
-    "prizorisce": "Mestni trg / center Ljubljane",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/bike-festival-ljubljana/",
-      "https://ljubljanica.net/program/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "Otroški teki Povodnega moža (Športni vikend Ljubljanica)",
-    "datum": "2026-09-13",
-    "ura": "ni natančnega podatka",
-    "prizorisce": "center Ljubljane",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljubljanica.net/otroski-teki-povodnega-moza/",
-      "https://ljubljanica.net/program/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "Skupinski tek NLB Ljubljanskega maratona",
-    "datum": "2026-09-13",
-    "ura": "ni natančnega podatka",
-    "prizorisce": "Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.timingljubljana.si/Koledar.aspx",
-      "https://ljubljanskimaraton.si/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "RK Krim Mercator : Team Esbjerg (EHF Liga prvakinj, 3. krog)",
+    "naslov": "2. SNL: ND Ilirija 1911 – NK Krško",
     "datum": "2026-09-19",
-    "ura": "18:00",
-    "prizorisce": "Hala Tivoli",
+    "ura": "16:30",
+    "prizorisce": "Stadion Ilirija",
     "kraj": "Ljubljana",
     "viri": [
-      "https://rkkrim.com/tekme/"
+      "https://www.flashscore.si/nogomet/slovenija/2-snl/razpored/",
+      "https://ilirija1911.com/"
+    ]
+  },
+  {
+    "kategorija": "sport",
+    "naslov": "2. SNL: NK Vrhnika – ND Primorje",
+    "datum": "2026-09-19",
+    "ura": "ni znano",
+    "prizorisce": "Stadion Vrhnika",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://www.flashscore.si/nogomet/slovenija/2-snl/razpored/",
+      "https://www.nkvrhnika.si/"
+    ]
+  },
+  {
+    "kategorija": "sport",
+    "naslov": "Gremo v Ljubljano: skupinski tek Kamnik",
+    "datum": "2026-09-19",
+    "ura": "09:00",
+    "prizorisce": "EcoResort, Godič pri Kamniku (start ob Kamniški Bistrici)",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://ljubljanskimaraton.si/novice/gremo-v-ljubljano-zenski-tek-v-kamniku",
+      "https://ljubljanskimaraton.si/priprave/brezplacni-skupinski-teki"
+    ]
+  },
+  {
+    "kategorija": "sport",
+    "naslov": "8. Skok na Rožnik",
+    "datum": "2026-09-20",
+    "ura": "08:30",
+    "prizorisce": "Rožnik",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.rekreacija.si/koledar/",
+      "https://prijavim.se/calendar/checkings/6269/8__Skok_na_Roznik_2026"
     ]
   }
 ]
