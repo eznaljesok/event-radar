@@ -1,63 +1,9 @@
 [
-  {
-    "kategorija": "sport",
-    "naslov": "1. SNL: NK Bravo – NK Olimpija Ljubljana (10. krog)",
-    "datum": "2026-09-19",
-    "ura": "18:00 (neuradno, termin ob objavi članka NK Olimpija še ni bil dokončno potrjen)",
-    "prizorisce": "Stadion Stožice",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.thefootballfinder.com/stadium/stadion-stozice-ljubljana-slovenia",
-      "https://www.365scores.com/football/match/prvaliga-170/bravo-nk-olimpija-ljubljana-5986-48632-170",
-      "https://nkolimpija.si/septembrski-razpored-zmajev/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "2. SNL: ND Ilirija 1911 – NK Krško",
-    "datum": "2026-09-19",
-    "ura": "16:30",
-    "prizorisce": "Stadion Ilirija",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.flashscore.si/nogomet/slovenija/2-snl/razpored/",
-      "https://ilirija1911.com/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "2. SNL: NK Vrhnika – ND Primorje",
-    "datum": "2026-09-19",
-    "ura": "ni znano",
-    "prizorisce": "Stadion Vrhnika",
-    "kraj": "Vrhnika",
-    "viri": [
-      "https://www.flashscore.si/nogomet/slovenija/2-snl/razpored/",
-      "https://www.nkvrhnika.si/"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "Gremo v Ljubljano: skupinski tek Kamnik",
-    "datum": "2026-09-19",
-    "ura": "09:00",
-    "prizorisce": "EcoResort, Godič pri Kamniku (start ob Kamniški Bistrici)",
-    "kraj": "Kamnik",
-    "viri": [
-      "https://ljubljanskimaraton.si/novice/gremo-v-ljubljano-zenski-tek-v-kamniku",
-      "https://ljubljanskimaraton.si/priprave/brezplacni-skupinski-teki"
-    ]
-  },
-  {
-    "kategorija": "sport",
-    "naslov": "8. Skok na Rožnik",
-    "datum": "2026-09-20",
-    "ura": "08:30",
-    "prizorisce": "Rožnik",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.rekreacija.si/koledar/",
-      "https://prijavim.se/calendar/checkings/6269/8__Skok_na_Roznik_2026"
-    ]
-  }
+  {"naslov": "6. Ciklokros Ljubljana", "datum": "2026-12-26", "ura": "11:00", "prizorisce": "Stožice (hipodrom)", "kraj": "Ljubljana", "vir": ["https://kdrog.si/en/prireditve/"], "kategorija": "sport"},
+  {"naslov": "Pohod po poti Cankarjeve matere", "datum": "2026-12-26", "ura": "09:00", "prizorisce": null, "kraj": "Vrhnika", "vir": ["https://visitvrhnika.si/dogodki/veseli-december-2026-2/"], "kategorija": "sport"},
+  {"naslov": "HK Olimpija Ljubljana : EC Red Bull Salzburg (ICE Hockey League)", "datum": "2026-12-26", "ura": "18:00", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/hk-olimpija-ljubljana-ec-red-bull-salzburg-ice-hockey-league-4/"], "kategorija": "sport"},
+  {"naslov": "KK Cedevita Olimpija : HKK Široki TT Kabeli (Liga ABA)", "datum": "2026-12-27", "ura": "19:00", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "vir": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/kk-cedevita-olimpija-hkk-siroki-aba-liga/"], "kategorija": "sport"},
+  {"naslov": "KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)", "datum": "2026-12-30", "ura": "18:30", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "vir": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/kk-cedevita-olimpija-aris-thessaloniki-eurocup/"], "kategorija": "sport"},
+  {"naslov": "HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)", "datum": "2026-12-30", "ura": "19:15", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/hk-olimpija-ljubljana-hydro-fehervar-av-19-ice-hockey-league/"], "kategorija": "sport"},
+  {"naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)", "datum": "2027-01-02", "ura": "17:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/kk-perspektiva-ilirija-zlatorog-lasko-liga-otp-banka/"], "kategorija": "sport"}
 ]
