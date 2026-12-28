@@ -1,9 +1,65 @@
 [
-  {"naslov": "6. Ciklokros Ljubljana", "datum": "2026-12-26", "ura": "11:00", "prizorisce": "Stožice (hipodrom)", "kraj": "Ljubljana", "vir": ["https://kdrog.si/en/prireditve/"], "kategorija": "sport"},
-  {"naslov": "Pohod po poti Cankarjeve matere", "datum": "2026-12-26", "ura": "09:00", "prizorisce": null, "kraj": "Vrhnika", "vir": ["https://visitvrhnika.si/dogodki/veseli-december-2026-2/"], "kategorija": "sport"},
-  {"naslov": "HK Olimpija Ljubljana : EC Red Bull Salzburg (ICE Hockey League)", "datum": "2026-12-26", "ura": "18:00", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/hk-olimpija-ljubljana-ec-red-bull-salzburg-ice-hockey-league-4/"], "kategorija": "sport"},
-  {"naslov": "KK Cedevita Olimpija : HKK Široki TT Kabeli (Liga ABA)", "datum": "2026-12-27", "ura": "19:00", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "vir": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/kk-cedevita-olimpija-hkk-siroki-aba-liga/"], "kategorija": "sport"},
-  {"naslov": "KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)", "datum": "2026-12-30", "ura": "18:30", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "vir": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/kk-cedevita-olimpija-aris-thessaloniki-eurocup/"], "kategorija": "sport"},
-  {"naslov": "HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)", "datum": "2026-12-30", "ura": "19:15", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/hk-olimpija-ljubljana-hydro-fehervar-av-19-ice-hockey-league/"], "kategorija": "sport"},
-  {"naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)", "datum": "2027-01-02", "ura": "17:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "vir": ["https://www.sport-ljubljana.si/kk-perspektiva-ilirija-zlatorog-lasko-liga-otp-banka/"], "kategorija": "sport"}
+  {
+    "naslov": "Cedevita Olimpija : Aris Thessaloniki (BKT EuroCup, 12. kolo)",
+    "datum": "2026-12-30",
+    "ura": "18:30",
+    "prizorišče": "Arena Stožice",
+    "kraj": "Ljubljana",
+    "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)",
+    "datum": "2026-12-30",
+    "ura": "19:15",
+    "prizorišče": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.sport-ljubljana.si/dogodki/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)",
+    "datum": "2027-01-02",
+    "ura": "17:30",
+    "prizorišče": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.sport-ljubljana.si/dogodki/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "Cedevita Olimpija : Igokea m:tel (AdmiralBet ABA liga, 14. kolo)",
+    "datum": "2027-01-03",
+    "ura": "13:00",
+    "prizorišče": "Arena Stožice",
+    "kraj": "Ljubljana",
+    "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV (ICE Hockey League)",
+    "datum": "2027-01-03",
+    "ura": "15:00",
+    "prizorišče": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.sport-ljubljana.si/dogodki/", "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "KK Perspektiva Ilirija : KK Bosna (ABA liga)",
+    "datum": "2027-01-04",
+    "ura": "18:30",
+    "prizorišče": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": ["https://www.sport-ljubljana.si/dogodki/"],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "Jutranji pilates/raztezanje/tekoči gibi + Morning flow",
+    "datum": "2027-01-04",
+    "ura": "08:00",
+    "prizorišče": "Športna dvorana Medvode",
+    "kraj": "Medvode",
+    "viri": ["https://www.mojaobcina.si/medvode/dogodki/sport/"],
+    "kategorija": "sport"
+  }
 ]

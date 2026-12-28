@@ -1,1057 +1,745 @@
 # Event Radar — pregled dogodkov
 
-**Obseg:** Ljubljana in okolica (Domžale, Kamnik, Vrhnika, Medvode, Grosuplje) · 2026-12-26 – 2027-01-02 · **221 dogodkov** · razvrščeno po: odmevnost
+**Obseg:** Ljubljana in okolica (Domžale, Kamnik, Vrhnika, Medvode, Grosuplje) · 2026-12-28 – 2027-01-04 · **145 dogodkov** · razvrščeno po: odmevnost
 
 ## TOP 5 po odmevnosti
 
-1. **Novoletni ognjemet** — 2027-01-01 00:00, Ljubljanski grad · 90/100 _(kultura)_
-2. **Silvestrovanje: Lea Sirk in Samuel Lucas** — 2026-12-31 21:00, Kongresni trg · 81/100 _(glasba)_
-3. **Sprevodi Dedka Mraza po mestu** — 2026-12-26 17:00, Staro mestno jedro in Kongresni trg · 75/100 _(kultura)_
-4. **Bruno Rački in Petar Grašo** — 2026-12-30 19:00, Kongresni trg · 75/100 _(glasba)_
-5. **KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)** — 2026-12-30 18:30, Arena Stožice · 75/100 _(sport)_
+1. **Silvestrovanje na prostem: Lea Sirk, Samuel Lucas** — 2026-12-31 21:00, Kongresni trg · 81/100 _(glasba)_
+2. **Sprevod Dedka Mraza** — 2026-12-28 17:00, Središče Ljubljane · 79/100 _(kultura)_
+3. **Sprevod Dedka Mraza** — 2026-12-29 17:00, Središče Ljubljane · 79/100 _(kultura)_
+4. **Bruno Rački, Petar Grašo** — 2026-12-30 19:00, Kongresni trg · 76/100 _(glasba)_
+5. **Vlatko Stefanovski z Miroslavom Tadićem in gosti** — 2026-12-28 20:00, Cankarjev dom, Gallusova dvorana · 75/100 _(glasba)_
 
-## Glasba (71)
+## Glasba (50)
 
-- **Silvestrovanje: Lea Sirk in Samuel Lucas** — 2026-12-31 21:00, Kongresni trg (Ljubljana) · odmevnost 81/100
-  Silvestrovanje z Leo Sirk in Samuelom Lucasom na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 21.00.
-  `silvestrsko` · `na prostem`
+- **Silvestrovanje na prostem: Lea Sirk, Samuel Lucas** — 2026-12-31 21:00, Kongresni trg (Ljubljana) · odmevnost 81/100
+  Silvestrovanje na prostem z Leo Sirk in Samuelom Lucasom na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 21.00.
+  `silvestrovanje` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem>
 
-- **Bruno Rački in Petar Grašo** — 2026-12-30 19:00, Kongresni trg (Ljubljana) · odmevnost 75/100
-  Koncert Bruna Račkega in Petra Graša na Kongresnem trgu v Ljubljani 30. 12. 2026 ob 19.00.
+- **Bruno Rački, Petar Grašo** — 2026-12-30 19:00, Kongresni trg (Ljubljana) · odmevnost 76/100
+  Nastop Bruna Račkega in Petra Graše na Kongresnem trgu v Ljubljani 30. 12. 2026 ob 19.00.
   `mednarodni izvajalec` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu>
+
+- **Vlatko Stefanovski z Miroslavom Tadićem in gosti** — 2026-12-28 20:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 75/100
+  Vlatko Stefanovski in Miroslav Tadić z gosti nastopijo v Gallusovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 20.00.
+  `mednarodni izvajalec` · `velika dvorana`
+  <https://www.cd-cc.si/kultura/prireditev-drugega-organizatorja/vlatko-stefanovski-z-miroslavom-tadicem-in-gosti>
+
+- **Silvestrovanje na prostem: Noctiferia, Koala Voice, Klemen Klemen** — 2026-12-31 21:00, Trg francoske revolucije (Ljubljana) · odmevnost 75/100
+  Silvestrovanje na prostem z Noctiferio, Koala Voice in Klemnom Klemnom na Trgu francoske revolucije v Ljubljani 31. 12. 2026 ob 21.00.
+  `silvestrovanje` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem>
 
 - **Novoletni koncert Orkestra Slovenske filharmonije** — 2027-01-01 18:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 75/100
   Novoletni koncert Orkestra Slovenske filharmonije v Gallusovi dvorani Cankarjevega doma v Ljubljani 1. 1. 2027 ob 18.00.
-  `klasična glasba` · `novoletni koncert` · `velika dvorana`
-  <https://ljive.si/dan/2027-01-01>
+  `novoletni koncert` · `velika dvorana`
+  <https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0>
 
-- **Luka Basi in Tony Cetinski** — 2026-12-26 19:00, Kongresni trg (Ljubljana) · odmevnost 72/100
-  Koncert Luke Basija in Tonyja Cetinskega na Kongresnem trgu v Ljubljani 26. 12. 2026 ob 19.00.
+- **Tabu, Ivan Zak** — 2026-12-29 19:00, Kongresni trg (Ljubljana) · odmevnost 72/100
+  Nastop zasedbe Tabu in Ivana Zaka na Kongresnem trgu v Ljubljani 29. 12. 2026 ob 19.00.
   `mednarodni izvajalec` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu>
 
-- **MI2 in Big Foot Mama** — 2026-12-27 19:00, Kongresni trg (Ljubljana) · odmevnost 72/100
-  Koncert skupin MI2 in Big Foot Mama na Kongresnem trgu v Ljubljani 27. 12. 2026 ob 19.00.
-  `na prostem` · `znani slovenski skupini`
+- **Silvestrovanje na prostem: Eva Boto & Band, gost Rok Piletič** — 2026-12-31 21:00, Mestni trg (Ljubljana) · odmevnost 70/100
+  Silvestrovanje na prostem z Evo Boto & Band in gostom Rokom Piletičem na Mestnem trgu v Ljubljani 31. 12. 2026 ob 21.00.
+  `silvestrovanje` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem>
 
-- **Perpetuum Jazzile – praznični koncert** — 2026-12-27 13:30, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 72/100
-  Praznični koncert zasedbe Perpetuum Jazzile v Gallusovi dvorani Cankarjevega doma v Ljubljani 27. 12. 2026 ob 13.30.
-  `znana zasedba` · `velika dvorana`
-  <https://ljive.si/dan/2026-12-27>
+- **Silvestrovanje na prostem: Raubarji, Manca Špik** — 2026-12-31 20:30, Pogačarjev trg (Ljubljana) · odmevnost 70/100
+  Silvestrovanje na prostem z Raubarji in Manco Špik na Pogačarjevem trgu v Ljubljani 31. 12. 2026 ob 20.30.
+  `silvestrovanje` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem>
 
-- **Tabu in Ivan Zak** — 2026-12-29 19:00, Kongresni trg (Ljubljana) · odmevnost 72/100
-  Koncert skupine Tabu in Ivana Zaka na Kongresnem trgu v Ljubljani 29. 12. 2026 ob 19.00.
-  `mednarodni izvajalec` · `na prostem`
-
-- **Silvestrovanje: Eva Boto & Band, gost Rok Piletič** — 2026-12-31 21:00, Mestni trg (Ljubljana) · odmevnost 70/100
-  Silvestrovanje z Evo Boto in njeno skupino ter gostom Rokom Piletičem na Mestnem trgu v Ljubljani 31. 12. 2026 ob 21.00.
-  `silvestrsko` · `na prostem`
-
-- **Silvestrovanje: Noctiferia, Koala Voice, Klemen Klemen** — 2026-12-31 21:00, Trg francoske revolucije (Ljubljana) · odmevnost 70/100
-  Silvestrovanje z Noctiferio, Koala Voice in Klemnom Klemnom na Trgu francoske revolucije v Ljubljani 31. 12. 2026 ob 21.00.
-  `silvestrsko` · `na prostem`
-
-- **Silvestrovanje: Raubarji in Manca Špik** — 2026-12-31 20:30, Pogačarjev trg (Ljubljana) · odmevnost 68/100
-  Silvestrovanje z Raubarji in Manco Špik na Pogačarjevem trgu v Ljubljani 31. 12. 2026 ob 20.30.
-  `silvestrsko` · `na prostem`
-
-- **Vlatko Stefanovski z Miroslavom Tadićem in gosti** — 2026-12-28 20:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 63/100
-  Vlatko Stefanovski in Miroslav Tadić z gosti nastopijo v Gallusovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 20.00.
-  `mednarodni izvajalec` · `velika dvorana`
-
-- **Zala Smolnikar – Zalí in Helena Blagne** — 2026-12-29 19:30, Glavni trg (Kamnik) · odmevnost 60/100
-  Nastop Zale Smolnikar – Zalí in Helene Blagne na Glavnem trgu v Kamniku 29. 12. 2026 ob 19.30.
-  `na prostem` · `znana izvajalka`
-
-- **Koncert Modrijanov** — 2026-12-30 19:30, Glavni trg (Kamnik) · odmevnost 60/100
-  Koncert skupine Modrijani na Glavnem trgu v Kamniku 30. 12. 2026 ob 19.30.
-  `na prostem` · `znana zasedba`
-
-- **Božo Vrećo – Sevdahology** — 2026-12-26 19:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 59/100
-  Božo Vrećo s programom Sevdahology nastopi v Gallusovi dvorani Cankarjevega doma v Ljubljani 26. 12. 2026 ob 19.00.
-  `mednarodni izvajalec` · `velika dvorana`
-
-- **Flirrt in Fehtarji** — 2026-12-28 19:00, Kongresni trg (Ljubljana) · odmevnost 59/100
-  Koncert zasedb Flirrt in Fehtarji na Kongresnem trgu v Ljubljani 28. 12. 2026 ob 19.00.
+- **Prednovoletni koncert: Zala Smolnikar - Zalí in Helena Blagne** — 2026-12-29 19:30, Mestni oder, Pobočje Malega gradu (Kamnik) · odmevnost 60/100
+  Prednovoletni koncert Zale Smolnikar - Zalí in Helene Blagne na Mestnem odru pod Malim gradom v Kamniku 29. 12. 2026 ob 19.30.
   `na prostem`
+  <https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026>
+
+- **Modrijani** — 2026-12-30 19:30, Glavni trg (Kamnik) · odmevnost 60/100
+  Nastop skupine Modrijani na Glavnem trgu v Kamniku 30. 12. 2026 ob 19.30.
+  `na prostem`
+  <https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026>
+
+- **Flirrt, Fehtarji** — 2026-12-28 19:00, Kongresni trg (Ljubljana) · odmevnost 59/100
+  Nastop zasedb Flirrt in Fehtarji na Kongresnem trgu v Ljubljani 28. 12. 2026 ob 19.00.
+  `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu>
 
 - **Čuki** — 2026-12-29 19:30, Pogačarjev trg (Ljubljana) · odmevnost 57/100
   Nastop skupine Čuki na Pogačarjevem trgu v Ljubljani 29. 12. 2026 ob 19.30.
-  `na prostem` · `znana zasedba`
+  `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu>
+
+- **Pink Floyd's The Wall** — 2026-12-30 17:00, Slovenska filharmonija (Ljubljana) · odmevnost 56/100
+  Glasbeni dogodek Pink Floyd's The Wall v Slovenski filharmoniji v Ljubljani 30. 12. 2026 ob 17.00.
+  `neznano`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Prednovoletni koncert: DeeJayTime - Back in Time** — 2026-12-28 19:00, Mestni oder, Pobočje Malega gradu (Kamnik) · odmevnost 55/100
+  Prednovoletni koncert DeeJayTime - Back in Time na Mestnem odru pod Malim gradom v Kamniku 28. 12. 2026 ob 19.00.
+  `na prostem`
+  <https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026>
 
 - **Queen Sensation** — 2027-01-01 19:00, Kongresni trg (Ljubljana) · odmevnost 54/100
   Nastop zasedbe Queen Sensation na Kongresnem trgu v Ljubljani 1. 1. 2027 ob 19.00.
   `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu>
 
-- **Silvestrovanja na prostem (popoldanski koncert)** — 2026-12-31 16:00, Kongresni trg (Ljubljana) · odmevnost 53/100
-  Popoldanski koncert v okviru silvestrovanja na prostem na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 16.00.
-  `silvestrsko` · `na prostem` · `neznano`
+- **Isimangaliso - silvestrski koncert** — 2026-12-31 19:00, Cankarjev dom (Ljubljana) · odmevnost 53/100
+  Silvestrski koncert Isimangaliso v Cankarjevem domu v Ljubljani 31. 12. 2026 ob 19.00.
+  `silvestrski koncert`
+  <https://www.cd-cc.si/kultura/glasba/isimangaliso>
 
-- **Silvestrovanje na prostem s skupino TT Band** — 2026-12-31 22:00, Glavni trg (Kamnik) · odmevnost 45/100
-  Silvestrovanje na prostem s skupino TT Band na Glavnem trgu v Kamniku 31. 12. 2026 ob 22.00.
-  `silvestrsko` · `na prostem`
+- **Silvestrovanje na prostem s TT bandom** — 2026-12-31 22:00, Glavni trg (Kamnik) · odmevnost 49/100
+  Silvestrovanje na prostem s TT bandom na Glavnem trgu v Kamniku 31. 12. 2026 ob 22.00.
+  `silvestrovanje` · `na prostem`
+  <https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026>
 
-- **Silvestrovanje z Ines Erbus** — 2026-12-31 22:00, Športni park Vrhnika (Vrhnika) · odmevnost 45/100
-  Silvestrovanje z Ines Erbus v Športnem parku Vrhnika 31. 12. 2026 ob 22.00.
-  `silvestrsko` · `na prostem`
+- **Silvestrovanje z Ines Erbus** — 2026-12-31 22:00, null (Vrhnika) · odmevnost 45/100
+  Silvestrovanje z Ines Erbus na Vrhniki 31. 12. 2026 ob 22.00.
+  `silvestrovanje` · `neznano`
+  <https://visitvrhnika.si/dogodki/veseli-december-2026-2/>
 
-- **Rada Manojlović – Troja Night** — 2026-12-26 23:00, Troja Lounge Bar & Club (Ljubljana) · odmevnost 43/100
-  Rada Manojlović nastopi na večeru Troja Night v klubu Troja v Ljubljani 26. 12. 2026 ob 23.00.
-  `mednarodni izvajalec` · `klubski večer`
+- **Jazz Club Ljubljanski grad: Slavko Ivančić** — 2027-01-02 20:00, Jazz Club Ljubljanski grad (Skalna dvorana) (Ljubljana) · odmevnost 43/100
+  Slavko Ivančić nastopi v Jazz Clubu na Ljubljanskem gradu (Skalna dvorana) 2. 1. 2027 ob 20.00.
+  `jazz klub`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **J. S. Bach: Božični oratorij (Baročni orkester Nova akademija, Consortium Musicum, Komorni zbor KGBL)** — 2026-12-27 19:30, Cerkev sv. Jakoba (Ljubljana) · odmevnost 43/100
-  Bachov Božični oratorij izvajajo Baročni orkester Nova akademija, Consortium Musicum in Komorni zbor KGBL v cerkvi sv. Jakoba v Ljubljani 27. 12. 2026 ob 19.30.
-  `klasična glasba`
-  <https://dogodki-slovenija.si/dogodki/ljubljana/veseli-december-2026/>
-
-- **Pablo Martín Caminero & David Carpio: Al cante × Urška Centa** — 2026-12-27 20:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 43/100
-  Pablo Martín Caminero in David Carpio z Urško Centa nastopijo v Linhartovi dvorani Cankarjevega doma v Ljubljani 27. 12. 2026 ob 20.00.
-  `mednarodni izvajalec`
-  <https://ljive.si/dan/2026-12-27>
-
-- **DeeJayTime Back In Time** — 2026-12-28 19:00, Glavni trg (Kamnik) · odmevnost 43/100
-  Glasbeni večer DeeJayTime Back In Time na Glavnem trgu v Kamniku 28. 12. 2026 ob 19.00.
+- **Majmunska Posla, Delta Riff, DEMM, Alo!Stari** — 2026-12-30 19:00, Trg francoske revolucije (Ljubljana) · odmevnost 42/100
+  Nastopijo Majmunska Posla, Delta Riff, DEMM in Alo!Stari na Trgu francoske revolucije v Ljubljani 30. 12. 2026 ob 19.00.
   `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-trgu-francoske-revolucije>
 
-- **Jazz Club: Slavko Ivančić** — 2027-01-02 20:00, Jazz Club Ljubljanski grad (Ljubljana) · odmevnost 43/100
-  Slavko Ivančić nastopi v Jazz Clubu na Ljubljanskem gradu 2. 1. 2027 ob 20.00.
-  `znan izvajalec`
+- **Akademski pevski zbor sv. Cecilije: V svitu večne luči (koncert ob 60-letnici)** — 2026-12-28 19:00, Cerkev sv. Antona Padovanskega (Ljubljana) · odmevnost 41/100
+  Akademski pevski zbor sv. Cecilije izvede koncert ob 60-letnici V svitu večne luči v cerkvi sv. Antona Padovanskega v Ljubljani 28. 12. 2026 ob 19.00.
+  `jubilejni koncert` · `zborovska glasba`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Repki – glasbena predstava in prihod dedka Mraza** — 2026-12-30 18:30, Glavni trg (Kamnik) · odmevnost 42/100
-  Glasbena predstava Repki s prihodom Dedka Mraza na Glavnem trgu v Kamniku 30. 12. 2026 ob 18.30.
-  `za družine` · `na prostem`
-  <https://www.kamnik.si/objava/1423824>
+- **NYE Rave - silvestrovanje** — 2026-12-31 23:00, Klub K4 (Ljubljana) · odmevnost 36/100
+  Silvestrovanje NYE Rave v klubu K4 v Ljubljani 31. 12. 2026 ob 23.00.
+  `silvestrovanje` · `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **New Year's Eve at Cirkus** — 2026-12-31 22:00, Cirkus (Ljubljana) · odmevnost 42/100
-  Silvestrska zabava v klubu Cirkus v Ljubljani 31. 12. 2026 ob 22.00.
-  `silvestrsko` · `klubski večer`
-
-- **Boštjan Gombač: Isimangaliso – silvestrski koncert** — 2026-12-31 19:00, Cankarjev dom, Klub CD (Ljubljana) · odmevnost 41/100
-  Silvestrski koncert Boštjana Gombača Isimangaliso v Klubu CD Cankarjevega doma v Ljubljani 31. 12. 2026 ob 19.00.
-  `silvestrsko`
-  <https://ljive.si/dan/2026-12-31>
-
-- **Božične melodije v ljubljanski stolnici** — 2026-12-31 17:00, Stolnica sv. Nikolaja (Ljubljana) · odmevnost 38/100
-  Koncert božičnih melodij v stolnici sv. Nikolaja v Ljubljani 31. 12. 2026 ob 17.00.
-  `praznični koncert`
-
-- **Majmunska Posla, Delta Riff, DEMM, Alo!Stari** — 2026-12-30 19:00, Trg francoske revolucije (Ljubljana) · odmevnost 37/100
-  Koncert zasedb Majmunska Posla, Delta Riff, DEMM in Alo!Stari na Trgu francoske revolucije v Ljubljani 30. 12. 2026 ob 19.00.
-  `na prostem`
-
-- **Exotica NYE 2026 (Afro & Latin House)** — 2026-12-31 22:00, Cvetličarna (Ljubljana) · odmevnost 37/100
-  Silvestrska zabava Exotica z afro in latino house glasbo v Cvetličarni v Ljubljani 31. 12. 2026 ob 22.00.
-  `silvestrsko` · `klubski večer`
-
-- **Mladi Gamsi** — 2026-12-26 19:30, Pogačarjev trg (Ljubljana) · odmevnost 35/100
-  Nastop zasedbe Mladi Gamsi na Pogačarjevem trgu v Ljubljani 26. 12. 2026 ob 19.30.
-  `na prostem`
-
-- **Praznični večer v Grand Hotelu Union (Cantabile)** — 2026-12-27 19:00, Grand Hotel Union (Ljubljana) · odmevnost 35/100
-  Praznični glasbeni večer s Cantabile v Grand Hotelu Union v Ljubljani 27. 12. 2026 ob 19.00.
-  `praznični koncert`
+- **Silvestrovanje v Klubu Cirkus** — 2026-12-31 22:00, Klub Cirkus (Ljubljana) · odmevnost 36/100
+  Silvestrovanje v Klubu Cirkus v Ljubljani 31. 12. 2026 ob 22.00.
+  `silvestrovanje` · `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
 - **Ines Erbus** — 2026-12-28 19:30, Pogačarjev trg (Ljubljana) · odmevnost 35/100
   Nastop Ines Erbus na Pogačarjevem trgu v Ljubljani 28. 12. 2026 ob 19.30.
   `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu>
 
-- **Candlelight: Božične klasične pesmi** — 2026-12-29 18:00, Grand Hotel Union Eurostars (Ljubljana) · odmevnost 35/100
-  Koncert iz serije Candlelight z božičnimi klasičnimi pesmimi v hotelu Grand Hotel Union Eurostars v Ljubljani 29. 12. 2026 ob 18.00.
-  `praznični koncert`
-
-- **Psycho-Sys – System of a Down Tribute Band (Xmas Show)** — 2026-12-26 20:00, Orto bar (Ljubljana) · odmevnost 30/100
-  Tribute skupina Psycho-Sys izvaja glasbo skupine System of a Down v Orto baru v Ljubljani 26. 12. 2026 ob 20.00.
-  `tribute`
-
-- **Yu Nostalgika** — 2026-12-27 19:30, Pogačarjev trg (Ljubljana) · odmevnost 30/100
-  Nastop zasedbe Yu Nostalgika na Pogačarjevem trgu v Ljubljani 27. 12. 2026 ob 19.30.
-  `na prostem`
-
-- **Zvita feltna** — 2026-12-30 19:30, Pogačarjev trg (Ljubljana) · odmevnost 30/100
+- **Zvita feltna** — 2026-12-30 19:30, Pogačarjev trg (Ljubljana) · odmevnost 35/100
   Nastop zasedbe Zvita feltna na Pogačarjevem trgu v Ljubljani 30. 12. 2026 ob 19.30.
   `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu>
 
-- **Green Idiot – Green Day Tribute Band** — 2027-01-02 20:00, Orto bar (Ljubljana) · odmevnost 30/100
-  Tribute skupina Green Idiot izvaja glasbo skupine Green Day v Orto baru v Ljubljani 2. 1. 2027 ob 20.00.
+- **Glasbena predstava Repki in obisk Dedka Mraza** — 2026-12-30 18:30, null (Kamnik) · odmevnost 32/100
+  Glasbena predstava Repki z obiskom Dedka Mraza v Kamniku 30. 12. 2026 ob 18.30.
+  `za otroke` · `neznano`
+  <https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026>
+
+- **Božične melodije v ljubljanski stolnici** — 2026-12-31 17:00, Stolnica sv. Nikolaja (Ljubljana) · odmevnost 31/100
+  Koncert Božične melodije v stolnici sv. Nikolaja v Ljubljani 31. 12. 2026 ob 17.00.
+  `praznično`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Ch0 NYE: Terranigma, Marka San, Sunneh, Amis** — 2026-12-31 23:59, AKC Metelkova mesto (Ljubljana) · odmevnost 31/100
+  Silvestrski večer Ch0 NYE (Terranigma, Marka San, Sunneh, Amis) v AKC Metelkova mesto v Ljubljani, z datumom 31. 12. 2026 ob 23.59.
+  `silvestrovanje` · `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Dance the Year Away: VHS Extravaganza** — 2026-12-31 23:00, Gala Hala (Ljubljana) · odmevnost 31/100
+  Silvestrski klubski večer Dance the Year Away: VHS Extravaganza v Gala Hali v Ljubljani 31. 12. 2026 ob 23.00.
+  `silvestrovanje` · `klubski večer`
+  <https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/>
+
+- **Silvester v Kadru: Akaj b2b Nitz, Nitram, Mila & Ziza, 93kb, Blagch & Senč** — 2026-12-31 21:00, Kader / Lunapark (Ljubljana) · odmevnost 31/100
+  Silvestrovanje Silvester v Kadru (Akaj b2b Nitz, Nitram, Mila & Ziza, 93kb, Blagch & Senč) na prizorišču Kader / Lunapark v Ljubljani 31. 12. 2026 ob 21.00.
+  `silvestrovanje` · `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Torulsson** — 2026-12-31 23:00, Gala Hala (Ljubljana) · odmevnost 31/100
+  Nastop Torulsson v Gala Hali v Ljubljani 31. 12. 2026 ob 23.00.
+  `klubski večer` · `neznano`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Live Queen - Tribute Band** — 2026-12-28 20:00, The Place (Ljubljana) · odmevnost 28/100
+  Tribute zasedba Live Queen nastopi v lokalu The Place v Ljubljani 28. 12. 2026 ob 20.00.
   `tribute`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **CH0 NYE: Terranigma, Marka San, Sunneh, Amis** — 2026-12-31 23:59, Klub Channel Zero (Ljubljana) · odmevnost 25/100
-  Silvestrski klubski večer s Terranigma, Marka San, Sunneh in Amis v klubu Channel Zero v Ljubljani 31. 12. 2026 ob 23.59.
-  `silvestrsko` · `klubski večer`
+- **SiTi za dobro musko: Bossa de Novo (dobrodelni)** — 2026-12-28 20:00, SiTi Teater (Ljubljana) · odmevnost 25/100
+  Dobrodelni koncert zasedbe Bossa de Novo v SiTi Teatru v Ljubljani 28. 12. 2026 ob 20.00.
+  `dobrodelno`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Dance the Year Away: VHS Extravaganza** — 2026-12-31 23:00, Gala hala (Metelkova) (Ljubljana) · odmevnost 25/100
-  Silvestrski plesni večer Dance the Year Away: VHS Extravaganza v Gala hali na Metelkovi v Ljubljani 31. 12. 2026 ob 23.00.
-  `silvestrsko` · `klubski večer`
+- **SiTi za dobro musko: Bossa de Novo (dobrodelni)** — 2026-12-29 20:00, SiTi Teater (Ljubljana) · odmevnost 25/100
+  Dobrodelni koncert zasedbe Bossa de Novo v SiTi Teatru v Ljubljani 29. 12. 2026 ob 20.00.
+  `dobrodelno`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Ende mit 2026: Marzi, Rhaegal, Obscur, Mmali** — 2026-12-31 23:00, 1912 Trnovo (Ljubljana) · odmevnost 25/100
-  Silvestrski klubski večer Ende mit 2026 na prizorišču 1912 Trnovo v Ljubljani 31. 12. 2026 ob 23.00.
-  `silvestrsko` · `klubski večer`
+- **New Year's Bash** — 2026-12-31 22:00, Menza pri koritu (Ljubljana) · odmevnost 25/100
+  Silvestrska zabava New Year's Bash v Menzi pri koritu v Ljubljani 31. 12. 2026 ob 22.00.
+  `silvestrovanje`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Silvester: Akaj b2b Nitz, Nitram, Mila & Ziza, 93kb, Blagch & Senč** — 2026-12-31 21:00, Kader / Lunapark (Ljubljana) · odmevnost 25/100
-  Silvestrski večer z več DJ-ji na prizorišču Kader / Lunapark v Ljubljani 31. 12. 2026 ob 21.00.
-  `silvestrsko` · `klubski večer`
+- **Silvestrovanje z New Casino Bandom** — 2026-12-31 18:00, The Place (Ljubljana) · odmevnost 25/100
+  Silvestrovanje z New Casino Bandom v lokalu The Place v Ljubljani 31. 12. 2026 ob 18.00.
+  `silvestrovanje`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Večer Balaševićeve poezije – Duo Đole** — 2026-12-26 19:00, Ljudski dom Šentvid (Ljubljana) · odmevnost 23/100
-  Duo Đole izvaja večer Balaševićeve poezije v Ljudskem domu Šentvid v Ljubljani 26. 12. 2026 ob 19.00.
-  `tematski večer`
+- **The New Year - silvestrska zabava** — 2026-12-31 22:00, POPUP (Ljubljana) · odmevnost 25/100
+  Silvestrska zabava The New Year na prizorišču POPUP v Ljubljani 31. 12. 2026 ob 22.00.
+  `silvestrovanje`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Otvoritveni koncert festivala Inter Aquas 2027** — 2026-12-27 19:00, Mala dvorana Zavoda Sotočje (Medvode) · odmevnost 23/100
-  Otvoritveni koncert festivala Inter Aquas 2027 v Mali dvorani Zavoda Sotočje (Medvode) 27. 12. 2026 ob 19.00.
-  `otvoritev festivala`
-  <https://www.mojaobcina.si/medvode/dogodki/>
-
-- **RNB Reunion Xmas: 90's & 00's R'n'B** — 2026-12-26 22:00, Poppy (Ljubljana) · odmevnost 22/100
-  Klubski večer z R'n'B glasbo 90. in 2000. let v klubu Poppy v Ljubljani 26. 12. 2026 ob 22.00.
+- **LSD - Lestvica slovenskih diskotek (Reloaded)** — 2026-12-29 20:00, The Place (Ljubljana) · odmevnost 22/100
+  Glasbeni večer LSD - Lestvica slovenskih diskotek (Reloaded) v lokalu The Place v Ljubljani 29. 12. 2026 ob 20.00.
   `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Tetkine zimske radosti** — 2026-12-26 23:00, Gala hala (Metelkova) (Ljubljana) · odmevnost 22/100
-  Nočni glasbeni dogodek Tetkine zimske radosti v Gala hali na Metelkovi v Ljubljani 26. 12. 2026 ob 23.00.
+- **ENDE MIT 2026** — 2026-12-31 23:00, 1912 Trnovo (Ljubljana) · odmevnost 21/100
+  Silvestrski dogodek ENDE MIT 2026 na prizorišču 1912 Trnovo v Ljubljani 31. 12. 2026 ob 23.00.
+  `silvestrovanje` · `neznano`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Novoletna Šalša (Cosmic Sex)** — 2026-12-31 23:59, Klub Gromka (AKC Metelkova) (Ljubljana) · odmevnost 21/100
+  Novoletni večer Novoletna Šalša (Cosmic Sex) v klubu Gromka na Metelkovi v Ljubljani, z datumom 31. 12. 2026 ob 23.59.
+  `silvestrovanje` · `klubski večer`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Zoričin Disco Jump into 2027** — 2026-12-31 20:00, Zorica Bar (Ljubljana) · odmevnost 21/100
+  Silvestrski disko večer Zoričin Disco Jump into 2027 v Zorica Baru v Ljubljani 31. 12. 2026 ob 20.00.
+  `silvestrovanje`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Disco Nero: Prvi prvi** — 2027-01-01 22:00, Gala Hala (Ljubljana) · odmevnost 21/100
+  Klubski večer Disco Nero: Prvi prvi v Gala Hali v Ljubljani 1. 1. 2027 ob 22.00.
   `klubski večer`
+  <https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/>
 
-- **Ko se nebo dotakne zemlje: božični koncert MPZ Grosuplje** — 2026-12-27 17:00, Župnijska cerkev sv. Mihaela (Grosuplje) · odmevnost 22/100
-  Božični koncert MPZ Grosuplje z naslovom Ko se nebo dotakne zemlje v župnijski cerkvi sv. Mihaela (Grosuplje) 27. 12. 2026 ob 17.00.
-  `zborovska glasba`
-  <https://www.mojaobcina.si/medvode/dogodki/>
-
-- **Orto Razpaljotka** — 2026-12-29 21:00, Orto bar (Ljubljana) · odmevnost 22/100
-  Glasbeni večer Orto Razpaljotka v Orto baru v Ljubljani 29. 12. 2026 ob 21.00.
-  `klubski večer`
-
-- **Torulsson** — 2026-12-31 23:00, Gala hala (Metelkova) (Ljubljana) · odmevnost 22/100
-  Nastop Torulsson v Gala hali na Metelkovi v Ljubljani 31. 12. 2026 ob 23.00.
-  `silvestrsko` · `klubski večer`
-
-- **Disco Nero: Prvi prvi** — 2027-01-01 23:00, Gala hala (Metelkova) (Ljubljana) · odmevnost 22/100
-  Klubski večer Disco Nero: Prvi prvi v Gala hali na Metelkovi v Ljubljani 1. 1. 2027 ob 23.00.
-  `klubski večer`
-
-- **Aktivna propaganda / AK47 / Pataf** — 2026-12-26, Klub Gromka (Ljubljana) · odmevnost 21/100
-  Koncert zasedb Aktivna propaganda, AK47 in Pataf v Klubu Gromka v Ljubljani 26. 12. 2026.
-  `klubski koncert` · `neznano`
-
-- **Akademski pevski zbor sv. Cecilije** — 2026-12-28 19:00, Cerkev sv. Antona Padovanskega (Ljubljana) · odmevnost 21/100
-  Nastop Akademskega pevskega zbora sv. Cecilije v cerkvi sv. Antona Padovanskega v Ljubljani 28. 12. 2026 ob 19.00.
-  `zborovska glasba`
-
-- **Tradicionalni novoletni koncert / 1. koncert** — 2026-12-28 19:30, Kersnikova 1 (Ljubljana) · odmevnost 21/100
-  Prvi od tradicionalnih novoletnih koncertov na Kersnikovi 1 v Ljubljani 28. 12. 2026 ob 19.30.
-  `novoletni koncert` · `neznano`
-
-- **Tradicionalni novoletni koncert / 1. koncert** — 2026-12-29 19:30, Kavarna Slamič (Ljubljana) · odmevnost 21/100
-  Prvi od tradicionalnih novoletnih koncertov v Kavarni Slamič v Ljubljani 29. 12. 2026 ob 19.30.
+- **Novoletni koncert: Od Straussa do Avsenika** — 2026-12-28 19:30, Rdeča dvorana, kavarna Slamič (Ljubljana) · odmevnost 18/100
+  Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 28. 12. 2026 ob 19.30.
   `novoletni koncert`
-  <https://dogodki-slovenija.si/dogodki/ljubljana/veseli-december-2026/>
-
-- **Tradicionalni novoletni koncert / 2. koncert** — 2026-12-30 19:30, Kavarna Slamič (Ljubljana) · odmevnost 21/100
-  Drugi od tradicionalnih novoletnih koncertov v Kavarni Slamič v Ljubljani 30. 12. 2026 ob 19.30.
-  `novoletni koncert`
-  <https://dogodki-slovenija.si/dogodki/ljubljana/veseli-december-2026/>
-
-- **Novoletna šalša** — 2026-12-31 23:55, Klub Gromka (Ljubljana) · odmevnost 21/100
-  Plesni večer Novoletna šalša v Klubu Gromka v Ljubljani 31. 12. 2026 ob 23.55.
-  `silvestrsko` · `šalsa`
-
-- **Jazz Club: Café Mezclado** — 2026-12-26 20:00, Jazz Club Ljubljanski grad (Ljubljana) · odmevnost 20/100
-  Café Mezclado nastopi v Jazz Clubu na Ljubljanskem gradu 26. 12. 2026 ob 20.00.
-  `jazz`
-
-- **SiTi za dobro musko: Bossa de Novo** — 2026-12-28 20:00, SiTi Teater BTC (Ljubljana) · odmevnost 20/100
-  Koncert Bossa de Novo v ciklu SiTi za dobro musko v SiTi Teatru BTC v Ljubljani 28. 12. 2026 ob 20.00.
-  `koncertni cikel`
-
-- **Koncert skupine Vzrock** — 2026-12-26 20:00, Sportido bar (Vrhnika) · odmevnost 18/100
-  Koncert skupine Vzrock v Sportido baru na Vrhniki 26. 12. 2026 ob 20.00.
-  `lokalna prireditev`
-
-- **Maja in Leon (jazz)** — 2026-12-26, Prulček (Ljubljana) · odmevnost 18/100
-  Jazzovski nastop Maje in Leona v lokalu Prulček v Ljubljani 26. 12. 2026.
-  `jazz` · `neznano`
-
-- **Tamburi Soundsystem** — 2026-12-26 21:00, Jalla Jalla (Ljubljana) · odmevnost 18/100
-  Nastop Tamburi Soundsystem v lokalu Jalla Jalla v Ljubljani 26. 12. 2026 ob 21.00.
-  `klubski večer`
-
-- **Balkan Clash – Xmas Edition** — 2026-12-27 20:00, null (Ljubljana) · odmevnost 18/100
-  Glasbeni dogodek Balkan Clash – Xmas Edition v Ljubljani 27. 12. 2026 ob 20.00.
-  `neznano`
-
-- **Jazz Kvartet: Vasja Ceharija** — 2026-12-27, Kazina Jazz Club (Ljubljana) · odmevnost 18/100
-  Nastop jazz kvarteta Vasje Ceharije v Kazina Jazz Clubu v Ljubljani 27. 12. 2026.
-  `jazz` · `neznano`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
 - **Manca Fekonja & Peter Mandelj Mejač** — 2026-12-29, Kazina Jazz Club (Ljubljana) · odmevnost 18/100
-  Nastop Mance Fekonja in Petra Mandlja Mejača v Kazina Jazz Clubu v Ljubljani 29. 12. 2026.
-  `jazz` · `neznano`
+  Manca Fekonja in Peter Mandelj Mejač nastopita v Kazina Jazz Clubu v Ljubljani 29. 12. 2026.
+  `jazz klub` · `neznano`
+  <https://dogodki-slovenija.si/en/events/ljubljana/concerts/>
 
-- **Petra Onderuf Quartet (contemporary jazz)** — 2026-12-29, Prulček (Ljubljana) · odmevnost 18/100
-  Koncert sodobnega jazza kvarteta Petre Onderuf v lokalu Prulček v Ljubljani 29. 12. 2026.
-  `jazz` · `neznano`
+- **Novoletni koncert: Od Straussa do Avsenika** — 2026-12-29 19:30, Rdeča dvorana, kavarna Slamič (Ljubljana) · odmevnost 18/100
+  Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 29. 12. 2026 ob 19.30.
+  `novoletni koncert`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Fractalism and Insomniac Events** — 2026-12-30 23:00, Klub Channel Zero (Ljubljana) · odmevnost 18/100
-  Klubski večer Fractalism and Insomniac Events v klubu Channel Zero v Ljubljani 30. 12. 2026 ob 23.00.
-  `klubski večer`
+- **Orto Razpaljotka** — 2026-12-29 20:00, Orto bar (Ljubljana) · odmevnost 18/100
+  Glasbeni večer Orto Razpaljotka v Orto baru v Ljubljani 29. 12. 2026 ob 20.00.
+  `klubski večer` · `neznano`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Hot Club Ljubljana (gypsy swing)** — 2026-12-30, Prulček (Ljubljana) · odmevnost 18/100
-  Nastop zasedbe Hot Club Ljubljana v slogu gypsy swing v lokalu Prulček v Ljubljani 30. 12. 2026.
-  `jazz` · `neznano`
+- **Petra Onderuf Quartet** — 2026-12-29 20:00, Prulček (Ljubljana) · odmevnost 18/100
+  Petra Onderuf Quartet nastopi v lokalu Prulček v Ljubljani 29. 12. 2026 ob 20.00.
+  `klubski koncert`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
+
+- **Fractalism & Insomniac Events: prednovoletno psytrance rajanje** — 2026-12-30 23:00, Klub Channel Zero (Ljubljana) · odmevnost 18/100
+  Psytrance večer v organizaciji Fractalism in Insomniac Events v klubu Channel Zero v Ljubljani 30. 12. 2026 ob 23.00.
+  `klubski večer` · `psytrance`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
 - **Jazz Kvartet: Vasja Ceharija** — 2026-12-30, Kazina Jazz Club (Ljubljana) · odmevnost 18/100
-  Nastop jazz kvarteta Vasje Ceharije v Kazina Jazz Clubu v Ljubljani 30. 12. 2026.
+  Jazz kvartet (Vasja Ceharija) nastopi v Kazina Jazz Clubu v Ljubljani 30. 12. 2026.
   `jazz` · `neznano`
+  <https://dogodki-slovenija.si/en/events/ljubljana/concerts/>
 
-- **Bojan Cvetrežnik Show / Eklektik** — 2027-01-01, Prulček (Ljubljana) · odmevnost 18/100
-  Nastop Bojan Cvetrežnik Show / Eklektik v lokalu Prulček v Ljubljani 1. 1. 2027.
-  `neznano`
+- **Novoletni koncert: Od Straussa do Avsenika** — 2026-12-30 19:30, Rdeča dvorana, kavarna Slamič (Ljubljana) · odmevnost 18/100
+  Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 30. 12. 2026 ob 19.30.
+  `novoletni koncert`
+  <https://dogodki-slovenija.si/dogodki/ljubljana/>
 
-- **Carina / Anonimus / Neki mladci brez imena** — 2027-01-01 21:30, Menza pri koritu (Ljubljana) · odmevnost 18/100
-  Koncert zasedb Carina, Anonimus in Neki mladci brez imena v Menzi pri koritu v Ljubljani 1. 1. 2027 ob 21.30.
-  `klubski koncert`
+## Kultura (88)
 
-## Kultura (143)
+- **Sprevod Dedka Mraza** — 2026-12-28 17:00, Središče Ljubljane (Ljubljana) · odmevnost 79/100
+  Sprevod Dedka Mraza po središču Ljubljane 28. 12. 2026 ob 17.00.
+  `na prostem` · `za družine`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Novoletni ognjemet** — 2027-01-01 00:00, Ljubljanski grad (Ljubljana) · odmevnost 90/100
-  Novoletni ognjemet z Ljubljanskega gradu 1. 1. 2027 ob 00.00.
-  `na prostem` · `silvestrsko`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
+- **Sprevod Dedka Mraza** — 2026-12-29 17:00, Središče Ljubljane (Ljubljana) · odmevnost 79/100
+  Sprevod Dedka Mraza po središču Ljubljane 29. 12. 2026 ob 17.00.
+  `na prostem` · `za družine`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Sprevodi Dedka Mraza po mestu** — 2026-12-26 17:00, Staro mestno jedro in Kongresni trg (Ljubljana) · odmevnost 75/100
-  Sprevod Dedka Mraza po starem mestnem jedru in Kongresnem trgu v Ljubljani 26. 12. 2026 ob 17.00.
-  `za družine` · `na prostem` · `tradicionalno`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
+- **Pepelka (balet)** — 2026-12-30 18:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 64/100
+  Balet Pepelka v Gallusovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.
+  `balet` · `velika dvorana`
+  <https://vstopnice.cd-cc.si/en/venue/38/gallusova-dvorana/3-1-1-1.html>
 
-- **Hrestač - Božična zgodba (balet)** — 2026-12-28 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 63/100
-  Balet Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 28. 12. 2026 ob 18.00.
-  `balet` · `praznična klasika`
-  <https://opera.mojekarte.si/>
+- **Pepelka (balet)** — 2026-12-31 12:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 64/100
+  Balet Pepelka v Gallusovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 12.00.
+  `balet` · `velika dvorana`
+  <https://vstopnice.cd-cc.si/en/venue/38/gallusova-dvorana/3-1-1-1.html>
 
-- **Hrestač - Božična zgodba (balet)** — 2026-12-29 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 63/100
-  Balet Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 29. 12. 2026 ob 18.00.
-  `balet` · `praznična klasika`
-  <https://opera.mojekarte.si/>
+- **Silvestrovanje za otroke** — 2026-12-31 16:00, Kongresni trg (Ljubljana) · odmevnost 62/100
+  Silvestrovanje za otroke na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 16.00.
+  `za otroke` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Hrestač - Božična zgodba (balet)** — 2026-12-30 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 63/100
-  Balet Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 30. 12. 2026 ob 18.00.
-  `balet` · `praznična klasika`
-  <https://opera.mojekarte.si/>
+- **Hrestač - Božična zgodba** — 2026-12-31 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 60/100
+  Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 31. 12. 2026 ob 18.00.
+  `balet` · `praznično`
+  <https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html>
 
-- **Hrestač - Božična zgodba (balet)** — 2026-12-31 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 63/100
-  Balet Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 31. 12. 2026 ob 18.00.
-  `balet` · `silvestrski termin`
-  <https://opera.mojekarte.si/>
+- **Hrestač - Božična zgodba** — 2026-12-28 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 57/100
+  Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 28. 12. 2026 ob 18.00.
+  `balet` · `praznično`
+  <https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html>
 
-- **Pepelka (balet, HNK Rijeka)** — 2026-12-30 18:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 62/100
-  Balet HNK Rijeka uprizori Pepelko v Gallusovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.
-  `mednarodni izvajalec` · `balet`
-  <https://ljive.si/dan/2026-12-30>
+- **Hrestač - Božična zgodba** — 2026-12-29 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 57/100
+  Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 29. 12. 2026 ob 18.00.
+  `balet` · `praznično`
+  <https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html>
 
-- **Otroško silvestrovanje** — 2026-12-31 16:00, Kongresni trg (Ljubljana) · odmevnost 62/100
-  Otroško silvestrovanje na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 16.00.
-  `za družine` · `na prostem` · `silvestrsko`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
+- **Hrestač - Božična zgodba** — 2026-12-30 18:00, SNG Opera in balet Ljubljana (Ljubljana) · odmevnost 57/100
+  Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 30. 12. 2026 ob 18.00.
+  `balet` · `praznično`
+  <https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html>
 
-- **Pepelka (balet, HNK Rijeka)** — 2026-12-31 12:00, Cankarjev dom, Gallusova dvorana (Ljubljana) · odmevnost 62/100
-  Balet HNK Rijeka uprizori Pepelko v Gallusovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 12.00.
-  `mednarodni izvajalec` · `balet`
-  <https://ljive.si/dan/2026-12-31>
+- **Cyrano de Bergerac** — 2026-12-31 19:00, SNG Drama Ljubljana, Veliki oder (Litostrojska 56) (Ljubljana) · odmevnost 53/100
+  Predstava Cyrano de Bergerac na Velikem odru SNG Drama Ljubljana 31. 12. 2026 ob 19.00.
+  `silvestrska predstava`
+  <https://ljive.si/gledalisce>
 
-- **Razstava: André Kertész, László Moholy-Nagy, Robert Capa** — 2026-12-26, Galerija Jakopič (Ljubljana) · odmevnost 60/100
-  Razstava z deli Andréja Kertésza, Lászla Moholy-Nagyja in Roberta Cape v Galeriji Jakopič v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava` · `mednarodni avtorji`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Cyrano de Bergerac** — 2026-12-31 19:00, SNG Drama, Veliki oder (Ljubljana) · odmevnost 58/100
-  Predstava Cyrano de Bergerac na Velikem odru SNG Drama v Ljubljani 31. 12. 2026 ob 19.00.
-  `silvestrski termin` · `gledališče`
-  <https://drama.kupikarto.si/index.php>
-
-- **Ta veseli dan ali Matiček se ženi** — 2026-12-31 19:30, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 58/100
+- **Ta veseli dan ali Matiček se ženi** — 2026-12-31 19:30, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 47/100
   Predstava Ta veseli dan ali Matiček se ženi na Velikem odru Mestnega gledališča ljubljanskega 31. 12. 2026 ob 19.30.
-  `silvestrski termin` · `gledališče`
-  <https://mgl.mojekarte.si/>
+  `silvestrska predstava`
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Razstava: Kozmos Kosovel** — 2026-12-26, Cankarjev dom, Galerija CD (Ljubljana) · odmevnost 55/100
-  Razstava Kozmos Kosovel v Galeriji Cankarjevega doma v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
+- **Hrup za odrom** — 2026-12-28 19:30, SNG Drama Ljubljana, Veliki oder (Litostrojska 56) (Ljubljana) · odmevnost 44/100
+  Predstava Hrup za odrom na Velikem odru SNG Drama Ljubljana (Litostrojska 56) 28. 12. 2026 ob 19.30.
+  `gledališče`
+  <https://ljive.si/gledalisce>
 
-- **Addamsovi** — 2026-12-29 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 55/100
+- **Addamsovi** — 2026-12-29 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 44/100
   Predstava Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 29. 12. 2026 ob 19.00.
   `gledališče`
-  <https://mgl.mojekarte.si/>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Addamsovi** — 2026-12-30 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 55/100
+- **Addamsovi** — 2026-12-30 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 44/100
   Predstava Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 30. 12. 2026 ob 19.00.
   `gledališče`
-  <https://mgl.mojekarte.si/>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Skopuh** — 2026-12-30 19:30, SNG Drama, Veliki oder (Ljubljana) · odmevnost 55/100
-  Predstava Skopuh na Velikem odru SNG Drama v Ljubljani 30. 12. 2026 ob 19.30.
+- **Piaf, Edith Piaf: Vesna Pernarčič** — 2026-12-29 20:00, Cankarjev dom, Klub CD (Ljubljana) · odmevnost 43/100
+  Vesna Pernarčič nastopi v predstavi Piaf, Edith Piaf v Klubu CD Cankarjevega doma v Ljubljani 29. 12. 2026 ob 20.00.
   `gledališče`
-  <https://drama.kupikarto.si/index.php>
+  <https://ljive.si/gledalisce>
 
-- **Hrup za odrom** — 2026-12-28 19:30, SNG Drama, Veliki oder (Litostrojska 56) (Ljubljana) · odmevnost 50/100
-  Predstava Hrup za odrom na Velikem odru SNG Drama (Litostrojska 56) v Ljubljani 28. 12. 2026 ob 19.30.
+- **Piaf, Edith Piaf: Vesna Pernarčič** — 2026-12-30 20:30, Cankarjev dom, Klub CD (Ljubljana) · odmevnost 43/100
+  Vesna Pernarčič nastopi v predstavi Piaf, Edith Piaf v Klubu CD Cankarjevega doma v Ljubljani 30. 12. 2026 ob 20.30.
   `gledališče`
-  <https://drama.kupikarto.si/index.php>
+  <https://ljive.si/gledalisce>
 
-- **Letoviška trilogija** — 2026-12-29 19:30, SNG Drama, Veliki oder (Ljubljana) · odmevnost 50/100
-  Predstava Letoviška trilogija na Velikem odru SNG Drama v Ljubljani 29. 12. 2026 ob 19.30.
-  `gledališče`
-  <https://drama.kupikarto.si/index.php>
-
-- **Razstava: BIO 29: Mehka polja** — 2026-12-26, Muzej za arhitekturo in oblikovanje (Ljubljana) · odmevnost 49/100
-  Razstava BIO 29: Mehka polja v Muzeju za arhitekturo in oblikovanje v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava` · `bienale`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Sod, ki je v vodi preživel dve tisočletji** — 2026-12-26, Mestni muzej Ljubljana (Ljubljana) · odmevnost 43/100
-  Razstava Sod, ki je v vodi preživel dve tisočletji, v Mestnem muzeju Ljubljana, na sporedu 26. 12. 2026.
-  `razstava` · `arheologija`
-  <https://ljive.si/dan/2027-01-01>
-
-- **SNG Nova Gorica: Usje se je dalu** — 2026-12-28 19:30, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 43/100
-  SNG Nova Gorica uprizori Usje se je dalu v Linhartovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 19.30.
+- **SNG Nova Gorica: Usje se je dalu** — 2026-12-28 19:30, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 41/100
+  SNG Nova Gorica gostuje s predstavo Usje se je dalu v Linhartovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 19.30.
   `gostovanje`
-  <https://ljive.si/dan/2026-12-28>
+  <https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html>
 
-- **Sprevodi dedka Mraza** — 2026-12-28 17:00, Mini teater (Ljubljana) · odmevnost 43/100
-  Dogodek Sprevodi dedka Mraza, naveden pri Mini teatru v Ljubljani, 28. 12. 2026 ob 17.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-28>
-
-- **Sprevodi dedka Mraza** — 2026-12-29 17:00, Mini teater (Ljubljana) · odmevnost 43/100
-  Dogodek Sprevodi dedka Mraza, naveden pri Mini teatru v Ljubljani, 29. 12. 2026 ob 17.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-29>
-
-- **Sprevodi dedka Mraza** — 2026-12-30 17:00, Mini teater (Ljubljana) · odmevnost 43/100
-  Dogodek Sprevodi dedka Mraza, naveden pri Mini teatru v Ljubljani, 30. 12. 2026 ob 17.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-30>
-
-- **Pokojnik** — 2026-12-28 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 42/100
-  Predstava Pokojnik na Velikem odru Mestnega gledališča ljubljanskega 28. 12. 2026 ob 19.00.
+- **Skopuh** — 2026-12-30 19:30, SNG Drama Ljubljana, Veliki oder (Litostrojska 56) (Ljubljana) · odmevnost 40/100
+  Predstava Skopuh na Velikem odru SNG Drama Ljubljana 30. 12. 2026 ob 19.30.
   `gledališče`
-  <https://mgl.mojekarte.si/>
+  <https://ljive.si/gledalisce>
 
-- **J. S. Bach: Božični oratorij** — 2026-12-29 18:30, Cerkev sv. Jakoba (Ljubljana) · odmevnost 41/100
-  Izvedba Bachovega Božičnega oratorija v cerkvi sv. Jakoba v Ljubljani 29. 12. 2026 ob 18.30.
-  `klasična glasba`
-  <https://dogodki-slovenija.si/dogodki/ljubljana/veseli-december-2026/>
-
-- **(Totalno) katastrofalna večerja - silvestrska predstava** — 2026-12-31 19:30, Šentjakobsko gledališče (Ljubljana) · odmevnost 41/100
-  Silvestrska predstava (Totalno) katastrofalna večerja v Šentjakobskem gledališču v Ljubljani 31. 12. 2026 ob 19.30.
-  `silvestrsko` · `gledališče`
-  <https://www.sentjakobsko-gledalisce.si/vstopnice>
-
-- **Silvestrska predstava: Veličastna!** — 2026-12-31 20:00, SiTi Teater BTC (Ljubljana) · odmevnost 41/100
-  Silvestrska predstava Veličastna! v SiTi Teatru BTC v Ljubljani 31. 12. 2026 ob 20.00.
-  `silvestrsko` · `gledališče`
-  <https://sititeater.mojekarte.si/>
-
-- **Razstava: Ciril Jazbec: Pošasti pomladi** — 2026-12-26, Cankarjev dom, Mala galerija (Ljubljana) · odmevnost 38/100
-  Razstava Cirila Jazbeca Pošasti pomladi v Mali galeriji Cankarjevega doma v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: France Podrekar (1887-1964)** — 2026-12-26, Narodna galerija (Ljubljana) · odmevnost 38/100
-  Razstava o Francetu Podrekarju (1887-1964) v Narodni galeriji v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Maske: Od rituala do karnevala** — 2026-12-26, Slovenski etnografski muzej (Ljubljana) · odmevnost 38/100
-  Razstava Maske: Od rituala do karnevala v Slovenskem etnografskem muzeju v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Božič v Ljubljani (simfoniki Cantabile)** — 2026-12-27 19:00, Grand Hotel Union, Velika dvorana (Ljubljana) · odmevnost 38/100
-  Božični koncert simfonikov Cantabile v Veliki dvorani Grand Hotela Union v Ljubljani 27. 12. 2026 ob 19.00.
-  `praznični koncert`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Lisička sestrička** — 2026-12-28, Cankarjev dom (Ljubljana) · odmevnost 38/100
-  Dogodek Lisička sestrička v Cankarjevem domu v Ljubljani 28. 12. 2026.
-  `praznični program` · `neznano`
-  <https://www.cd-cc.si/praznicni-december-v-cankarju>
-
-- **Klasični Artač** — 2026-12-29 18:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 38/100
-  Dogodek Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 29. 12. 2026 ob 18.00.
-  `praznični program`
-  <https://ljive.si/dan/2026-12-29>
-
-- **Piaf, Edith Piaf (Vesna Pernarčič)** — 2026-12-29 20:00, Cankarjev dom, Klub CD (Ljubljana) · odmevnost 38/100
-  Predstava Piaf, Edith Piaf z Vesno Pernarčič v Klubu CD Cankarjevega doma v Ljubljani 29. 12. 2026 ob 20.00.
-  `glasbeno gledališče`
-  <https://ljive.si/dan/2026-12-29>
-
-- **Klasični Artač** — 2026-12-30 18:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 38/100
-  Dogodek Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.
-  `praznični program`
-  <https://ljive.si/dan/2026-12-30>
-
-- **Medeja** — 2026-12-30 19:30, Slovensko mladinsko gledališče, Zgornja dvorana (Ljubljana) · odmevnost 38/100
-  Predstava Medeja v Zgornji dvorani Slovenskega mladinskega gledališča v Ljubljani 30. 12. 2026 ob 19.30.
-  `gledališče`
-  <https://ljive.si/dan/2026-12-30>
-
-- **Piaf, Edith Piaf (Vesna Pernarčič)** — 2026-12-30 20:30, Cankarjev dom, Klub CD (Ljubljana) · odmevnost 38/100
-  Predstava Piaf, Edith Piaf z Vesno Pernarčič v Klubu CD Cankarjevega doma v Ljubljani 30. 12. 2026 ob 20.30.
-  `glasbeno gledališče`
-  <https://ljive.si/dan/2026-12-30>
+- **Jazz** — 2026-12-31 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 38/100
+  Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 31. 12. 2026 ob 20.00.
+  `silvestrska predstava`
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
 - **Klasični Artač** — 2026-12-31 18:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 38/100
-  Dogodek Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 18.00.
-  `silvestrski termin`
-  <https://ljive.si/dan/2026-12-31>
+  Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 18.00.
+  `neznano`
+  <https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html>
 
-- **Odprti zakon** — 2026-12-31 18:30, Španski borci (Ljubljana) · odmevnost 38/100
-  Predstava Odprti zakon v Španskih borcih v Ljubljani 31. 12. 2026 ob 18.30.
-  `silvestrski termin`
-  <https://ljive.si/dan/2026-12-31>
+- **Sto nas je** — 2026-12-31 20:00, SNG Drama Ljubljana, Mala Drama (Litostrojska 56) (Ljubljana) · odmevnost 38/100
+  Predstava Sto nas je v Mali Drami SNG Drama Ljubljana 31. 12. 2026 ob 20.00.
+  `silvestrska predstava`
+  <https://ljive.si/gledalisce>
 
-- **Sto nas je** — 2026-12-31 20:00, SNG Drama, Mala Drama (Ljubljana) · odmevnost 38/100
-  Predstava Sto nas je v Mali Drami SNG Drama v Ljubljani 31. 12. 2026 ob 20.00.
-  `silvestrski termin` · `gledališče`
-  <https://drama.kupikarto.si/index.php>
+- **Veličastna!** — 2026-12-31 20:00, SiTi Teater BTC (Ljubljana) · odmevnost 36/100
+  Predstava Veličastna! v SiTi Teatru BTC v Ljubljani 31. 12. 2026 ob 20.00.
+  `silvestrska predstava`
+  <https://ljive.si/gledalisce>
 
-- **Lajnarji v stari Ljubljani** — 2026-12-26 16:00, Staro mestno jedro (Ljubljana) · odmevnost 36/100
-  Nastop lajnarjev v starem mestnem jedru Ljubljane 26. 12. 2026 ob 16.00.
-  `na prostem`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
-
-- **Razstava: Enigma Gregor Perušek (1887-1940)** — 2026-12-26, Moderna galerija (Ljubljana) · odmevnost 36/100
-  Razstava Enigma Gregor Perušek (1887-1940) v Moderni galeriji v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: V imenu gline: 50 let italijanske umetniške keramike** — 2026-12-26, Narodni muzej Slovenije, Muzejska (Ljubljana) · odmevnost 36/100
-  Razstava o 50 letih italijanske umetniške keramike v Narodnem muzeju Slovenije na Muzejski v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Žive jaslice z božično zgodbo** — 2026-12-26 17:00, Terme Snovik, Laze v Tuhinju (Kamnik) · odmevnost 36/100
-  Žive jaslice z božično zgodbo v Termah Snovik (Laze v Tuhinju, Kamnik) 26. 12. 2026 ob 17.00.
-  `žive jaslice` · `za družine`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-program-v-regiji-osrednja-slovenija>
-
-- **Dragi Drago 10.0: Silvestrski poljub** — 2026-12-26 19:30, Pionirski teater (Ljubljana) · odmevnost 35/100
-  Dogodek Dragi Drago 10.0: Silvestrski poljub v Pionirskem teatru v Ljubljani 26. 12. 2026 ob 19.30.
-  `praznična predstava`
-  <https://ljive.si/dan/2026-12-26>
-
-- **Jamski človek** — 2026-12-26 20:00, SiTi Teater BTC (Ljubljana) · odmevnost 35/100
-  Predstava Jamski človek v SiTi Teatru BTC v Ljubljani 26. 12. 2026 ob 20.00.
+- **Pokojnik** — 2026-12-28 19:00, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 35/100
+  Predstava Pokojnik na Velikem odru Mestnega gledališča ljubljanskega 28. 12. 2026 ob 19.00.
   `gledališče`
-  <https://sititeater.mojekarte.si/>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Razstava jaslic** — 2026-12-26 09:00, Ljubljanski grad, Grajska kapela (Ljubljana) · odmevnost 35/100
-  Razstava jaslic v grajski kapeli Ljubljanskega gradu 26. 12. 2026 od 9.00.
-  `razstava` · `praznično`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
+- **Klasični Artač** — 2026-12-29 18:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 35/100
+  Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 29. 12. 2026 ob 18.00.
+  `neznano`
+  <https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html>
 
-- **Praznični Repki z obiskom Dedka mraza** — 2026-12-27 11:00, SiTi Teater BTC (Ljubljana) · odmevnost 35/100
-  Otroška predstava Praznični Repki z obiskom Dedka Mraza v SiTi Teatru BTC v Ljubljani 27. 12. 2026 ob 11.00.
-  `za otroke`
-  <https://sititeater.mojekarte.si/>
-
-- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-28 16:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 35/100
-  Lutkovna predstava Bikec Ferdinand s pozdravom Dedka Mraza v Lutkovnem gledališču Ljubljana 28. 12. 2026 ob 16.00.
-  `za otroke`
-  <https://www.lgl.si/spored-predstav>
-
-- **Sto nas je** — 2026-12-28 20:00, SNG Drama, Mala Drama (Ljubljana) · odmevnost 35/100
-  Predstava Sto nas je v Mali Drami SNG Drama v Ljubljani 28. 12. 2026 ob 20.00.
+- **Letoviška trilogija** — 2026-12-29 19:30, SNG Drama Ljubljana, Veliki oder (Litostrojska 56) (Ljubljana) · odmevnost 35/100
+  Predstava Letoviška trilogija na Velikem odru SNG Drama Ljubljana 29. 12. 2026 ob 19.30.
   `gledališče`
-  <https://drama.kupikarto.si/index.php>
+  <https://ljive.si/gledalisce>
 
-- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-29 11:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 35/100
-  Lutkovna predstava Bikec Ferdinand s pozdravom Dedka Mraza v Lutkovnem gledališču Ljubljana 29. 12. 2026 ob 11.00.
-  `za otroke`
-  <https://www.lgl.si/spored-predstav>
+- **Klasični Artač** — 2026-12-30 18:00, Cankarjev dom, Linhartova dvorana (Ljubljana) · odmevnost 35/100
+  Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.
+  `neznano`
+  <https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html>
 
-- **Nam se to ne more zgodit** — 2026-12-29 20:00, SNG Drama, Mala Drama (Ljubljana) · odmevnost 35/100
-  Predstava Nam se to ne more zgodit v Mali Drami SNG Drama v Ljubljani 29. 12. 2026 ob 20.00.
+- **Morje** — 2027-01-04 19:30, Mestno gledališče ljubljansko, Veliki oder (Ljubljana) · odmevnost 35/100
+  Predstava Morje na Velikem odru Mestnega gledališča ljubljanskega 4. 1. 2027 ob 19.30.
   `gledališče`
-  <https://drama.kupikarto.si/index.php>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-30 11:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 35/100
-  Lutkovna predstava Bikec Ferdinand s pozdravom Dedka Mraza v Lutkovnem gledališču Ljubljana 30. 12. 2026 ob 11.00.
-  `za otroke`
-  <https://www.lgl.si/spored-predstav>
+- **Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape** — 2027-01-03 16:30, Galerija Jakopič (Ljubljana) · odmevnost 34/100
+  Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape v Galeriji Jakopič v Ljubljani 3. 1. 2027 ob 16.30.
+  `vodstvo` · `mednarodni avtorji`
+  <https://mgml.si/sl/dogodki/>
 
-- **Ivana pred morjem** — 2026-12-30 20:00, SNG Drama, Mala Drama (Ljubljana) · odmevnost 35/100
-  Predstava Ivana pred morjem v Mali Drami SNG Drama v Ljubljani 30. 12. 2026 ob 20.00.
+- **Ex** — 2026-12-28 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 31/100
+  Predstava Ex na Mali sceni Mestnega gledališča ljubljanskega 28. 12. 2026 ob 20.00.
   `gledališče`
-  <https://drama.kupikarto.si/index.php>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-31 16:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 35/100
-  Lutkovna predstava Bikec Ferdinand s pozdravom Dedka Mraza v Lutkovnem gledališču Ljubljana 31. 12. 2026 ob 16.00.
-  `za otroke`
-  <https://www.lgl.si/spored-predstav>
-
-- **Jazz (predstava)** — 2026-12-31 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 33/100
-  Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 31. 12. 2026 ob 20.00.
-  `silvestrski termin` · `gledališče`
-  <https://mgl.mojekarte.si/>
-
-- **Virus patološke dobrote** — 2026-12-31, Cankarjev dom (Ljubljana) · odmevnost 33/100
-  Dogodek Virus patološke dobrote v Cankarjevem domu v Ljubljani 31. 12. 2026.
-  `praznični program` · `neznano`
-  <https://www.cd-cc.si/praznicni-december-v-cankarju>
-
-- **Hrestač (Mini teater)** — 2026-12-26 11:00, Mini teater (Ljubljana) · odmevnost 31/100
-  Predstava Hrestač v Mini teatru v Ljubljani 26. 12. 2026 ob 11.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-26>
-
-- **10. obletnica Centra za poezijo Tomaža Šalamuna** — 2026-12-27 17:00, Center za poezijo Tomaža Šalamuna (Ljubljana) · odmevnost 31/100
-  Dogodek ob 10. obletnici Centra za poezijo Tomaža Šalamuna v Ljubljani 27. 12. 2026 ob 17.00.
-  `obletnica` · `literatura`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Hamnet** — 2026-12-27 19:00, Kinodvor (Ljubljana) · odmevnost 31/100
-  Projekcija filma Hamnet v Kinodvoru v Ljubljani 27. 12. 2026 ob 19.00.
-  `kino`
-  <https://www.kinodvor.org/spored/>
-
-- **Hrestač (Mini teater)** — 2026-12-27 11:00, Mini teater (Ljubljana) · odmevnost 31/100
-  Predstava Hrestač v Mini teatru v Ljubljani 27. 12. 2026 ob 11.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Pravljični pohod v Star maln z lanternami** — 2026-12-26 17:00, Parkirišče pri Štirni, Betajnova (Vrhnika) · odmevnost 30/100
-  Pravljični pohod z lanternami v Star maln z zbiriščem na parkirišču pri Štirni (Betajnova, Vrhnika) 26. 12. 2026 ob 17.00.
-  `za družine` · `na prostem`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki>
-
-- **Razstava: Skozi čas** — 2026-12-26, Narodna galerija (Ljubljana) · odmevnost 30/100
-  Razstava Skozi čas v Narodni galeriji v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: untranquil now** — 2026-12-26, Cukrarna (Ljubljana) · odmevnost 30/100
-  Razstava untranquil now v Cukrarni v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Ana Mraz in prijatelji** — 2026-12-27 10:00, Krekov trg (Ljubljana) · odmevnost 30/100
-  Dogodek Ana Mraz in prijatelji na Krekovem trgu v Ljubljani 27. 12. 2026 ob 10.00.
-  `na prostem`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani>
-
-- **Mateja Starič: Leteči Kranjec** — 2026-12-27 20:00, Cankarjev dom, Dvorana Duše Počkaj (Ljubljana) · odmevnost 30/100
-  Predstava Leteči Kranjec (Mateja Starič) v Dvorani Duše Počkaj Cankarjevega doma v Ljubljani 27. 12. 2026 ob 20.00.
-  `gledališče`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Pozor, MINA! (stand-up)** — 2026-12-27 19:30, Pionirski teater (Ljubljana) · odmevnost 30/100
-  Stand-up nastop Pozor, MINA! v Pionirskem teatru v Ljubljani 27. 12. 2026 ob 19.30.
-  `stand-up`
-  <https://ljive.si/dan/2026-12-27>
-
-- **EX** — 2026-12-28 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 30/100
-  Predstava EX na Mali sceni Mestnega gledališča ljubljanskega 28. 12. 2026 ob 20.00.
-  `gledališče`
-  <https://mgl.mojekarte.si/>
-
-- **Ne Carmen!** — 2026-12-28 19:30, Slovensko mladinsko gledališče, Zgornja dvorana (Ljubljana) · odmevnost 30/100
+- **Ne Carmen!** — 2026-12-28 19:30, Slovensko mladinsko gledališče, Zgornja dvorana (Ljubljana) · odmevnost 31/100
   Predstava Ne Carmen! v Zgornji dvorani Slovenskega mladinskega gledališča v Ljubljani 28. 12. 2026 ob 19.30.
   `gledališče`
-  <https://ljive.si/dan/2026-12-28>
+  <https://ljive.si/gledalisce>
 
-- **Obisk Dedka Mraza** — 2026-12-28 18:00, Tržnica Medvode (Medvode) · odmevnost 30/100
-  Obisk Dedka Mraza na tržnici v Medvodah 28. 12. 2026 ob 18.00.
-  `za otroke` · `lokalna prireditev`
-  <https://www.mojaobcina.si/medvode/dogodki/>
+- **Sto nas je** — 2026-12-28 20:00, SNG Drama Ljubljana, Mala Drama (Litostrojska 56) (Ljubljana) · odmevnost 31/100
+  Predstava Sto nas je v Mali Drami SNG Drama Ljubljana 28. 12. 2026 ob 20.00.
+  `gledališče`
+  <https://ljive.si/gledalisce>
 
-- **Leta** — 2026-12-29 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 30/100
+- **Leta** — 2026-12-29 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 31/100
   Predstava Leta na Mali sceni Mestnega gledališča ljubljanskega 29. 12. 2026 ob 20.00.
   `gledališče`
-  <https://mgl.mojekarte.si/>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Mateja Starič: Leteči Kranjec** — 2026-12-29 20:00, Cankarjev dom, Dvorana Duše Počkaj (Ljubljana) · odmevnost 30/100
-  Predstava Leteči Kranjec (Mateja Starič) v Dvorani Duše Počkaj Cankarjevega doma v Ljubljani 29. 12. 2026 ob 20.00.
+- **Nam se to ne more zgodit** — 2026-12-29 20:00, SNG Drama Ljubljana, Mala Drama (Litostrojska 56) (Ljubljana) · odmevnost 31/100
+  Predstava Nam se to ne more zgodit v Mali Drami SNG Drama Ljubljana 29. 12. 2026 ob 20.00.
   `gledališče`
-  <https://ljive.si/dan/2026-12-29>
+  <https://ljive.si/gledalisce>
 
-- **Jazz (predstava)** — 2026-12-30 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 30/100
+- **Ivana pred morjem** — 2026-12-30 20:00, SNG Drama Ljubljana, Mala Drama (Litostrojska 56) (Ljubljana) · odmevnost 31/100
+  Predstava Ivana pred morjem v Mali Drami SNG Drama Ljubljana 30. 12. 2026 ob 20.00.
+  `gledališče`
+  <https://ljive.si/gledalisce>
+
+- **Jazz** — 2026-12-30 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 31/100
   Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 30. 12. 2026 ob 20.00.
   `gledališče`
-  <https://ljive.si/dan/2026-12-30>
+  <https://ljive.si/gledalisce>
 
-- **Mateja Starič: Leteči Kranjec** — 2026-12-30 20:00, Cankarjev dom, Dvorana Duše Počkaj (Ljubljana) · odmevnost 30/100
-  Predstava Leteči Kranjec (Mateja Starič) v Dvorani Duše Počkaj Cankarjevega doma v Ljubljani 30. 12. 2026 ob 20.00.
+- **Medeja** — 2026-12-30 19:30, Slovensko mladinsko gledališče, Zgornja dvorana (Ljubljana) · odmevnost 31/100
+  Predstava Medeja v Zgornji dvorani Slovenskega mladinskega gledališča v Ljubljani 30. 12. 2026 ob 19.30.
   `gledališče`
-  <https://ljive.si/dan/2026-12-30>
+  <https://ljive.si/gledalisce>
 
-- **Razstava: Graditeljice: Izbor iz zbirk** — 2026-12-26, Muzej sodobne umetnosti Metelkova (Ljubljana) · odmevnost 29/100
-  Razstava Graditeljice: Izbor iz zbirk v Muzeju sodobne umetnosti Metelkova v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Ko se veselje spremeni v steklo** — 2026-12-26, Narodni muzej Slovenije, Metelkova (Ljubljana) · odmevnost 29/100
-  Razstava Ko se veselje spremeni v steklo v Narodnem muzeju Slovenije na Metelkovi v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Strip Core 8926** — 2026-12-26, Mestna galerija Ljubljana (Ljubljana) · odmevnost 29/100
-  Razstava Strip Core 8926 v Mestni galeriji Ljubljana, na sporedu 26. 12. 2026.
-  `razstava` · `strip`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Ko bo tega enkrat konec** — 2026-12-29 19:30, Slovensko mladinsko gledališče, Pošta (Ljubljana) · odmevnost 29/100
-  Predstava Ko bo tega enkrat konec v prostoru Pošta Slovenskega mladinskega gledališča v Ljubljani 29. 12. 2026 ob 19.30.
+- **Človek v morju** — 2027-01-04 20:00, Mestno gledališče ljubljansko, Mala scena (Ljubljana) · odmevnost 31/100
+  Predstava Človek v morju na Mali sceni Mestnega gledališča ljubljanskega 4. 1. 2027 ob 20.00.
   `gledališče`
-  <https://ljive.si/dan/2026-12-29>
+  <https://mgl.mojekarte.si/si/celotna-ponudba.html>
 
-- **Praznični večer z živimi jaslicami** — 2026-12-26, null (Kamnik) · odmevnost 28/100
-  Praznični večer z živimi jaslicami v Kamniku 26. 12. 2026.
-  `žive jaslice` · `neznano`
-  <https://www.kamnik.si/objava/1423824>
+- **Ana Mraz s prijatelji** — 2026-12-28 10:00, Krekov trg (Ljubljana) · odmevnost 30/100
+  Prireditev Ana Mraz s prijatelji na Krekovem trgu v Ljubljani 28. 12. 2026 ob 10.00.
+  `za otroke` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Slovesnost v počastitev dneva samostojnosti in enotnosti** — 2026-12-26 13:00, Cerkev sv. Trojice, Pot na Košace (Vrhnika) · odmevnost 26/100
-  Slovesnost ob dnevu samostojnosti in enotnosti pri cerkvi sv. Trojice na Vrhniki 26. 12. 2026 ob 13.00.
-  `državni praznik`
-  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki>
+- **Ana Mraz s prijatelji** — 2026-12-29 10:00, Krekov trg (Ljubljana) · odmevnost 30/100
+  Prireditev Ana Mraz s prijatelji na Krekovem trgu v Ljubljani 29. 12. 2026 ob 10.00.
+  `za otroke` · `na prostem`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Novoletni koncert: Od Straussa do Avsenika** — 2026-12-28 19:30, Kavarna Slamič, Rdeča dvorana (Ljubljana) · odmevnost 26/100
-  Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani Kavarne Slamič v Ljubljani 28. 12. 2026 ob 19.30.
-  `novoletni koncert`
-  <https://dogodki-slovenija.si/dogodki/ljubljana/veseli-december-2026/>
+- **Slovenska vicoteka v Medvodah** — 2026-12-29 19:00, Kulturni dom Medvode (Medvode) · odmevnost 30/100
+  Prireditev Slovenska vicoteka v Kulturnem domu Medvode 29. 12. 2026 ob 19.00.
+  `humor` · `lokalna prireditev`
+  <https://www.mojaobcina.si/medvode/dogodki/>
 
-- **Otroško silvestrovanje** — 2026-12-30 17:00, Odiseja, Dvorana 12 (Ljubljana) · odmevnost 25/100
-  Otroško silvestrovanje v dvorani 12 Odiseje v Ljubljani 30. 12. 2026 ob 17.00.
-  `za otroke`
-  <https://ljive.si/dan/2026-12-30>
-
-- **Pevske jaslice pri sv. Primožu** — 2026-12-30, Cerkev sv. Primoža nad Kamnikom (Kamnik) · odmevnost 24/100
-  Pevske jaslice v cerkvi sv. Primoža nad Kamnikom 30. 12. 2026.
-  `lokalna prireditev` · `neznano`
-  <https://www.kamnik.si/objava/1423824>
-
-- **Razstava: Dr. Anica Cevc (1926-2011)** — 2026-12-26, Narodna galerija (Ljubljana) · odmevnost 23/100
-  Razstava, posvečena dr. Anici Cevc (1926-2011), v Narodni galeriji v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Konec** — 2026-12-26, Muzej sodobne umetnosti Metelkova (Ljubljana) · odmevnost 23/100
-  Razstava Konec v Muzeju sodobne umetnosti Metelkova v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Lene Lekše: Taktike spotikanja** — 2026-12-26, Muzej sodobne umetnosti Metelkova (Ljubljana) · odmevnost 23/100
-  Razstava Lene Lekše Taktike spotikanja v Muzeju sodobne umetnosti Metelkova v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Liza Hribar (1913-1996), kiparka** — 2026-12-26, Mestni muzej Ljubljana (Ljubljana) · odmevnost 23/100
-  Razstava o kiparki Lizi Hribar (1913-1996) v Mestnem muzeju Ljubljana, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Razstava: Shirin Salehi: HUM, HUM, HUM** — 2026-12-26, MGLC, Grad Tivoli (Ljubljana) · odmevnost 23/100
-  Razstava Shirin Salehi HUM, HUM, HUM v MGLC na Gradu Tivoli v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
-
-- **Dežela la la** — 2026-12-27 11:00, Kinodvor (Ljubljana) · odmevnost 23/100
-  Projekcija filma Dežela la la v Kinodvoru v Ljubljani 27. 12. 2026 ob 11.00.
-  `kino`
-  <https://www.kinodvor.org/spored/>
-
-- **Kino: Gajin svet 3** — 2026-12-28 18:00, Kulturni dom Grosuplje (Grosuplje) · odmevnost 23/100
-  Projekcija filma Gajin svet 3 v Kulturnem domu Grosuplje 28. 12. 2026 ob 18.00.
-  `kino`
-  <https://grosuplje.emesto.si/st-jurij>
-
-- **Bacek Jon 3: Skrivnost Šotnega Dola** — 2026-12-29 10:00, Kinodvor (Ljubljana) · odmevnost 23/100
+- **Bacek Jon 3: Skrivnost Šotnega Dola** — 2026-12-29 10:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 29/100
   Projekcija filma Bacek Jon 3: Skrivnost Šotnega Dola v Kinodvoru v Ljubljani 29. 12. 2026 ob 10.00.
   `kino` · `za otroke`
   <https://www.kinodvor.org/spored/>
 
-- **Škratovske priprave na praznike z obiskom Dedka mraza** — 2026-12-26 11:00, SiTi Teater BTC (Ljubljana) · odmevnost 22/100
-  Otroški dogodek Škratovske priprave na praznike z obiskom Dedka Mraza v SiTi Teatru BTC v Ljubljani 26. 12. 2026 ob 11.00.
+- **Nežka se moži, Matiček pa ženi (silvestrska komedija)** — 2026-12-31 19:30, KUD Pirniče (Medvode) · odmevnost 28/100
+  Silvestrska komedija Nežka se moži, Matiček pa ženi v KUD Pirniče (Medvode) 31. 12. 2026 ob 19.30.
+  `silvestrska predstava` · `lokalna prireditev`
+  <https://www.mojaobcina.si/medvode/dogodki/>
+
+- **Otroško silvestrovanje in obisk Dedka Mraza** — 2026-12-31, Mestno drsališče Grosuplje (Grosuplje) · odmevnost 28/100
+  Otroško silvestrovanje z obiskom Dedka Mraza na mestnem drsališču v Grosupljem 31. 12. 2026.
+  `za otroke` · `neznano`
+  <https://www.grosuplje.si/dogodki>
+
+- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-28 16:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 27/100
+  Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 28. 12. 2026 ob 16.00.
   `za otroke`
-  <https://ljive.si/dan/2026-12-26>
+  <https://lgl.mojekarte.si/en/all.html>
 
-- **Božična sreča** — 2026-12-30 17:00, SiTi Teater BTC (Ljubljana) · odmevnost 22/100
-  Predstava Božična sreča v SiTi Teatru BTC v Ljubljani 30. 12. 2026 ob 17.00.
-  `praznična predstava`
-  <https://sititeater.mojekarte.si/>
+- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-29 11:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 27/100
+  Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 29. 12. 2026 ob 11.00.
+  `za otroke`
+  <https://lgl.mojekarte.si/en/all.html>
 
-- **Gledališka predstava: Nekateri so za vroče** — 2026-12-26 19:00, KUD Oton Župančič Sora (Medvode) · odmevnost 21/100
-  Gledališka predstava Nekateri so za vroče v KUD Oton Župančič Sora (Medvode) 26. 12. 2026 ob 19.00.
-  `lokalna prireditev`
-  <https://www.mojaobcina.si/medvode/dogodki/>
+- **Bikec Ferdinand in pozdrav dedka Mraza** — 2026-12-31 16:00, Lutkovno gledališče Ljubljana, Oder pod zvezdami (Ljubljana) · odmevnost 27/100
+  Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 31. 12. 2026 ob 16.00.
+  `za otroke`
+  <https://lgl.mojekarte.si/en/all.html>
 
-- **Kamnik - mesto, ki živi v spominu: fotografije Petra Nagliča** — 2026-12-26, null (Kamnik) · odmevnost 21/100
-  Predstavitev fotografij Petra Nagliča z naslovom Kamnik - mesto, ki živi v spominu, v Kamniku, datirana 26. 12. 2026.
-  `razstava` · `neznano`
-  <https://www.kamnik.si/objava/1423824>
+- **Slovenka - avtorski stand-up s Salomé** — 2026-12-31 19:00, KUD Svoboda Črnuče (Ljubljana) · odmevnost 26/100
+  Avtorski stand-up Slovenka s Salomé v KUD Svoboda Črnuče v Ljubljani 31. 12. 2026 ob 19.00.
+  `stand-up`
+  <https://www.visitljubljana.com/sl/obiskovalci/prireditve/>
 
-- **Samorastniki: božični koncert in proslava ob dnevu samostojnosti in enotnosti** — 2026-12-26 15:00, Dom sv. Lovrenca, Žalna (Grosuplje) · odmevnost 21/100
-  Božični koncert Samorastnikov in proslava ob dnevu samostojnosti in enotnosti v Domu sv. Lovrenca v Žalni (Grosuplje) 26. 12. 2026 ob 15.00.
-  `lokalna prireditev` · `državni praznik`
-  <https://grosuplje.emesto.si/st-jurij>
-
-- **Voden ogled: Po sledeh Ivana Hribarja** — 2026-12-26 11:00, Zbirališče pred Mestno hišo (Ljubljana) · odmevnost 21/100
-  Voden ogled Po sledeh Ivana Hribarja z zbiriščem pred Mestno hišo v Ljubljani 26. 12. 2026 ob 11.00.
-  `vodstvo`
-  <https://mgml.si/sl/dogodki/>
-
-- **Gledališka predstava: Nekateri so za vroče** — 2026-12-27 19:00, KUD Oton Župančič Sora (Medvode) · odmevnost 21/100
-  Gledališka predstava Nekateri so za vroče v KUD Oton Župančič Sora (Medvode) 27. 12. 2026 ob 19.00.
-  `lokalna prireditev`
-  <https://www.mojaobcina.si/medvode/dogodki/>
-
-- **Impro liga: Umor na božični večer** — 2026-12-27 20:00, Metelkova, Menza pri koritu (Ljubljana) · odmevnost 21/100
-  Improvizacijska predstava Umor na božični večer v Menzi pri koritu na Metelkovi v Ljubljani 27. 12. 2026 ob 20.00.
-  `improvizacija`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Skrivnostni paket (z delavnico Kinodetektivi)** — 2026-12-28 10:00, Kinodvor (Ljubljana) · odmevnost 21/100
-  Projekcija Skrivnostni paket z delavnico Kinodetektivi v Kinodvoru v Ljubljani 28. 12. 2026 ob 10.00.
-  `za otroke` · `delavnica`
+- **Divje jagode** — 2027-01-04 18:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 26/100
+  Projekcija filma Divje jagode v Kinodvoru v Ljubljani 4. 1. 2027 ob 18.00.
+  `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Praznično vodstvo s penino po razstavi France Podrekar** — 2026-12-30 16:30, Narodna galerija (Ljubljana) · odmevnost 21/100
-  Praznično vodstvo s penino po razstavi o Francetu Podrekarju v Narodni galeriji v Ljubljani 30. 12. 2026 ob 16.30.
-  `vodstvo`
-  <https://ljive.si/dan/2026-12-30>
+- **Obisk Dedka Mraza** — 2026-12-28 18:00, Tržnica Medvode (Medvode) · odmevnost 25/100
+  Obisk Dedka Mraza na tržnici v Medvodah 28. 12. 2026 ob 18.00.
+  `za otroke` · `lokalna prireditev`
+  <https://www.mojaobcina.si/medvode/dogodki/>
 
-- **Zgodilo se bo nocoj** — 2026-12-31 21:00, Kinodvor (Ljubljana) · odmevnost 21/100
+- **(Totalno) katastrofalna večerja** — 2026-12-31 19:30, Šentjakobski oder (Ljubljana) · odmevnost 25/100
+  Predstava (Totalno) katastrofalna večerja na Šentjakobskem odru v Ljubljani 31. 12. 2026 ob 19.30.
+  `silvestrska predstava`
+  <https://ljive.si/gledalisce>
+
+- **Budale** — 2026-12-31 18:00, Odiseja, Dvorana 6 (Ljubljana) · odmevnost 25/100
+  Predstava Budale v dvorani 6 na prizorišču Odiseja v Ljubljani 31. 12. 2026 ob 18.00.
+  `silvestrska predstava`
+  <https://ljive.si/gledalisce>
+
+- **Zgodilo se bo nocoj** — 2026-12-31 21:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 25/100
   Projekcija filma Zgodilo se bo nocoj v Kinodvoru v Ljubljani 31. 12. 2026 ob 21.00.
-  `kino` · `silvestrski termin`
+  `kino` · `silvestrski večer`
   <https://www.kinodvor.org/spored/>
 
-- **Kar je treba storiti** — 2026-12-26 18:15, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Kar je treba storiti v Kinodvoru v Ljubljani 26. 12. 2026 ob 18.15.
+- **Fjord** — 2027-01-03 19:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 25/100
+  Projekcija filma Fjord v Kinodvoru v Ljubljani 3. 1. 2027 ob 19.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Minotaver** — 2026-12-26 19:15, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Minotaver v Kinodvoru v Ljubljani 26. 12. 2026 ob 19.15.
-  `kino`
-  <https://www.kinodvor.org/spored/>
+- **Pevske jaslice** — 2026-12-30 17:00, Sv. Primož nad Kamnikom (Kamnik) · odmevnost 24/100
+  Pevske jaslice pri Sv. Primožu nad Kamnikom 30. 12. 2026 ob 17.00.
+  `praznično` · `lokalna prireditev`
+  <https://www.domkulture.org/sl/koledar-prireditev>
 
-- **Planina** — 2026-12-26 16:50, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Planina v Kinodvoru v Ljubljani 26. 12. 2026 ob 16.50.
-  `kino`
-  <https://www.kinodvor.org/spored/>
+- **KINO: Gajin svet 3** — 2026-12-28, Kulturni dom Grosuplje (Grosuplje) · odmevnost 23/100
+  Projekcija filma Gajin svet 3 v Kulturnem domu Grosuplje 28. 12. 2026.
+  `kino` · `neznano`
+  <https://www.grosuplje.si/dogodki>
 
-- **Razstava: Ana Čavić: Nit brez konca** — 2026-12-26, MGLC, Grad Tivoli (Ljubljana) · odmevnost 20/100
-  Razstava Ane Čavić Nit brez konca v MGLC na Gradu Tivoli v Ljubljani, na sporedu 26. 12. 2026.
-  `razstava`
-  <https://ljive.si/dan/2027-01-01>
+- **Otroške delavnice na Starem gradu nad Kamnikom** — 2027-01-02 10:00, Stari grad nad Kamnikom (Kamnik) · odmevnost 21/100
+  Otroške delavnice na Starem gradu nad Kamnikom 2. 1. 2027 ob 10.00.
+  `za otroke` · `delavnica`
+  <https://www.domkulture.org/sl/koledar-prireditev>
 
-- **Očetnjava** — 2026-12-27 17:00, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Očetnjava v Kinodvoru v Ljubljani 27. 12. 2026 ob 17.00.
-  `kino`
-  <https://www.kinodvor.org/spored/>
+- **Otvoritev slikarske razstave Pogledi - razgledi** — 2027-01-04 19:30, Knjižnica Medvode (Medvode) · odmevnost 21/100
+  Otvoritev slikarske razstave Pogledi - razgledi v Knjižnici Medvode 4. 1. 2027 ob 19.30.
+  `razstava` · `lokalna prireditev`
+  <https://www.mojaobcina.si/medvode/dogodki/>
 
-- **Planina** — 2026-12-27 15:45, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Planina v Kinodvoru v Ljubljani 27. 12. 2026 ob 15.45.
-  `kino`
-  <https://www.kinodvor.org/spored/>
-
-- **Minotaver** — 2026-12-28 20:00, Kinodvor (Ljubljana) · odmevnost 20/100
+- **Minotaver** — 2026-12-28 20:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
   Projekcija filma Minotaver v Kinodvoru v Ljubljani 28. 12. 2026 ob 20.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Planina** — 2026-12-28 17:15, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Planina v Kinodvoru v Ljubljani 28. 12. 2026 ob 17.15.
+- **Planina** — 2026-12-28 17:15, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 28. 12. 2026 ob 17.15.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Minotaver** — 2026-12-29 15:15, Kinodvor (Ljubljana) · odmevnost 20/100
+- **Ko bo tega enkrat konec** — 2026-12-29 19:30, Slovensko mladinsko gledališče, Pošta (Ljubljana) · odmevnost 20/100
+  Predstava Ko bo tega enkrat konec na prizorišču Pošta Slovenskega mladinskega gledališča v Ljubljani 29. 12. 2026 ob 19.30.
+  `gledališče`
+  <https://ljive.si/gledalisce>
+
+- **Minotaver** — 2026-12-29 15:15, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
   Projekcija filma Minotaver v Kinodvoru v Ljubljani 29. 12. 2026 ob 15.15.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Planina** — 2026-12-29 17:15, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Planina v Kinodvoru v Ljubljani 29. 12. 2026 ob 17.15.
+- **Planina** — 2026-12-29 17:15, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 29. 12. 2026 ob 17.15.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Črna kroglica** — 2026-12-30 20:00, Kinodvor (Ljubljana) · odmevnost 20/100
+- **Črna kroglica** — 2026-12-30 20:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
   Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 30. 12. 2026 ob 20.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Kar je treba storiti** — 2026-12-30 16:45, Kinodvor (Ljubljana) · odmevnost 20/100
-  Projekcija filma Kar je treba storiti v Kinodvoru v Ljubljani 30. 12. 2026 ob 16.45.
+- **Kar je treba storiti** — 2026-12-30 16:45, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Kar je treba storiti v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 16.45.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Planina** — 2026-12-30 17:45, Kinodvor (Ljubljana) · odmevnost 20/100
+- **Planina** — 2026-12-30 17:45, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
   Projekcija filma Planina v Kinodvoru v Ljubljani 30. 12. 2026 ob 17.45.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Črna kroglica** — 2027-01-01 16:00, Kinodvor (Ljubljana) · odmevnost 20/100
+- **Črna kroglica** — 2027-01-01 16:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
   Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 1. 1. 2027 ob 16.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Javno vodstvo: Delci časa** — 2026-12-26 16:30, Mestni muzej Ljubljana (Ljubljana) · odmevnost 18/100
-  Javno vodstvo Delci časa v Mestnem muzeju Ljubljana 26. 12. 2026 ob 16.30.
-  `vodstvo`
-  <https://mgml.si/sl/dogodki/>
-
-- **Kako je Mambo postal velikan** — 2026-12-26 16:00, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 18/100
-  Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora v Ljubljani 26. 12. 2026 ob 16.00.
+- **Očetnjava** — 2027-01-02 17:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Očetnjava v Kinodvoru v Ljubljani 2. 1. 2027 ob 17.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Medvedkov božični čudež** — 2026-12-26 15:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
-  Projekcija filma Medvedkov božični čudež v Kinodvoru v Ljubljani 26. 12. 2026 ob 15.00.
-  `kino` · `za otroke`
-  <https://www.kinodvor.org/spored/>
-
-- **Razstava Aljažev stolp** — 2026-12-26, Rojstna hiša Jakoba Aljaža (Medvode) · odmevnost 18/100
-  Razstava Aljažev stolp v rojstni hiši Jakoba Aljaža (Medvode), na sporedu 26. 12. 2026.
-  `razstava`
-  <https://www.mojaobcina.si/medvode/dogodki/>
-
-- **Barteater: Skečno novo leto!** — 2026-12-27 18:00, Bar kulture 313 (Medvode) · odmevnost 18/100
-  Predstava Barteatra Skečno novo leto! v Baru kulture 313 (Medvode) 27. 12. 2026 ob 18.00.
-  `lokalna prireditev`
-  <https://www.mojaobcina.si/medvode/dogodki/>
-
-- **Bučko** — 2026-12-27 15:00, Kinodvor (Ljubljana) · odmevnost 18/100
-  Projekcija filma Bučko v Kinodvoru v Ljubljani 27. 12. 2026 ob 15.00.
+- **Planina** — 2027-01-02 16:00, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 2. 1. 2027 ob 16.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Javno vodstvo po razstavi France Podrekar** — 2026-12-27 11:00, Narodna galerija (Ljubljana) · odmevnost 18/100
-  Javno vodstvo po razstavi o Francetu Podrekarju v Narodni galeriji v Ljubljani 27. 12. 2026 ob 11.00.
-  `vodstvo`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Kako je Mambo postal velikan** — 2026-12-27 11:30, Kinodvor (Ljubljana) · odmevnost 18/100
-  Projekcija filma Kako je Mambo postal velikan v Kinodvoru v Ljubljani 27. 12. 2026 ob 11.30.
+- **Črna kroglica** — 2027-01-03 11:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 3. 1. 2027 ob 11.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Profesor Kuzman mlajši** — 2026-12-27, null (Kamnik) · odmevnost 18/100
-  Dogodek Profesor Kuzman mlajši v Kamniku 27. 12. 2026.
-  `neznano`
-  <https://www.kamnik.si/objava/1423824>
-
-- **Seks in smrt v najstniškem taboru** — 2026-12-27 21:40, Kinodvor (Ljubljana) · odmevnost 18/100
-  Projekcija filma Seks in smrt v najstniškem taboru v Kinodvoru v Ljubljani 27. 12. 2026 ob 21.40.
+- **Planina** — 2027-01-03 16:45, Kinodvor, Dvorana (Ljubljana) · odmevnost 20/100
+  Projekcija filma Planina v Kinodvoru v Ljubljani 3. 1. 2027 ob 16.45.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Ženske brez filtra (stand-up)** — 2026-12-27 17:30, Odiseja, dvorana 6 (Ljubljana) · odmevnost 18/100
-  Stand-up nastop Ženske brez filtra v dvorani 6 Odiseje v Ljubljani 27. 12. 2026 ob 17.30.
-  `stand-up`
-  <https://ljive.si/dan/2026-12-27>
-
-- **Kino: Zimske prigode iz živalskega sveta** — 2026-12-28 10:00, Kulturni dom Grosuplje (Grosuplje) · odmevnost 18/100
+- **KINO: Zimske prigode iz živalskega sveta** — 2026-12-28 10:00, Kulturni dom Grosuplje (Grosuplje) · odmevnost 18/100
   Projekcija filma Zimske prigode iz živalskega sveta v Kulturnem domu Grosuplje 28. 12. 2026 ob 10.00.
-  `kino` · `za otroke`
-  <https://grosuplje.emesto.si/st-jurij>
+  `kino`
+  <https://www.grosuplje.si/dogodek/1431039>
 
-- **Vse lahko vidiš** — 2026-12-28 16:30, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Skrivnostni paket** — 2026-12-28 10:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
+  Projekcija filma Skrivnostni paket v Kinodvoru v Ljubljani 28. 12. 2026 ob 10.00.
+  `kino`
+  <https://www.kinodvor.org/spored/>
+
+- **Vse lahko vidiš** — 2026-12-28 16:30, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Vse lahko vidiš v Kinodvoru v Ljubljani 28. 12. 2026 ob 16.30.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Udarni termin** — 2026-12-29 18:10, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Pravljična urica z ustvarjalno delavnico** — 2026-12-29 17:00, Knjižnica Medvode (Medvode) · odmevnost 18/100
+  Pravljična urica z ustvarjalno delavnico v Knjižnici Medvode 29. 12. 2026 ob 17.00.
+  `za otroke` · `delavnica`
+  <https://www.mojaobcina.si/medvode/dogodki/>
+
+- **Udarni termin** — 2026-12-29 18:10, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Udarni termin v Kinodvoru v Ljubljani 29. 12. 2026 ob 18.10.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Vse, kar je narobe s tabo** — 2026-12-29 20:30, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Vse, kar je narobe s tabo** — 2026-12-29 20:30, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Vse, kar je narobe s tabo v Kinodvoru v Ljubljani 29. 12. 2026 ob 20.30.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Zadnja večerja** — 2026-12-29 17:00, Kulturni dom Grosuplje (Grosuplje) · odmevnost 18/100
-  Dogodek Zadnja večerja v Kulturnem domu Grosuplje 29. 12. 2026 ob 17.00.
-  `neznano`
-  <https://www.mojaobcina.si/grosuplje/dogodki/>
+- **Božična sreča** — 2026-12-30 17:00, SiTi Teater BTC (Ljubljana) · odmevnost 18/100
+  Predstava Božična sreča v SiTi Teatru BTC v Ljubljani 30. 12. 2026 ob 17.00.
+  `praznična predstava`
+  <https://ljive.si/gledalisce>
 
-- **Hotel Alkohol** — 2026-12-30 15:10, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Hotel Alkohol** — 2026-12-30 15:10, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Hotel Alkohol v Kinodvoru v Ljubljani 30. 12. 2026 ob 15.10.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Kako je Mambo postal velikan** — 2026-12-30 10:30, Kinodvor (Ljubljana) · odmevnost 18/100
-  Projekcija filma Kako je Mambo postal velikan v Kinodvoru v Ljubljani 30. 12. 2026 ob 10.30.
+- **Kako je Mambo postal velikan** — 2026-12-30 10:30, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 18/100
+  Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 10.30.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Keltska utopija** — 2026-12-30 19:00, Kinodvor (Ljubljana) · odmevnost 18/100
-  Projekcija filma Keltska utopija v Kinodvoru v Ljubljani 30. 12. 2026 ob 19.00.
+- **Keltska utopija** — 2026-12-30 19:00, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 18/100
+  Projekcija filma Keltska utopija v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 19.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Wildwood: Skrivnost prepovedanega gozda** — 2026-12-30 10:00, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Wildwood: Skrivnost prepovedanega gozda** — 2026-12-30 10:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Wildwood: Skrivnost prepovedanega gozda v Kinodvoru v Ljubljani 30. 12. 2026 ob 10.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Budale** — 2026-12-31 18:00, Odiseja, Dvorana 6 (Ljubljana) · odmevnost 18/100
-  Dogodek Budale v dvorani 6 Odiseje v Ljubljani 31. 12. 2026 ob 18.00.
-  `neznano`
-  <https://ljive.si/dan/2026-12-31>
-
-- **Mož iz protja** — 2026-12-31 18:00, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Mož iz protja** — 2026-12-31 18:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 31. 12. 2026 ob 18.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Počitnice v džungli** — 2026-12-31 15:00, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Počitnice v džungli** — 2026-12-31 15:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 31. 12. 2026 ob 15.00.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Mož iz protja** — 2027-01-01 19:15, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Mož iz protja** — 2027-01-01 19:15, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 1. 1. 2027 ob 19.15.
   `kino`
   <https://www.kinodvor.org/spored/>
 
-- **Javno vodstvo: Delci časa** — 2027-01-02 16:30, Mestni muzej Ljubljana (Ljubljana) · odmevnost 18/100
-  Javno vodstvo Delci časa v Mestnem muzeju Ljubljana 2. 1. 2027 ob 16.30.
+- **Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave** — 2027-01-02 16:30, Mestni muzej Ljubljana (Ljubljana) · odmevnost 18/100
+  Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave v Mestnem muzeju Ljubljana 2. 1. 2027 ob 16.30.
   `vodstvo`
   <https://mgml.si/sl/dogodki/>
 
-- **Pingvin in nagajiva zima** — 2027-01-02 10:00, Kinodvor (Ljubljana) · odmevnost 18/100
+- **Pingvin in nagajiva zima** — 2027-01-02 10:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
   Projekcija filma Pingvin in nagajiva zima v Kinodvoru v Ljubljani 2. 1. 2027 ob 10.00.
-  `kino` · `za otroke`
+  `kino`
+  <https://www.kinodvor.org/spored/>
+
+- **Kako je Mambo postal velikan** — 2027-01-03 11:30, Kinodvor, Mala dvorana (Ljubljana) · odmevnost 18/100
+  Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora v Ljubljani 3. 1. 2027 ob 11.30.
+  `kino`
+  <https://www.kinodvor.org/spored/>
+
+- **Počitnice v džungli** — 2027-01-03 15:00, Kinodvor, Dvorana (Ljubljana) · odmevnost 18/100
+  Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 3. 1. 2027 ob 15.00.
+  `kino`
   <https://www.kinodvor.org/spored/>
 
 ## Šport (7)
 
-- **KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)** — 2026-12-30 18:30, Arena Stožice (Ljubljana) · odmevnost 75/100
-  Košarkarska tekma EuroCupa med KK Cedevita Olimpija in Aris Thessaloniki v Areni Stožice v Ljubljani 30. 12. 2026 ob 18.30.
-  `evropsko tekmovanje` · `košarka`
+- **Cedevita Olimpija : Aris Thessaloniki (BKT EuroCup, 12. kolo)** — 2026-12-30 18:30, undefined (Ljubljana) · odmevnost 74/100
+  Košarkarska tekma Cedevita Olimpija : Aris Thessaloniki v 12. kolu BKT EuroCup v Ljubljani 30. 12. 2026 ob 18.30.
+  `mednarodna tekma` · `EuroCup`
+  <https://cedevita.olimpija.com/tekme-cedevita-olimpije/>
 
-- **HK Olimpija Ljubljana : EC Red Bull Salzburg (ICE Hockey League)** — 2026-12-26 18:00, Hala Tivoli (Ljubljana) · odmevnost 67/100
-  Hokejska tekma lige ICE med HK Olimpija in EC Red Bull Salzburg v Hali Tivoli v Ljubljani 26. 12. 2026 ob 18.00.
-  `mednarodna liga` · `hokej`
+- **Cedevita Olimpija : Igokea m:tel (AdmiralBet ABA liga, 14. kolo)** — 2027-01-03 13:00, undefined (Ljubljana) · odmevnost 65/100
+  Košarkarska tekma Cedevita Olimpija : Igokea m:tel v 14. kolu AdmiralBet ABA lige v Ljubljani 3. 1. 2027 ob 13.00.
+  `regionalna liga`
+  <https://cedevita.olimpija.com/tekme-cedevita-olimpije/>
 
-- **KK Cedevita Olimpija : HKK Široki TT Kabeli (Liga ABA)** — 2026-12-27 19:00, Arena Stožice (Ljubljana) · odmevnost 67/100
-  Košarkarska tekma Lige ABA med KK Cedevita Olimpija in HKK Široki TT Kabeli v Areni Stožice v Ljubljani 27. 12. 2026 ob 19.00.
-  `mednarodna liga` · `košarka`
+- **HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)** — 2026-12-30 19:15, undefined (Ljubljana) · odmevnost 54/100
+  Hokejska tekma HK Olimpija Ljubljana : Hydro Fehervar AV19 v ligi ICE Hockey League v Ljubljani 30. 12. 2026 ob 19.15.
+  `mednarodna liga`
+  <https://www.sport-ljubljana.si/dogodki/>
 
-- **HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)** — 2026-12-30 19:15, Hala Tivoli (Ljubljana) · odmevnost 57/100
-  Hokejska tekma lige ICE med HK Olimpija in Hydro Fehervar AV19 v Hali Tivoli v Ljubljani 30. 12. 2026 ob 19.15.
-  `mednarodna liga` · `hokej`
+- **HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV (ICE Hockey League)** — 2027-01-03 15:00, undefined (Ljubljana) · odmevnost 54/100
+  Hokejska tekma HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV v ligi ICE Hockey League v Ljubljani 3. 1. 2027 ob 15.00.
+  `mednarodna liga`
+  <https://www.sport-ljubljana.si/dogodki/>
 
-- **6. Ciklokros Ljubljana** — 2026-12-26 11:00, Stožice (hipodrom) (Ljubljana) · odmevnost 43/100
-  Šesta izvedba kolesarskega dogodka Ciklokros Ljubljana na hipodromu v Stožicah 26. 12. 2026 ob 11.00.
-  `kolesarstvo`
+- **KK Perspektiva Ilirija : KK Bosna (ABA liga)** — 2027-01-04 18:30, undefined (Ljubljana) · odmevnost 46/100
+  Košarkarska tekma KK Perspektiva Ilirija : KK Bosna v ligi ABA v Ljubljani 4. 1. 2027 ob 18.30.
+  `regionalna liga`
+  <https://www.sport-ljubljana.si/dogodki/>
 
-- **KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)** — 2027-01-02 17:30, Hala Tivoli (Ljubljana) · odmevnost 37/100
-  Košarkarska tekma Lige OTP banka med KK Perspektiva Ilirija in Zlatorogom Laško v Hali Tivoli v Ljubljani 2. 1. 2027 ob 17.30.
-  `državna liga` · `košarka`
+- **KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)** — 2027-01-02 17:30, undefined (Ljubljana) · odmevnost 37/100
+  Košarkarska tekma KK Perspektiva Ilirija : Zlatorog Laško v Ligi OTP banka v Ljubljani 2. 1. 2027 ob 17.30.
+  `državna liga`
+  <https://www.sport-ljubljana.si/dogodki/>
 
-- **Pohod po poti Cankarjeve matere** — 2026-12-26 09:00, null (Vrhnika) · odmevnost 28/100
-  Pohod po poti Cankarjeve matere na Vrhniki 26. 12. 2026 ob 9.00.
-  `pohod` · `neznano`
+- **Jutranji pilates/raztezanje/tekoči gibi + Morning flow** — 2027-01-04 08:00, undefined (Medvode) · odmevnost 15/100
+  Jutranja vadba pilatesa, raztezanja in tekočih gibov (Morning flow) v Medvodah 4. 1. 2027 ob 8.00.
+  `rekreacija`
+  <https://www.mojaobcina.si/medvode/dogodki/sport/>
 
 ---
 _Ocene odmevnosti so relativna razvrstitev znotraj tega nabora, ne absolutna resnica._
