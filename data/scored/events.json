@@ -1,147 +1,3679 @@
 [
-{"id":"052b768f37dafd984cbf10586473882511531dc8","kategorija":"glasba","naslov":"Akademski pevski zbor sv. Cecilije: V svitu večne luči (koncert ob 60-letnici)","datum":"2026-12-28","ura":"19:00","prizorisce":"Cerkev sv. Antona Padovanskega","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Akademski pevski zbor sv. Cecilije izvede koncert ob 60-letnici V svitu večne luči v cerkvi sv. Antona Padovanskega v Ljubljani 28. 12. 2026 ob 19.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":3,"medijski_signal":1,"skupaj":41},"znacke":["jubilejni koncert","zborovska glasba"]},
-{"id":"4f9d1aa0c391f1cb9f38a3e76f19f94d9ae566eb","kategorija":"glasba","naslov":"Flirrt, Fehtarji","datum":"2026-12-28","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"],"opis":"Nastop zasedb Flirrt in Fehtarji na Kongresnem trgu v Ljubljani 28. 12. 2026 ob 19.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":4,"redkost":2,"medijski_signal":2,"skupaj":59},"znacke":["na prostem"]},
-{"id":"2b6153b2aa8b2f6db0301ecc3bf8a852656f567b","kategorija":"glasba","naslov":"Ines Erbus","datum":"2026-12-28","ura":"19:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu"],"opis":"Nastop Ines Erbus na Pogačarjevem trgu v Ljubljani 28. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["na prostem"]},
-{"id":"8776899348f65ef34fded1bf5a1f2bba617492b7","kategorija":"glasba","naslov":"Live Queen - Tribute Band","datum":"2026-12-28","ura":"20:00","prizorisce":"The Place","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Tribute zasedba Live Queen nastopi v lokalu The Place v Ljubljani 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":1,"medijski_signal":0,"skupaj":28},"znacke":["tribute"]},
-{"id":"2fac779f23af72b65a98d6a1738ae5df0dbfc0ad","kategorija":"glasba","naslov":"Novoletni koncert: Od Straussa do Avsenika","datum":"2026-12-28","ura":"19:30","prizorisce":"Rdeča dvorana, kavarna Slamič","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 28. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["novoletni koncert"]},
-{"id":"34b817ee5e581ea90239e8aa61fa85772e5c0017","kategorija":"glasba","naslov":"Prednovoletni koncert: DeeJayTime - Back in Time","datum":"2026-12-28","ura":"19:00","prizorisce":"Mestni oder, Pobočje Malega gradu","kraj":"Kamnik","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"],"opis":"Prednovoletni koncert DeeJayTime - Back in Time na Mestnem odru pod Malim gradom v Kamniku 28. 12. 2026 ob 19.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":3,"redkost":2,"medijski_signal":2,"skupaj":55},"znacke":["na prostem"]},
-{"id":"b912601a76111649ef81d230818f303334a5d435","kategorija":"glasba","naslov":"SiTi za dobro musko: Bossa de Novo (dobrodelni)","datum":"2026-12-28","ura":"20:00","prizorisce":"SiTi Teater","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Dobrodelni koncert zasedbe Bossa de Novo v SiTi Teatru v Ljubljani 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["dobrodelno"]},
-{"id":"d7e912140ff3ea2d9ac42ec9901a06db99f1ae4d","kategorija":"glasba","naslov":"Vlatko Stefanovski z Miroslavom Tadićem in gosti","datum":"2026-12-28","ura":"20:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","viri":["https://www.cd-cc.si/kultura/prireditev-drugega-organizatorja/vlatko-stefanovski-z-miroslavom-tadicem-in-gosti","https://www.mojekarte.si/en/venue/38/gallusova-dvorana-cankarjev-dom.html"],"opis":"Vlatko Stefanovski in Miroslav Tadić z gosti nastopijo v Gallusovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":4,"redkost":3,"medijski_signal":3,"skupaj":75},"znacke":["mednarodni izvajalec","velika dvorana"]},
-{"id":"bb8e32de87b10ecedc389199f8a80a62f073a28d","kategorija":"kultura","naslov":"Ana Mraz s prijatelji","datum":"2026-12-28","ura":"10:00","prizorisce":"Krekov trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Prireditev Ana Mraz s prijatelji na Krekovem trgu v Ljubljani 28. 12. 2026 ob 10.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":30},"znacke":["za otroke","na prostem"]},
-{"id":"6b84a3420e729852e857c481106078f9b7a5961c","kategorija":"kultura","naslov":"Bikec Ferdinand in pozdrav dedka Mraza","datum":"2026-12-28","ura":"16:00","prizorisce":"Lutkovno gledališče Ljubljana, Oder pod zvezdami","kraj":"Ljubljana","viri":["https://lgl.mojekarte.si/en/all.html","https://ljive.si/gledalisce"],"opis":"Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 28. 12. 2026 ob 16.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":0,"skupaj":27},"znacke":["za otroke"]},
-{"id":"f0fbd56f8978b0dcef4170d34878268442f42125","kategorija":"kultura","naslov":"Ex","datum":"2026-12-28","ura":"20:00","prizorisce":"Mestno gledališče ljubljansko, Mala scena","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html","https://ljive.si/gledalisce"],"opis":"Predstava Ex na Mali sceni Mestnega gledališča ljubljanskega 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"03226888348ae266b0c9385692a4e6fc61d64410","kategorija":"kultura","naslov":"Hrestač - Božična zgodba","datum":"2026-12-28","ura":"18:00","prizorisce":"SNG Opera in balet Ljubljana","kraj":"Ljubljana","viri":["https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"],"opis":"Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 28. 12. 2026 ob 18.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":1,"medijski_signal":2,"skupaj":57},"znacke":["balet","praznično"]},
-{"id":"1967a3eb0162c9abfbb4309c1358cbd205cc1301","kategorija":"kultura","naslov":"Hrup za odrom","datum":"2026-12-28","ura":"19:30","prizorisce":"SNG Drama Ljubljana, Veliki oder (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Hrup za odrom na Velikem odru SNG Drama Ljubljana (Litostrojska 56) 28. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":3,"redkost":1,"medijski_signal":1,"skupaj":44},"znacke":["gledališče"]},
-{"id":"a692fdf72a2ee77dd50864b0ddf9923173da2f77","kategorija":"kultura","naslov":"KINO: Gajin svet 3","datum":"2026-12-28","ura":null,"prizorisce":"Kulturni dom Grosuplje","kraj":"Grosuplje","viri":["https://www.grosuplje.si/dogodki"],"opis":"Projekcija filma Gajin svet 3 v Kulturnem domu Grosuplje 28. 12. 2026.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":23},"znacke":["kino","neznano"]},
-{"id":"9bc8631deafd6e9f008d4df2be6983fd17dc21aa","kategorija":"kultura","naslov":"KINO: Zimske prigode iz živalskega sveta","datum":"2026-12-28","ura":"10:00","prizorisce":"Kulturni dom Grosuplje","kraj":"Grosuplje","viri":["https://www.grosuplje.si/dogodek/1431039"],"opis":"Projekcija filma Zimske prigode iz živalskega sveta v Kulturnem domu Grosuplje 28. 12. 2026 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"7801424329e62414ba37a0beab9b9fc003e65c63","kategorija":"kultura","naslov":"Minotaver","datum":"2026-12-28","ura":"20:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Minotaver v Kinodvoru v Ljubljani 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"3ab40bab3c8215ea665eb06cdcd751fc2e07f488","kategorija":"kultura","naslov":"Ne Carmen!","datum":"2026-12-28","ura":"19:30","prizorisce":"Slovensko mladinsko gledališče, Zgornja dvorana","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Ne Carmen! v Zgornji dvorani Slovenskega mladinskega gledališča v Ljubljani 28. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"4b5bc635db2812733bc5216ba5482b2c0c178a70","kategorija":"kultura","naslov":"Obisk Dedka Mraza","datum":"2026-12-28","ura":"18:00","prizorisce":"Tržnica Medvode","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Obisk Dedka Mraza na tržnici v Medvodah 28. 12. 2026 ob 18.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["za otroke","lokalna prireditev"]},
-{"id":"0d7a7a3c9e588d632747cc67a1a015249295e125","kategorija":"kultura","naslov":"Planina","datum":"2026-12-28","ura":"17:15","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 28. 12. 2026 ob 17.15.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"d84441bf49a68a05069919dc8a70b5dec7d72ecc","kategorija":"kultura","naslov":"Pokojnik","datum":"2026-12-28","ura":"19:00","prizorisce":"Mestno gledališče ljubljansko, Veliki oder","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html","https://ljive.si/gledalisce"],"opis":"Predstava Pokojnik na Velikem odru Mestnega gledališča ljubljanskega 28. 12. 2026 ob 19.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["gledališče"]},
-{"id":"3b3c838e5659e08859bbfe471d3f0a9bd794e615","kategorija":"kultura","naslov":"Skrivnostni paket","datum":"2026-12-28","ura":"10:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Skrivnostni paket v Kinodvoru v Ljubljani 28. 12. 2026 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"7d71d70578e8f193eb7f7a9809d7316ddbc554cf","kategorija":"kultura","naslov":"SNG Nova Gorica: Usje se je dalu","datum":"2026-12-28","ura":"19:30","prizorisce":"Cankarjev dom, Linhartova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html","https://ljive.si/gledalisce"],"opis":"SNG Nova Gorica gostuje s predstavo Usje se je dalu v Linhartovi dvorani Cankarjevega doma v Ljubljani 28. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":3,"medijski_signal":1,"skupaj":41},"znacke":["gostovanje"]},
-{"id":"c5a0df3fe2d296cd1d2522a058ac55414dcdbb3b","kategorija":"kultura","naslov":"Sprevod Dedka Mraza","datum":"2026-12-28","ura":"17:00","prizorisce":"Središče Ljubljane","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Sprevod Dedka Mraza po središču Ljubljane 28. 12. 2026 ob 17.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":5,"redkost":3,"medijski_signal":3,"skupaj":79},"znacke":["na prostem","za družine"]},
-{"id":"b92b864fabab63eceb35830c26fac1815b55ef0c","kategorija":"kultura","naslov":"Sto nas je","datum":"2026-12-28","ura":"20:00","prizorisce":"SNG Drama Ljubljana, Mala Drama (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Sto nas je v Mali Drami SNG Drama Ljubljana 28. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"570b6076d4c1e5add72bba0950ef26b3540368ab","kategorija":"kultura","naslov":"Vse lahko vidiš","datum":"2026-12-28","ura":"16:30","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Vse lahko vidiš v Kinodvoru v Ljubljani 28. 12. 2026 ob 16.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"8ffd34bee72c02858340f43724815b558bd03001","kategorija":"glasba","naslov":"Čuki","datum":"2026-12-29","ura":"19:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu"],"opis":"Nastop skupine Čuki na Pogačarjevem trgu v Ljubljani 29. 12. 2026 ob 19.30.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":1,"medijski_signal":2,"skupaj":57},"znacke":["na prostem"]},
-{"id":"4cfe27d91c053ef726efe680e61718595464a46d","kategorija":"glasba","naslov":"LSD - Lestvica slovenskih diskotek (Reloaded)","datum":"2026-12-29","ura":"20:00","prizorisce":"The Place","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Glasbeni večer LSD - Lestvica slovenskih diskotek (Reloaded) v lokalu The Place v Ljubljani 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":1,"medijski_signal":0,"skupaj":22},"znacke":["klubski večer"]},
-{"id":"5e6e80526b037f8757d2e2379a2f3b0c4ca83b0c","kategorija":"glasba","naslov":"Manca Fekonja & Peter Mandelj Mejač","datum":"2026-12-29","ura":null,"prizorisce":"Kazina Jazz Club","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"],"opis":"Manca Fekonja in Peter Mandelj Mejač nastopita v Kazina Jazz Clubu v Ljubljani 29. 12. 2026.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["jazz klub","neznano"]},
-{"id":"d402b99e06ec2d8bd6668713adc44428f1adc8e8","kategorija":"glasba","naslov":"Novoletni koncert: Od Straussa do Avsenika","datum":"2026-12-29","ura":"19:30","prizorisce":"Rdeča dvorana, kavarna Slamič","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/","https://slamic.si/koncerti/tradicionalni-novoletni-koncert-1-koncert/"],"opis":"Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 29. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["novoletni koncert"]},
-{"id":"0db53d39e24eee10e50341cca30ced3dae6994b4","kategorija":"glasba","naslov":"Orto Razpaljotka","datum":"2026-12-29","ura":"20:00","prizorisce":"Orto bar","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Glasbeni večer Orto Razpaljotka v Orto baru v Ljubljani 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["klubski večer","neznano"]},
-{"id":"38142640882bdf1fd1d4be682df6c91fd38fa90d","kategorija":"glasba","naslov":"Petra Onderuf Quartet","datum":"2026-12-29","ura":"20:00","prizorisce":"Prulček","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Petra Onderuf Quartet nastopi v lokalu Prulček v Ljubljani 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["klubski koncert"]},
-{"id":"5ebe37de923e8e5a4f3c277744d154fc6469bc70","kategorija":"glasba","naslov":"Prednovoletni koncert: Zala Smolnikar - Zalí in Helena Blagne","datum":"2026-12-29","ura":"19:30","prizorisce":"Mestni oder, Pobočje Malega gradu","kraj":"Kamnik","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"],"opis":"Prednovoletni koncert Zale Smolnikar - Zalí in Helene Blagne na Mestnem odru pod Malim gradom v Kamniku 29. 12. 2026 ob 19.30.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":2,"medijski_signal":2,"skupaj":60},"znacke":["na prostem"]},
-{"id":"dda951f61c47822bab25593f140eaa730bd087c4","kategorija":"glasba","naslov":"SiTi za dobro musko: Bossa de Novo (dobrodelni)","datum":"2026-12-29","ura":"20:00","prizorisce":"SiTi Teater","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Dobrodelni koncert zasedbe Bossa de Novo v SiTi Teatru v Ljubljani 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["dobrodelno"]},
-{"id":"f9bf76f86619ab90b544336ab1f66e73642d8e19","kategorija":"glasba","naslov":"Tabu, Ivan Zak","datum":"2026-12-29","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"],"opis":"Nastop zasedbe Tabu in Ivana Zaka na Kongresnem trgu v Ljubljani 29. 12. 2026 ob 19.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":4,"redkost":2,"medijski_signal":3,"skupaj":72},"znacke":["mednarodni izvajalec","na prostem"]},
-{"id":"21490a00196cd7a98df0e925ab853a9a93b1c37f","kategorija":"kultura","naslov":"Addamsovi","datum":"2026-12-29","ura":"19:00","prizorisce":"Mestno gledališče ljubljansko, Veliki oder","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html"],"opis":"Predstava Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 29. 12. 2026 ob 19.00.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":3,"redkost":1,"medijski_signal":1,"skupaj":44},"znacke":["gledališče"]},
-{"id":"f5a0f7041fec612bd453689c558c58dfddd0a80e","kategorija":"kultura","naslov":"Ana Mraz s prijatelji","datum":"2026-12-29","ura":"10:00","prizorisce":"Krekov trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Prireditev Ana Mraz s prijatelji na Krekovem trgu v Ljubljani 29. 12. 2026 ob 10.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":30},"znacke":["za otroke","na prostem"]},
-{"id":"bcda1e9c2a2c4504449fdfc2a7a66ccfe66217fb","kategorija":"kultura","naslov":"Bacek Jon 3: Skrivnost Šotnega Dola","datum":"2026-12-29","ura":"10:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Bacek Jon 3: Skrivnost Šotnega Dola v Kinodvoru v Ljubljani 29. 12. 2026 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":29},"znacke":["kino","za otroke"]},
-{"id":"479a7c14fe852dc2f2f032bb6c407ea29dab059f","kategorija":"kultura","naslov":"Bikec Ferdinand in pozdrav dedka Mraza","datum":"2026-12-29","ura":"11:00","prizorisce":"Lutkovno gledališče Ljubljana, Oder pod zvezdami","kraj":"Ljubljana","viri":["https://lgl.mojekarte.si/en/all.html","https://ljive.si/gledalisce"],"opis":"Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 29. 12. 2026 ob 11.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":0,"skupaj":27},"znacke":["za otroke"]},
-{"id":"6b5b7aacee98524c8f1fcab2a372e57688f7257a","kategorija":"kultura","naslov":"Hrestač - Božična zgodba","datum":"2026-12-29","ura":"18:00","prizorisce":"SNG Opera in balet Ljubljana","kraj":"Ljubljana","viri":["https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"],"opis":"Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 29. 12. 2026 ob 18.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":1,"medijski_signal":2,"skupaj":57},"znacke":["balet","praznično"]},
-{"id":"cc9a1c46631c7816090a47809a49e47d163a8de6","kategorija":"kultura","naslov":"Klasični Artač","datum":"2026-12-29","ura":"18:00","prizorisce":"Cankarjev dom, Linhartova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html"],"opis":"Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 29. 12. 2026 ob 18.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["neznano"]},
-{"id":"c6bdd259e69edd1458cbc02e43733449f9ee13a8","kategorija":"kultura","naslov":"Ko bo tega enkrat konec","datum":"2026-12-29","ura":"19:30","prizorisce":"Slovensko mladinsko gledališče, Pošta","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Ko bo tega enkrat konec na prizorišču Pošta Slovenskega mladinskega gledališča v Ljubljani 29. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["gledališče"]},
-{"id":"1e43d0775217b996581f954c974aac23f8f790cc","kategorija":"kultura","naslov":"Leta","datum":"2026-12-29","ura":"20:00","prizorisce":"Mestno gledališče ljubljansko, Mala scena","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html","https://ljive.si/gledalisce"],"opis":"Predstava Leta na Mali sceni Mestnega gledališča ljubljanskega 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"1a74ee2712a4f42dee09e7b5bee9e88b46fc4419","kategorija":"kultura","naslov":"Letoviška trilogija","datum":"2026-12-29","ura":"19:30","prizorisce":"SNG Drama Ljubljana, Veliki oder (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Letoviška trilogija na Velikem odru SNG Drama Ljubljana 29. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["gledališče"]},
-{"id":"a93637a0cc99491d6d0a0adc8838b3d9fe89e6ea","kategorija":"kultura","naslov":"Minotaver","datum":"2026-12-29","ura":"15:15","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Minotaver v Kinodvoru v Ljubljani 29. 12. 2026 ob 15.15.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"89d1d6761e1132be50abf61604eb7150a114d982","kategorija":"kultura","naslov":"Nam se to ne more zgodit","datum":"2026-12-29","ura":"20:00","prizorisce":"SNG Drama Ljubljana, Mala Drama (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Nam se to ne more zgodit v Mali Drami SNG Drama Ljubljana 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"c7a07c7585c8290deb35cce270dba4d1019ad829","kategorija":"kultura","naslov":"Piaf, Edith Piaf: Vesna Pernarčič","datum":"2026-12-29","ura":"20:00","prizorisce":"Cankarjev dom, Klub CD","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Vesna Pernarčič nastopi v predstavi Piaf, Edith Piaf v Klubu CD Cankarjevega doma v Ljubljani 29. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":43},"znacke":["gledališče"]},
-{"id":"73535824d647ecca7962586cc65fed522fb954ce","kategorija":"kultura","naslov":"Planina","datum":"2026-12-29","ura":"17:15","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 29. 12. 2026 ob 17.15.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"4dbca32f82c6490873eff8f19d2dfcda31576094","kategorija":"kultura","naslov":"Pravljična urica z ustvarjalno delavnico","datum":"2026-12-29","ura":"17:00","prizorisce":"Knjižnica Medvode","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Pravljična urica z ustvarjalno delavnico v Knjižnici Medvode 29. 12. 2026 ob 17.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["za otroke","delavnica"]},
-{"id":"b802802837f1a7383e73280484a69a4dd6bf68a5","kategorija":"kultura","naslov":"Slovenska vicoteka v Medvodah","datum":"2026-12-29","ura":"19:00","prizorisce":"Kulturni dom Medvode","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Prireditev Slovenska vicoteka v Kulturnem domu Medvode 29. 12. 2026 ob 19.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":30},"znacke":["humor","lokalna prireditev"]},
-{"id":"5e18c1b80f1e9b4de60452add3f65c404a5e70e5","kategorija":"kultura","naslov":"Sprevod Dedka Mraza","datum":"2026-12-29","ura":"17:00","prizorisce":"Središče Ljubljane","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Sprevod Dedka Mraza po središču Ljubljane 29. 12. 2026 ob 17.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":5,"redkost":3,"medijski_signal":3,"skupaj":79},"znacke":["na prostem","za družine"]},
-{"id":"2fd5d29b348a8f1075e2d418574b8d0748702e99","kategorija":"kultura","naslov":"Udarni termin","datum":"2026-12-29","ura":"18:10","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Udarni termin v Kinodvoru v Ljubljani 29. 12. 2026 ob 18.10.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"57e67b5289278e639eac58f821af6ada6cda32c6","kategorija":"kultura","naslov":"Vse, kar je narobe s tabo","datum":"2026-12-29","ura":"20:30","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Vse, kar je narobe s tabo v Kinodvoru v Ljubljani 29. 12. 2026 ob 20.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"a1c9d1961e135fe2e556649deade346c7a1e2cac","kategorija":"glasba","naslov":"Bruno Rački, Petar Grašo","datum":"2026-12-30","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"],"opis":"Nastop Bruna Račkega in Petra Graše na Kongresnem trgu v Ljubljani 30. 12. 2026 ob 19.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":5,"redkost":2,"medijski_signal":3,"skupaj":76},"znacke":["mednarodni izvajalec","na prostem"]},
-{"id":"d5251414012ab86f5d3616000fbbe64b8a393ea7","kategorija":"glasba","naslov":"Fractalism & Insomniac Events: prednovoletno psytrance rajanje","datum":"2026-12-30","ura":"23:00","prizorisce":"Klub Channel Zero","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Psytrance večer v organizaciji Fractalism in Insomniac Events v klubu Channel Zero v Ljubljani 30. 12. 2026 ob 23.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["klubski večer","psytrance"]},
-{"id":"41c850babf3f005d441cbac88719b25430049c20","kategorija":"glasba","naslov":"Glasbena predstava Repki in obisk Dedka Mraza","datum":"2026-12-30","ura":"18:30","prizorisce":null,"kraj":"Kamnik","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/","https://lgl.mojekarte.si/en/all.html","https://ljive.si/gledalisce","https://www.visitljubljana.com/sl/obiskovalci/prireditve/","https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku","https://www.domkulture.org/sl/koledar-prireditev","https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Glasbena predstava Repki z obiskom Dedka Mraza v Kamniku 30. 12. 2026 ob 18.30.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":32},"znacke":["za otroke","neznano"]},
-{"id":"fd0adfcd578901ae9cc4ec6f5450b1c277fbc64b","kategorija":"glasba","naslov":"Jazz Kvartet: Vasja Ceharija","datum":"2026-12-30","ura":null,"prizorisce":"Kazina Jazz Club","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"],"opis":"Jazz kvartet (Vasja Ceharija) nastopi v Kazina Jazz Clubu v Ljubljani 30. 12. 2026.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["jazz","neznano"]},
-{"id":"5150b5ee0c9c3c1084e240b210b02ae599105620","kategorija":"glasba","naslov":"Majmunska Posla, Delta Riff, DEMM, Alo!Stari","datum":"2026-12-30","ura":"19:00","prizorisce":"Trg francoske revolucije","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-trgu-francoske-revolucije"],"opis":"Nastopijo Majmunska Posla, Delta Riff, DEMM in Alo!Stari na Trgu francoske revolucije v Ljubljani 30. 12. 2026 ob 19.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":3,"redkost":2,"medijski_signal":1,"skupaj":42},"znacke":["na prostem"]},
-{"id":"3edbcb67ad04deeb9e447ab10b1941b380c15c9f","kategorija":"glasba","naslov":"Modrijani","datum":"2026-12-30","ura":"19:30","prizorisce":"Glavni trg","kraj":"Kamnik","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"],"opis":"Nastop skupine Modrijani na Glavnem trgu v Kamniku 30. 12. 2026 ob 19.30.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":2,"medijski_signal":2,"skupaj":60},"znacke":["na prostem"]},
-{"id":"8eae63193ccbcdd2c84fd1cd3f08819b2bb25645","kategorija":"glasba","naslov":"Novoletni koncert: Od Straussa do Avsenika","datum":"2026-12-30","ura":"19:30","prizorisce":"Rdeča dvorana, kavarna Slamič","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 30. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["novoletni koncert"]},
-{"id":"a19bf6205b41ada95139f33f7aca5a2dc21cc0d9","kategorija":"glasba","naslov":"Pink Floyd's The Wall","datum":"2026-12-30","ura":"17:00","prizorisce":"Slovenska filharmonija","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Glasbeni dogodek Pink Floyd's The Wall v Slovenski filharmoniji v Ljubljani 30. 12. 2026 ob 17.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":3,"redkost":3,"medijski_signal":1,"skupaj":56},"znacke":["neznano"]},
-{"id":"b5166225fba523326d95b607a6fa563863b4e941","kategorija":"glasba","naslov":"Zvita feltna","datum":"2026-12-30","ura":"19:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu"],"opis":"Nastop zasedbe Zvita feltna na Pogačarjevem trgu v Ljubljani 30. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["na prostem"]},
-{"id":"e0006713f37b5140783be6731a1e58cd229d4511","kategorija":"kultura","naslov":"Addamsovi","datum":"2026-12-30","ura":"19:00","prizorisce":"Mestno gledališče ljubljansko, Veliki oder","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html"],"opis":"Predstava Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 30. 12. 2026 ob 19.00.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":3,"redkost":1,"medijski_signal":1,"skupaj":44},"znacke":["gledališče"]},
-{"id":"6d2169af1831768e6fb1bf2ea915efdb814dc66c","kategorija":"kultura","naslov":"Božična sreča","datum":"2026-12-30","ura":"17:00","prizorisce":"SiTi Teater BTC","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Božična sreča v SiTi Teatru BTC v Ljubljani 30. 12. 2026 ob 17.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["praznična predstava"]},
-{"id":"85a64ebd68bbfdf2b6cc34c7e0e04670905f46bc","kategorija":"kultura","naslov":"Črna kroglica","datum":"2026-12-30","ura":"20:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 30. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"d08b2fa311542fd702d1702ed48607a39c0eb726","kategorija":"kultura","naslov":"Hotel Alkohol","datum":"2026-12-30","ura":"15:10","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Hotel Alkohol v Kinodvoru v Ljubljani 30. 12. 2026 ob 15.10.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"3bd6691f8d03e813372c9d95269134dcaf737d7e","kategorija":"kultura","naslov":"Hrestač - Božična zgodba","datum":"2026-12-30","ura":"18:00","prizorisce":"SNG Opera in balet Ljubljana","kraj":"Ljubljana","viri":["https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"],"opis":"Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 30. 12. 2026 ob 18.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":1,"medijski_signal":2,"skupaj":57},"znacke":["balet","praznično"]},
-{"id":"35d28ccc4bb8cf2ef45a0bff997c485021ffb0a5","kategorija":"kultura","naslov":"Ivana pred morjem","datum":"2026-12-30","ura":"20:00","prizorisce":"SNG Drama Ljubljana, Mala Drama (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Ivana pred morjem v Mali Drami SNG Drama Ljubljana 30. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"2937a6fe0e2df4bf6b230acdeba021c8652dfcc5","kategorija":"kultura","naslov":"Jazz","datum":"2026-12-30","ura":"20:00","prizorisce":"Mestno gledališče ljubljansko, Mala scena","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 30. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"7717876140f6bb361b0f2a9ce6cdbf1a129ebb74","kategorija":"kultura","naslov":"Kako je Mambo postal velikan","datum":"2026-12-30","ura":"10:30","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 10.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"3fa3dff373327b6b25590bce6ea21392f82e8b49","kategorija":"kultura","naslov":"Kar je treba storiti","datum":"2026-12-30","ura":"16:45","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Kar je treba storiti v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 16.45.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"44b28f9a7bd399b2027e3f4266b7e9c93ad4731d","kategorija":"kultura","naslov":"Keltska utopija","datum":"2026-12-30","ura":"19:00","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Keltska utopija v Mali dvorani Kinodvora v Ljubljani 30. 12. 2026 ob 19.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"4c036e254eba173dd5af1d344d8d4f9688aef7b3","kategorija":"kultura","naslov":"Klasični Artač","datum":"2026-12-30","ura":"18:00","prizorisce":"Cankarjev dom, Linhartova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html"],"opis":"Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["neznano"]},
-{"id":"8df360f7bb30785633e5f3947fb6985663953eff","kategorija":"kultura","naslov":"Medeja","datum":"2026-12-30","ura":"19:30","prizorisce":"Slovensko mladinsko gledališče, Zgornja dvorana","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Medeja v Zgornji dvorani Slovenskega mladinskega gledališča v Ljubljani 30. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"7851f81ba024c960f5f5787205cc4580779cceca","kategorija":"kultura","naslov":"Pepelka (balet)","datum":"2026-12-30","ura":"18:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/38/gallusova-dvorana/3-1-1-1.html"],"opis":"Balet Pepelka v Gallusovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":4,"redkost":2,"medijski_signal":2,"skupaj":64},"znacke":["balet","velika dvorana"]},
-{"id":"3f1f052385216195340785ed47e8728e53741bfb","kategorija":"kultura","naslov":"Pevske jaslice","datum":"2026-12-30","ura":"17:00","prizorisce":"Sv. Primož nad Kamnikom","kraj":"Kamnik","viri":["https://www.domkulture.org/sl/koledar-prireditev"],"opis":"Pevske jaslice pri Sv. Primožu nad Kamnikom 30. 12. 2026 ob 17.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":3,"medijski_signal":0,"skupaj":24},"znacke":["praznično","lokalna prireditev"]},
-{"id":"fa18aa25b0f30e07cfc358d429b6c0201d79ba3f","kategorija":"kultura","naslov":"Piaf, Edith Piaf: Vesna Pernarčič","datum":"2026-12-30","ura":"20:30","prizorisce":"Cankarjev dom, Klub CD","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Vesna Pernarčič nastopi v predstavi Piaf, Edith Piaf v Klubu CD Cankarjevega doma v Ljubljani 30. 12. 2026 ob 20.30.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":43},"znacke":["gledališče"]},
-{"id":"99a54f698e97e3b2aca452fd8d81bc27a5f3a203","kategorija":"kultura","naslov":"Planina","datum":"2026-12-30","ura":"17:45","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Planina v Kinodvoru v Ljubljani 30. 12. 2026 ob 17.45.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"6af8718e21b3d206a5d93afebba665710d0dfb07","kategorija":"kultura","naslov":"Skopuh","datum":"2026-12-30","ura":"19:30","prizorisce":"SNG Drama Ljubljana, Veliki oder (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Skopuh na Velikem odru SNG Drama Ljubljana 30. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":40},"znacke":["gledališče"]},
-{"id":"80e3f4b66ba12c1cc88272ce9f4b08aa57eec172","kategorija":"kultura","naslov":"Wildwood: Skrivnost prepovedanega gozda","datum":"2026-12-30","ura":"10:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Wildwood: Skrivnost prepovedanega gozda v Kinodvoru v Ljubljani 30. 12. 2026 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"19fa0441d9e46afd4cd3163e58b0a52c6568f849","kategorija":"sport","naslov":"Cedevita Olimpija : Aris Thessaloniki (BKT EuroCup, 12. kolo)","datum":"2026-12-30","ura":"18:30","kraj":"Ljubljana","viri":["https://cedevita.olimpija.com/tekme-cedevita-olimpije/","https://www.sport-ljubljana.si/dogodki/"],"opis":"Košarkarska tekma Cedevita Olimpija : Aris Thessaloniki v 12. kolu BKT EuroCup v Ljubljani 30. 12. 2026 ob 18.30.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":4,"redkost":2,"medijski_signal":4,"skupaj":74},"znacke":["mednarodna tekma","EuroCup"]},
-{"id":"2d4227521c316e4bde077300facd11ca50d0dd0d","kategorija":"sport","naslov":"HK Olimpija Ljubljana : Hydro Fehervar AV19 (ICE Hockey League)","datum":"2026-12-30","ura":"19:15","kraj":"Ljubljana","viri":["https://www.sport-ljubljana.si/dogodki/"],"opis":"Hokejska tekma HK Olimpija Ljubljana : Hydro Fehervar AV19 v ligi ICE Hockey League v Ljubljani 30. 12. 2026 ob 19.15.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":3,"redkost":1,"medijski_signal":3,"skupaj":54},"znacke":["mednarodna liga"]},
-{"id":"f0c397ec64fe48e6b46dab86acfb765980bad295","kategorija":"glasba","naslov":"Božične melodije v ljubljanski stolnici","datum":"2026-12-31","ura":"17:00","prizorisce":"Stolnica sv. Nikolaja","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Koncert Božične melodije v stolnici sv. Nikolaja v Ljubljani 31. 12. 2026 ob 17.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":31},"znacke":["praznično"]},
-{"id":"8d38f3967974949627c2d5469b5e06f7d741f4fa","kategorija":"glasba","naslov":"Ch0 NYE: Terranigma, Marka San, Sunneh, Amis","datum":"2026-12-31","ura":"23:59","prizorisce":"AKC Metelkova mesto","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrski večer Ch0 NYE (Terranigma, Marka San, Sunneh, Amis) v AKC Metelkova mesto v Ljubljani, z datumom 31. 12. 2026 ob 23.59.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":31},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"ae08d02b4ac1ca2415ae79af89527ae86713a830","kategorija":"glasba","naslov":"Dance the Year Away: VHS Extravaganza","datum":"2026-12-31","ura":"23:00","prizorisce":"Gala Hala","kraj":"Ljubljana","viri":["https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"],"opis":"Silvestrski klubski večer Dance the Year Away: VHS Extravaganza v Gala Hali v Ljubljani 31. 12. 2026 ob 23.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":31},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"63daecd08c4296053bce693023d2bf0772d6b122","kategorija":"glasba","naslov":"ENDE MIT 2026","datum":"2026-12-31","ura":"23:00","prizorisce":"1912 Trnovo","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrski dogodek ENDE MIT 2026 na prizorišču 1912 Trnovo v Ljubljani 31. 12. 2026 ob 23.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["silvestrovanje","neznano"]},
-{"id":"438f261bd320e3b519cecd8f8e4d5d5239a87177","kategorija":"glasba","naslov":"Isimangaliso - silvestrski koncert","datum":"2026-12-31","ura":"19:00","prizorisce":"Cankarjev dom","kraj":"Ljubljana","viri":["https://www.cd-cc.si/kultura/glasba/isimangaliso","https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrski koncert Isimangaliso v Cankarjevem domu v Ljubljani 31. 12. 2026 ob 19.00.","odmevnost":{"doseg":3,"prepoznavnost":2,"obisk":3,"redkost":3,"medijski_signal":2,"skupaj":53},"znacke":["silvestrski koncert"]},
-{"id":"8855630206735df1c72ed2f47ab367d8c7fc6a0f","kategorija":"glasba","naslov":"New Year's Bash","datum":"2026-12-31","ura":"22:00","prizorisce":"Menza pri koritu","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrska zabava New Year's Bash v Menzi pri koritu v Ljubljani 31. 12. 2026 ob 22.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["silvestrovanje"]},
-{"id":"96e0b9004f2d02f2cb2da56d62b889b37f457af0","kategorija":"glasba","naslov":"Novoletna Šalša (Cosmic Sex)","datum":"2026-12-31","ura":"23:59","prizorisce":"Klub Gromka (AKC Metelkova)","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Novoletni večer Novoletna Šalša (Cosmic Sex) v klubu Gromka na Metelkovi v Ljubljani, z datumom 31. 12. 2026 ob 23.59.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"b3cf79a66c5e43fb6f8135e3974c1bbadec8f900","kategorija":"glasba","naslov":"NYE Rave - silvestrovanje","datum":"2026-12-31","ura":"23:00","prizorisce":"Klub K4","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrovanje NYE Rave v klubu K4 v Ljubljani 31. 12. 2026 ob 23.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":36},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"cd34067a61bd9720f78388cbdd981a9b9fa55229","kategorija":"glasba","naslov":"Silvester v Kadru: Akaj b2b Nitz, Nitram, Mila & Ziza, 93kb, Blagch & Senč","datum":"2026-12-31","ura":"21:00","prizorisce":"Kader / Lunapark","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrovanje Silvester v Kadru (Akaj b2b Nitz, Nitram, Mila & Ziza, 93kb, Blagch & Senč) na prizorišču Kader / Lunapark v Ljubljani 31. 12. 2026 ob 21.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":31},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"bdbdc8f4f98bf59299d8cb410a77d13db77e019e","kategorija":"glasba","naslov":"Silvestrovanje na prostem s TT bandom","datum":"2026-12-31","ura":"22:00","prizorisce":"Glavni trg","kraj":"Kamnik","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"],"opis":"Silvestrovanje na prostem s TT bandom na Glavnem trgu v Kamniku 31. 12. 2026 ob 22.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":4,"redkost":3,"medijski_signal":1,"skupaj":49},"znacke":["silvestrovanje","na prostem"]},
-{"id":"f46a50f6c7eb582b8bcd646a89e8ac7e56a26dd9","kategorija":"glasba","naslov":"Silvestrovanje na prostem: Eva Boto & Band, gost Rok Piletič","datum":"2026-12-31","ura":"21:00","prizorisce":"Mestni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"],"opis":"Silvestrovanje na prostem z Evo Boto & Band in gostom Rokom Piletičem na Mestnem trgu v Ljubljani 31. 12. 2026 ob 21.00.","odmevnost":{"doseg":4,"prepoznavnost":3,"obisk":4,"redkost":3,"medijski_signal":3,"skupaj":70},"znacke":["silvestrovanje","na prostem"]},
-{"id":"513a1e9356e7f2f84b6af5ade2499bfc74adb19e","kategorija":"glasba","naslov":"Silvestrovanje na prostem: Lea Sirk, Samuel Lucas","datum":"2026-12-31","ura":"21:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"],"opis":"Silvestrovanje na prostem z Leo Sirk in Samuelom Lucasom na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 21.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":5,"redkost":3,"medijski_signal":4,"skupaj":81},"znacke":["silvestrovanje","na prostem"]},
-{"id":"1f8e75e69c076328936dfdfdfca475f79b42074c","kategorija":"glasba","naslov":"Silvestrovanje na prostem: Noctiferia, Koala Voice, Klemen Klemen","datum":"2026-12-31","ura":"21:00","prizorisce":"Trg francoske revolucije","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem","https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrovanje na prostem z Noctiferio, Koala Voice in Klemnom Klemnom na Trgu francoske revolucije v Ljubljani 31. 12. 2026 ob 21.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":4,"redkost":3,"medijski_signal":3,"skupaj":75},"znacke":["silvestrovanje","na prostem"]},
-{"id":"1360e61c1422ef1f7ec9d7f5e68c260caef828ac","kategorija":"glasba","naslov":"Silvestrovanje na prostem: Raubarji, Manca Špik","datum":"2026-12-31","ura":"20:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"],"opis":"Silvestrovanje na prostem z Raubarji in Manco Špik na Pogačarjevem trgu v Ljubljani 31. 12. 2026 ob 20.30.","odmevnost":{"doseg":4,"prepoznavnost":3,"obisk":4,"redkost":3,"medijski_signal":3,"skupaj":70},"znacke":["silvestrovanje","na prostem"]},
-{"id":"88db517101575cb491a653ff2f2b0eb7da60fe69","kategorija":"glasba","naslov":"Silvestrovanje v Klubu Cirkus","datum":"2026-12-31","ura":"22:00","prizorisce":"Klub Cirkus","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrovanje v Klubu Cirkus v Ljubljani 31. 12. 2026 ob 22.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":36},"znacke":["silvestrovanje","klubski večer"]},
-{"id":"b64965e68d9b90413ab10527c08edad3f51530a0","kategorija":"glasba","naslov":"Silvestrovanje z Ines Erbus","datum":"2026-12-31","ura":"22:00","prizorisce":null,"kraj":"Vrhnika","viri":["https://visitvrhnika.si/dogodki/veseli-december-2026-2/"],"opis":"Silvestrovanje z Ines Erbus na Vrhniki 31. 12. 2026 ob 22.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":3,"redkost":3,"medijski_signal":1,"skupaj":45},"znacke":["silvestrovanje","neznano"]},
-{"id":"2efd9209b381ece0406704bc73688e3e1f1c0549","kategorija":"glasba","naslov":"Silvestrovanje z New Casino Bandom","datum":"2026-12-31","ura":"18:00","prizorisce":"The Place","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrovanje z New Casino Bandom v lokalu The Place v Ljubljani 31. 12. 2026 ob 18.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["silvestrovanje"]},
-{"id":"94662ee2d009ab4253f625e18bc0e718c555d8de","kategorija":"glasba","naslov":"The New Year - silvestrska zabava","datum":"2026-12-31","ura":"22:00","prizorisce":"POPUP","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrska zabava The New Year na prizorišču POPUP v Ljubljani 31. 12. 2026 ob 22.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["silvestrovanje"]},
-{"id":"8598cfe88412e99a35e11fb9945253de4ffc2006","kategorija":"glasba","naslov":"Torulsson","datum":"2026-12-31","ura":"23:00","prizorisce":"Gala Hala","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Nastop Torulsson v Gala Hali v Ljubljani 31. 12. 2026 ob 23.00.","odmevnost":{"doseg":2,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":31},"znacke":["klubski večer","neznano"]},
-{"id":"2e2c7ca41fc86b26c70d8f9e60167ada7c94db86","kategorija":"glasba","naslov":"Zoričin Disco Jump into 2027","datum":"2026-12-31","ura":"20:00","prizorisce":"Zorica Bar","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Silvestrski disko večer Zoričin Disco Jump into 2027 v Zorica Baru v Ljubljani 31. 12. 2026 ob 20.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["silvestrovanje"]},
-{"id":"f4db84238cca09f02e3b729fa4f8bcbb0b594814","kategorija":"kultura","naslov":"(Totalno) katastrofalna večerja","datum":"2026-12-31","ura":"19:30","prizorisce":"Šentjakobski oder","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava (Totalno) katastrofalna večerja na Šentjakobskem odru v Ljubljani 31. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["silvestrska predstava"]},
-{"id":"f209c07dc6f54c547d6aa7f70f752b48e867146f","kategorija":"kultura","naslov":"Bikec Ferdinand in pozdrav dedka Mraza","datum":"2026-12-31","ura":"16:00","prizorisce":"Lutkovno gledališče Ljubljana, Oder pod zvezdami","kraj":"Ljubljana","viri":["https://lgl.mojekarte.si/en/all.html","https://ljive.si/gledalisce"],"opis":"Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 31. 12. 2026 ob 16.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":0,"skupaj":27},"znacke":["za otroke"]},
-{"id":"6f81726f4871c727cb04fc688989deecc9545898","kategorija":"kultura","naslov":"Budale","datum":"2026-12-31","ura":"18:00","prizorisce":"Odiseja, Dvorana 6","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Budale v dvorani 6 na prizorišču Odiseja v Ljubljani 31. 12. 2026 ob 18.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["silvestrska predstava"]},
-{"id":"e543eb52f5915df8cb29f4952df82869dbc05dfe","kategorija":"kultura","naslov":"Cyrano de Bergerac","datum":"2026-12-31","ura":"19:00","prizorisce":"SNG Drama Ljubljana, Veliki oder (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Cyrano de Bergerac na Velikem odru SNG Drama Ljubljana 31. 12. 2026 ob 19.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":3,"redkost":2,"medijski_signal":1,"skupaj":53},"znacke":["silvestrska predstava"]},
-{"id":"0c94373a320826c52f0da6f66fa6cfe8ac646f8a","kategorija":"kultura","naslov":"Hrestač - Božična zgodba","datum":"2026-12-31","ura":"18:00","prizorisce":"SNG Opera in balet Ljubljana","kraj":"Ljubljana","viri":["https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html","https://napovednik.com/gledalisce/opera-balet/hrestac-bozicna-zgodba-6828"],"opis":"Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 31. 12. 2026 ob 18.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":3,"redkost":2,"medijski_signal":2,"skupaj":60},"znacke":["balet","praznično"]},
-{"id":"02fd9da67ed0e857cefcb68e06e8a15553e884e3","kategorija":"kultura","naslov":"Jazz","datum":"2026-12-31","ura":"20:00","prizorisce":"Mestno gledališče ljubljansko, Mala scena","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html","https://ljive.si/gledalisce"],"opis":"Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 31. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":38},"znacke":["silvestrska predstava"]},
-{"id":"96e9fb84615e4b560faac1f36ad85f487aff1fdb","kategorija":"kultura","naslov":"Klasični Artač","datum":"2026-12-31","ura":"18:00","prizorisce":"Cankarjev dom, Linhartova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/39/linhartova-dvorana/1-1-1-1.html"],"opis":"Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 18.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":38},"znacke":["neznano"]},
-{"id":"d3f06056fe8098e36efaf41810bc3260bf3ca2e8","kategorija":"kultura","naslov":"Mož iz protja","datum":"2026-12-31","ura":"18:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 31. 12. 2026 ob 18.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"8467d88580c48ba3c08dc54a2fa7f19f5a2c7f3a","kategorija":"kultura","naslov":"Nežka se moži, Matiček pa ženi (silvestrska komedija)","datum":"2026-12-31","ura":"19:30","prizorisce":"KUD Pirniče","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Silvestrska komedija Nežka se moži, Matiček pa ženi v KUD Pirniče (Medvode) 31. 12. 2026 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":3,"medijski_signal":0,"skupaj":28},"znacke":["silvestrska predstava","lokalna prireditev"]},
-{"id":"2b42f377eeceb6f3ff6a5c590dd08af17d4796bf","kategorija":"kultura","naslov":"Otroško silvestrovanje in obisk Dedka Mraza","datum":"2026-12-31","ura":null,"prizorisce":"Mestno drsališče Grosuplje","kraj":"Grosuplje","viri":["https://www.grosuplje.si/dogodki"],"opis":"Otroško silvestrovanje z obiskom Dedka Mraza na mestnem drsališču v Grosupljem 31. 12. 2026.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":3,"medijski_signal":0,"skupaj":28},"znacke":["za otroke","neznano"]},
-{"id":"176dbdeb6b4ebb8d53386844ef7f947405e75afb","kategorija":"kultura","naslov":"Pepelka (balet)","datum":"2026-12-31","ura":"12:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","viri":["https://vstopnice.cd-cc.si/en/venue/38/gallusova-dvorana/3-1-1-1.html"],"opis":"Balet Pepelka v Gallusovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 12.00.","odmevnost":{"doseg":3,"prepoznavnost":4,"obisk":4,"redkost":2,"medijski_signal":2,"skupaj":64},"znacke":["balet","velika dvorana"]},
-{"id":"2c42877d5298f4fb53b8618d3bb11a190806b148","kategorija":"kultura","naslov":"Počitnice v džungli","datum":"2026-12-31","ura":"15:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 31. 12. 2026 ob 15.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"4ab289bacc1ca549a01fc6a8bfe393e1d38843a1","kategorija":"kultura","naslov":"Silvestrovanje za otroke","datum":"2026-12-31","ura":"16:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Silvestrovanje za otroke na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 16.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":4,"redkost":3,"medijski_signal":2,"skupaj":62},"znacke":["za otroke","na prostem"]},
-{"id":"abcfda3ac2705d09a637f2676a52efd0d8494633","kategorija":"kultura","naslov":"Slovenka - avtorski stand-up s Salomé","datum":"2026-12-31","ura":"19:00","prizorisce":"KUD Svoboda Črnuče","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/"],"opis":"Avtorski stand-up Slovenka s Salomé v KUD Svoboda Črnuče v Ljubljani 31. 12. 2026 ob 19.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":26},"znacke":["stand-up"]},
-{"id":"2af8f0e726461766f76868ffbe985fece95d9165","kategorija":"kultura","naslov":"Sto nas je","datum":"2026-12-31","ura":"20:00","prizorisce":"SNG Drama Ljubljana, Mala Drama (Litostrojska 56)","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Sto nas je v Mali Drami SNG Drama Ljubljana 31. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":38},"znacke":["silvestrska predstava"]},
-{"id":"825de4e20f49e743d72de0c952825423c0a45907","kategorija":"kultura","naslov":"Ta veseli dan ali Matiček se ženi","datum":"2026-12-31","ura":"19:30","prizorisce":"Mestno gledališče ljubljansko, Veliki oder","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html","https://ljive.si/gledalisce"],"opis":"Predstava Ta veseli dan ali Matiček se ženi na Velikem odru Mestnega gledališča ljubljanskega 31. 12. 2026 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":3,"redkost":2,"medijski_signal":1,"skupaj":47},"znacke":["silvestrska predstava"]},
-{"id":"dc4085e60735155f6898d1aecf970ab0ad6931d5","kategorija":"kultura","naslov":"Veličastna!","datum":"2026-12-31","ura":"20:00","prizorisce":"SiTi Teater BTC","kraj":"Ljubljana","viri":["https://ljive.si/gledalisce"],"opis":"Predstava Veličastna! v SiTi Teatru BTC v Ljubljani 31. 12. 2026 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":36},"znacke":["silvestrska predstava"]},
-{"id":"626e6e57b3d8ad481168efb741ef34be690242e7","kategorija":"kultura","naslov":"Zgodilo se bo nocoj","datum":"2026-12-31","ura":"21:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Zgodilo se bo nocoj v Kinodvoru v Ljubljani 31. 12. 2026 ob 21.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":2,"redkost":2,"medijski_signal":0,"skupaj":25},"znacke":["kino","silvestrski večer"]},
-{"id":"3d0d9d10339befcafbcfcae4cade1bd8d00145d3","kategorija":"glasba","naslov":"Disco Nero: Prvi prvi","datum":"2027-01-01","ura":"22:00","prizorisce":"Gala Hala","kraj":"Ljubljana","viri":["https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"],"opis":"Klubski večer Disco Nero: Prvi prvi v Gala Hali v Ljubljani 1. 1. 2027 ob 22.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["klubski večer"]},
-{"id":"168ffa7cacb8abf06ff947d70917c5e0d27de30a","kategorija":"glasba","naslov":"Novoletni koncert Orkestra Slovenske filharmonije","datum":"2027-01-01","ura":"18:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","viri":["https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0","https://www.mojekarte.si/en/venue/38/gallusova-dvorana-cankarjev-dom.html"],"opis":"Novoletni koncert Orkestra Slovenske filharmonije v Gallusovi dvorani Cankarjevega doma v Ljubljani 1. 1. 2027 ob 18.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":4,"redkost":3,"medijski_signal":3,"skupaj":75},"znacke":["novoletni koncert","velika dvorana"]},
-{"id":"663af94d9c7abf19c0cd2ea6bac00d3d825b8f9a","kategorija":"glasba","naslov":"Queen Sensation","datum":"2027-01-01","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"],"opis":"Nastop zasedbe Queen Sensation na Kongresnem trgu v Ljubljani 1. 1. 2027 ob 19.00.","odmevnost":{"doseg":3,"prepoznavnost":2,"obisk":4,"redkost":2,"medijski_signal":2,"skupaj":54},"znacke":["na prostem"]},
-{"id":"ce4925f68fe1db2509e7b3992f783ce999db34ee","kategorija":"kultura","naslov":"Črna kroglica","datum":"2027-01-01","ura":"16:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 1. 1. 2027 ob 16.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"a65832497af0b60a847257ca0ca9d4dcccb8d44d","kategorija":"kultura","naslov":"Mož iz protja","datum":"2027-01-01","ura":"19:15","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 1. 1. 2027 ob 19.15.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"dba83274f8c05e533b7c0c551e82d30454bd34f2","kategorija":"glasba","naslov":"Jazz Club Ljubljanski grad: Slavko Ivančić","datum":"2027-01-02","ura":"20:00","prizorisce":"Jazz Club Ljubljanski grad (Skalna dvorana)","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodki/ljubljana/"],"opis":"Slavko Ivančić nastopi v Jazz Clubu na Ljubljanskem gradu (Skalna dvorana) 2. 1. 2027 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":3,"obisk":2,"redkost":2,"medijski_signal":1,"skupaj":43},"znacke":["jazz klub"]},
-{"id":"4b691f7df9aa65ef54f4ae63c42af599f6acc34d","kategorija":"kultura","naslov":"Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave","datum":"2027-01-02","ura":"16:30","prizorisce":"Mestni muzej Ljubljana","kraj":"Ljubljana","viri":["https://mgml.si/sl/dogodki/"],"opis":"Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave v Mestnem muzeju Ljubljana 2. 1. 2027 ob 16.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["vodstvo"]},
-{"id":"baa4a4619e16f61df48a7643c0533db4642b9bad","kategorija":"kultura","naslov":"Očetnjava","datum":"2027-01-02","ura":"17:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Očetnjava v Kinodvoru v Ljubljani 2. 1. 2027 ob 17.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"1f27c5f7e772d06eb33c0c261413582e07473783","kategorija":"kultura","naslov":"Otroške delavnice na Starem gradu nad Kamnikom","datum":"2027-01-02","ura":"10:00","prizorisce":"Stari grad nad Kamnikom","kraj":"Kamnik","viri":["https://www.domkulture.org/sl/koledar-prireditev"],"opis":"Otroške delavnice na Starem gradu nad Kamnikom 2. 1. 2027 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["za otroke","delavnica"]},
-{"id":"45f24618f7682414a78cf0bdea4b5a842d63bedb","kategorija":"kultura","naslov":"Pingvin in nagajiva zima","datum":"2027-01-02","ura":"10:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Pingvin in nagajiva zima v Kinodvoru v Ljubljani 2. 1. 2027 ob 10.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"4ee98dba7cad0db6ef506b590f2e3f98ec5b6611","kategorija":"kultura","naslov":"Planina","datum":"2027-01-02","ura":"16:00","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 2. 1. 2027 ob 16.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"992bd79c95575af98a4ea44410dcfbb4cf024d93","kategorija":"sport","naslov":"KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)","datum":"2027-01-02","ura":"17:30","kraj":"Ljubljana","viri":["https://www.sport-ljubljana.si/dogodki/"],"opis":"Košarkarska tekma KK Perspektiva Ilirija : Zlatorog Laško v Ligi OTP banka v Ljubljani 2. 1. 2027 ob 17.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":2,"skupaj":37},"znacke":["državna liga"]},
-{"id":"ac2941bfeca594c50572b926ffab770e98d77772","kategorija":"kultura","naslov":"Črna kroglica","datum":"2027-01-03","ura":"11:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 3. 1. 2027 ob 11.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"80733f8ee53f6af800972e9179823e0333521870","kategorija":"kultura","naslov":"Fjord","datum":"2027-01-03","ura":"19:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Fjord v Kinodvoru v Ljubljani 3. 1. 2027 ob 19.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":25},"znacke":["kino"]},
-{"id":"91a88e8186b1b88dcd333c3a3d473b0ce3e38791","kategorija":"kultura","naslov":"Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape","datum":"2027-01-03","ura":"16:30","prizorisce":"Galerija Jakopič","kraj":"Ljubljana","viri":["https://mgml.si/sl/dogodki/"],"opis":"Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape v Galeriji Jakopič v Ljubljani 3. 1. 2027 ob 16.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":2,"medijski_signal":1,"skupaj":34},"znacke":["vodstvo","mednarodni avtorji"]},
-{"id":"b2fca1dafd4ea9f4f7dca4a970db8fc2eeff5878","kategorija":"kultura","naslov":"Kako je Mambo postal velikan","datum":"2027-01-03","ura":"11:30","prizorisce":"Kinodvor, Mala dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora v Ljubljani 3. 1. 2027 ob 11.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"1eaba5a8cd72a04fc06eda2f7be459564a5e03c0","kategorija":"kultura","naslov":"Planina","datum":"2027-01-03","ura":"16:45","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Planina v Kinodvoru v Ljubljani 3. 1. 2027 ob 16.45.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":20},"znacke":["kino"]},
-{"id":"1ce5e326cb7fadc607dd0e76751d697ae1374dfe","kategorija":"kultura","naslov":"Počitnice v džungli","datum":"2027-01-03","ura":"15:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 3. 1. 2027 ob 15.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":1,"medijski_signal":0,"skupaj":18},"znacke":["kino"]},
-{"id":"8b14524c86a81244cee213ee4e62fd0310eb99c2","kategorija":"sport","naslov":"Cedevita Olimpija : Igokea m:tel (AdmiralBet ABA liga, 14. kolo)","datum":"2027-01-03","ura":"13:00","kraj":"Ljubljana","viri":["https://cedevita.olimpija.com/tekme-cedevita-olimpije/","https://www.sport-ljubljana.si/dogodki/"],"opis":"Košarkarska tekma Cedevita Olimpija : Igokea m:tel v 14. kolu AdmiralBet ABA lige v Ljubljani 3. 1. 2027 ob 13.00.","odmevnost":{"doseg":4,"prepoznavnost":4,"obisk":3,"redkost":1,"medijski_signal":3,"skupaj":65},"znacke":["regionalna liga"]},
-{"id":"b4ec41f2c20fd5b97501cce9a2eb7b06d38456ac","kategorija":"sport","naslov":"HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV (ICE Hockey League)","datum":"2027-01-03","ura":"15:00","kraj":"Ljubljana","viri":["https://www.sport-ljubljana.si/dogodki/","https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"],"opis":"Hokejska tekma HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV v ligi ICE Hockey League v Ljubljani 3. 1. 2027 ob 15.00.","odmevnost":{"doseg":3,"prepoznavnost":3,"obisk":3,"redkost":1,"medijski_signal":3,"skupaj":54},"znacke":["mednarodna liga"]},
-{"id":"3bc5652079c43a18c47ab13647eaf2364cb87660","kategorija":"kultura","naslov":"Človek v morju","datum":"2027-01-04","ura":"20:00","prizorisce":"Mestno gledališče ljubljansko, Mala scena","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html"],"opis":"Predstava Človek v morju na Mali sceni Mestnega gledališča ljubljanskega 4. 1. 2027 ob 20.00.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":1,"redkost":1,"medijski_signal":1,"skupaj":31},"znacke":["gledališče"]},
-{"id":"7d5a9841e6bbecfa427ef6c6033ddccb5d5d3262","kategorija":"kultura","naslov":"Divje jagode","datum":"2027-01-04","ura":"18:00","prizorisce":"Kinodvor, Dvorana","kraj":"Ljubljana","viri":["https://www.kinodvor.org/spored/"],"opis":"Projekcija filma Divje jagode v Kinodvoru v Ljubljani 4. 1. 2027 ob 18.00.","odmevnost":{"doseg":1,"prepoznavnost":2,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":26},"znacke":["kino"]},
-{"id":"de5d22d0513d49260878fd2f640308c1a97526ca","kategorija":"kultura","naslov":"Morje","datum":"2027-01-04","ura":"19:30","prizorisce":"Mestno gledališče ljubljansko, Veliki oder","kraj":"Ljubljana","viri":["https://mgl.mojekarte.si/si/celotna-ponudba.html"],"opis":"Predstava Morje na Velikem odru Mestnega gledališča ljubljanskega 4. 1. 2027 ob 19.30.","odmevnost":{"doseg":2,"prepoznavnost":2,"obisk":2,"redkost":1,"medijski_signal":1,"skupaj":35},"znacke":["gledališče"]},
-{"id":"928d2796f6690f09ae8542e913bf54886ed6945f","kategorija":"kultura","naslov":"Otvoritev slikarske razstave Pogledi - razgledi","datum":"2027-01-04","ura":"19:30","prizorisce":"Knjižnica Medvode","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/"],"opis":"Otvoritev slikarske razstave Pogledi - razgledi v Knjižnici Medvode 4. 1. 2027 ob 19.30.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":2,"medijski_signal":0,"skupaj":21},"znacke":["razstava","lokalna prireditev"]},
-{"id":"8fc0344d931f4e19982322ab26439821221759b2","kategorija":"sport","naslov":"Jutranji pilates/raztezanje/tekoči gibi + Morning flow","datum":"2027-01-04","ura":"08:00","kraj":"Medvode","viri":["https://www.mojaobcina.si/medvode/dogodki/sport/"],"opis":"Jutranja vadba pilatesa, raztezanja in tekočih gibov (Morning flow) v Medvodah 4. 1. 2027 ob 8.00.","odmevnost":{"doseg":1,"prepoznavnost":1,"obisk":1,"redkost":0,"medijski_signal":0,"skupaj":15},"znacke":["rekreacija"]},
-{"id":"a2cb3409c36f5cedccb239f18eabd3332bc381d6","kategorija":"sport","naslov":"KK Perspektiva Ilirija : KK Bosna (ABA liga)","datum":"2027-01-04","ura":"18:30","kraj":"Ljubljana","viri":["https://www.sport-ljubljana.si/dogodki/"],"opis":"Košarkarska tekma KK Perspektiva Ilirija : KK Bosna v ligi ABA v Ljubljani 4. 1. 2027 ob 18.30.","odmevnost":{"doseg":3,"prepoznavnost":2,"obisk":2,"redkost":2,"medijski_signal":2,"skupaj":46},"znacke":["regionalna liga"]}
+  {
+    "id": "8ffd34bee72c02858340f43724815b558bd03001",
+    "kategorija": "glasba",
+    "naslov": "Čuki",
+    "datum": "2026-12-29",
+    "ura": "19:00",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/",
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/"
+    ],
+    "opis": "Skupina Čuki nastopi na Pogačarjevem trgu v Ljubljani 29. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 2,
+      "skupaj": 57
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "5e6e80526b037f8757d2e2379a2f3b0c4ca83b0c",
+    "kategorija": "glasba",
+    "naslov": "Manca Fekonja & Peter Mandelj Mejač",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Kazina Jazz Club",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Manca Fekonja in Peter Mandelj Mejač nastopita v Kazina Jazz Clubu v Ljubljani 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "jazz klub",
+      "neznano"
+    ]
+  },
+  {
+    "id": "d402b99e06ec2d8bd6668713adc44428f1adc8e8",
+    "kategorija": "glasba",
+    "naslov": "Novoletni koncert: Od Straussa do Avsenika",
+    "datum": "2026-12-29",
+    "ura": "19:30",
+    "prizorisce": "Rdeča dvorana, kavarna Slamič",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 29. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "novoletni koncert"
+    ]
+  },
+  {
+    "id": "6af713b60b88b594b82ef3cbf77a332956f1e30e",
+    "kategorija": "glasba",
+    "naslov": "Prednovoletni koncert: Zala Smolnikar - Zalí in Helena Blagne",
+    "datum": "2026-12-29",
+    "ura": "19:30",
+    "prizorisce": "Mestni oder pod Malim gradom",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026",
+      "https://dogodki-slovenija.si/dogodki/kamnik/",
+      "https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "https://www.kamnik.si/objava/1423825"
+    ],
+    "opis": "Zala Smolnikar - Zalí in Helena Blagne nastopita na prednovoletnem koncertu na Mestnem odru pod Malim gradom v Kamniku 29. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 3,
+      "skupaj": 62
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "f9bf76f86619ab90b544336ab1f66e73642d8e19",
+    "kategorija": "glasba",
+    "naslov": "Tabu, Ivan Zak",
+    "datum": "2026-12-29",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/",
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ],
+    "opis": "Skupina Tabu in Ivan Zak nastopita na Kongresnem trgu v Ljubljani 29. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 2,
+      "medijski_signal": 3,
+      "skupaj": 72
+    },
+    "znacke": [
+      "mednarodni izvajalec",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "21490a00196cd7a98df0e925ab853a9a93b1c37f",
+    "kategorija": "kultura",
+    "naslov": "Addamsovi",
+    "datum": "2026-12-29",
+    "ura": "19:00",
+    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 29. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 44
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "9213d11e3f5c656d9d74691af91eab0d0e30b69a",
+    "kategorija": "kultura",
+    "naslov": "Ana Mraz s prijatelji",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "Krekov trg, pred Lutkovnim gledališčem",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Prireditev Ana Mraz s prijatelji na Krekovem trgu pred Lutkovnim gledališčem v Ljubljani 29. 12. 2026 ob 10.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 30
+    },
+    "znacke": [
+      "za otroke",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "bcda1e9c2a2c4504449fdfc2a7a66ccfe66217fb",
+    "kategorija": "kultura",
+    "naslov": "Bacek Jon 3: Skrivnost Šotnega Dola",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Bacek Jon 3: Skrivnost Šotnega Dola v Kinodvoru v Ljubljani 29. 12. 2026 ob 10.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 29
+    },
+    "znacke": [
+      "kino",
+      "za otroke"
+    ]
+  },
+  {
+    "id": "479a7c14fe852dc2f2f032bb6c407ea29dab059f",
+    "kategorija": "kultura",
+    "naslov": "Bikec Ferdinand in pozdrav dedka Mraza",
+    "datum": "2026-12-29",
+    "ura": "11:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.lgl.si/spored-predstav"
+    ],
+    "opis": "Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 29. 12. 2026 ob 11.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 27
+    },
+    "znacke": [
+      "za otroke"
+    ]
+  },
+  {
+    "id": "0978add80e8fdd077aaf821b6f243f441c5cabe4",
+    "kategorija": "kultura",
+    "naslov": "Cosmos Kosovel (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Galerija CD, Cankarjev dom",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Razstava Cosmos Kosovel v Galeriji CD Cankarjevega doma v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 51
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "bab90aebb6f1cafcd5bab0df6c8b973e7356dc34",
+    "kategorija": "kultura",
+    "naslov": "Dr. Anica Cevc (1926-2011) (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Narodna galerija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ng-slo.si/si/razstave-in-projekti"
+    ],
+    "opis": "Razstava o dr. Anici Cevc (1926-2011) v Narodni galeriji v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 26
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "a4f0abea121f4a4681288b7330f89105e5a6cf74",
+    "kategorija": "kultura",
+    "naslov": "Enigma Gregor Perušek (1887-1940) (razstava)",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "Moderna galerija (MG+)",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mg-lj.si/"
+    ],
+    "opis": "Razstava Enigma Gregor Perušek (1887-1940) v Moderni galeriji v Ljubljani, 29. 12. 2026 od 10.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 34
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "142e6ea028ba2d14d6a4c1d74a6ee0e26e5a2dbb",
+    "kategorija": "kultura",
+    "naslov": "France Podrekar (1887-1964) (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Narodna galerija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ng-slo.si/si/razstave-in-projekti"
+    ],
+    "opis": "Razstava o Francetu Podrekarju (1887-1964) v Narodni galeriji v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "6b5b7aacee98524c8f1fcab2a372e57688f7257a",
+    "kategorija": "kultura",
+    "naslov": "Hrestač - Božična zgodba",
+    "datum": "2026-12-29",
+    "ura": "18:00",
+    "prizorisce": "SNG Opera in balet Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
+    ],
+    "opis": "Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 29. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 2,
+      "skupaj": 57
+    },
+    "znacke": [
+      "balet",
+      "praznično"
+    ]
+  },
+  {
+    "id": "c92bd0aa8ea1464e33a994abadcb5f2f0d12848e",
+    "kategorija": "kultura",
+    "naslov": "Ilustracije v gibanju (razstava)",
+    "datum": "2026-12-29",
+    "ura": "09:00",
+    "prizorisce": "Ljubljanski grad, Kazemate",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ljubljanskigrad.si/en/castle-events/"
+    ],
+    "opis": "Razstava Ilustracije v gibanju v Kazematah Ljubljanskega gradu, 29. 12. 2026 od 9.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 30
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "0689fa668c0d923879b3bebc4c9cd5fa40f04af2",
+    "kategorija": "kultura",
+    "naslov": "Jaslice na Ljubljanskem gradu",
+    "datum": "2026-12-29",
+    "ura": "09:00",
+    "prizorisce": "Ljubljanski grad, Kapela sv. Jurija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ljubljanskigrad.si/en/castle-events/",
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Jaslice na ogled v kapeli sv. Jurija na Ljubljanskem gradu, 29. 12. 2026 od 9.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 42
+    },
+    "znacke": [
+      "praznično"
+    ]
+  },
+  {
+    "id": "1eb1c8a2f6c496e1cec85b6e9f0ad7ad2af154d6",
+    "kategorija": "kultura",
+    "naslov": "Kertész, Moholy-Nagy, Capa: Nove perspektive, samosvoje poti (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Galerija Jakopič",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava o fotografih Kertészu, Moholy-Nagyju in Capi v Galeriji Jakopič v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 2,
+      "redkost": 3,
+      "medijski_signal": 2,
+      "skupaj": 59
+    },
+    "znacke": [
+      "mednarodni avtorji",
+      "razstava"
+    ]
+  },
+  {
+    "id": "cc9a1c46631c7816090a47809a49e47d163a8de6",
+    "kategorija": "kultura",
+    "naslov": "Klasični Artač",
+    "datum": "2026-12-29",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Linhartova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 29. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "0c6bd4de26743c27c2c445bbeda8ac02dba9dcd2",
+    "kategorija": "kultura",
+    "naslov": "Koncerti na Pogačarjevem trgu",
+    "datum": "2026-12-29",
+    "ura": "19:30",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Koncertni program na Pogačarjevem trgu v Ljubljani 29. 12. 2026 ob 19.30. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 39
+    },
+    "znacke": [
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "a4b6756e6d123f248db14951da99fd97a8879389",
+    "kategorija": "kultura",
+    "naslov": "Koncertni program na Kongresnem trgu",
+    "datum": "2026-12-29",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Koncertni program na Kongresnem trgu v Ljubljani 29. 12. 2026 ob 19.00. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 1,
+      "medijski_signal": 2,
+      "skupaj": 51
+    },
+    "znacke": [
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "4faa9cd4fae01e9a1e5450fed75f2625ee8a7242",
+    "kategorija": "kultura",
+    "naslov": "Konec (razstava)",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "+MSUM",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mg-lj.si/"
+    ],
+    "opis": "Razstava Konec v muzeju +MSUM v Ljubljani, 29. 12. 2026 od 10.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 26
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "0c72140df8761cf5b95d6d07fba937d25cb0a76e",
+    "kategorija": "kultura",
+    "naslov": "Leta",
+    "datum": "2026-12-29",
+    "ura": "20:00",
+    "prizorisce": "Mala scena MGL",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Leta na Mali sceni Mestnega gledališča ljubljanskega 29. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "4793c983bdf291ae6d50e34be3279fcc1f57c416",
+    "kategorija": "kultura",
+    "naslov": "Letoviška trilogija",
+    "datum": "2026-12-29",
+    "ura": "19:30",
+    "prizorisce": "SNG Drama, Veliki oder na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Letoviška trilogija na Velikem odru SNG Drama na Litostrojski 56 v Ljubljani 29. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "f866fe5f23da79e46b8425f0f0aa17278b149927",
+    "kategorija": "kultura",
+    "naslov": "Liza Hribar (1913-1996), kiparka (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Mestni muzej Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava o kiparki Lizi Hribar (1913-1996) v Mestnem muzeju Ljubljana, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 26
+    },
+    "znacke": [
+      "razstava"
+    ]
+  },
+  {
+    "id": "0cdbefda8f7e213b058567bc8db002d8a1743101",
+    "kategorija": "kultura",
+    "naslov": "Mateja Starič - Leteči Kranjec",
+    "datum": "2026-12-29",
+    "ura": "20:00",
+    "prizorisce": "Cankarjev dom, Dvorana Duše Počkaj",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Mateja Starič - Leteči Kranjec v Dvorani Duše Počkaj Cankarjevega doma 29. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "a93637a0cc99491d6d0a0adc8838b3d9fe89e6ea",
+    "kategorija": "kultura",
+    "naslov": "Minotaver",
+    "datum": "2026-12-29",
+    "ura": "15:15",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Minotaver v Kinodvoru v Ljubljani 29. 12. 2026 ob 15.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "6a28ec48c12a4a087d6970ed5859e7b0c0977431",
+    "kategorija": "kultura",
+    "naslov": "Nam se to ne more zgodit",
+    "datum": "2026-12-29",
+    "ura": "20:00",
+    "prizorisce": "SNG Drama, Mala Drama na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Nam se to ne more zgodit v Mali Drami SNG Drama v Ljubljani 29. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "7c29956ab3610b7583e374ce37d2ad882c76dc6e",
+    "kategorija": "kultura",
+    "naslov": "Odstiranja: Božidar Pengov, Jaslice (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Narodna galerija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ng-slo.si/si/razstave-in-projekti"
+    ],
+    "opis": "Razstava jaslic Božidarja Pengova iz cikla Odstiranja v Narodni galeriji v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 34
+    },
+    "znacke": [
+      "razstava",
+      "praznično"
+    ]
+  },
+  {
+    "id": "eecbd98aad37ac9265f45dd2be78758ed5579da8",
+    "kategorija": "kultura",
+    "naslov": "Papirnati tiger",
+    "datum": "2026-12-29",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Papirnati tiger v Kosovelovi dvorani Cankarjevega doma v Ljubljani 29. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "c7a07c7585c8290deb35cce270dba4d1019ad829",
+    "kategorija": "kultura",
+    "naslov": "Piaf, Edith Piaf: Vesna Pernarčič",
+    "datum": "2026-12-29",
+    "ura": "20:00",
+    "prizorisce": "Cankarjev dom, Klub CD",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Vesna Pernarčič nastopi v programu Piaf, Edith Piaf v Klubu CD Cankarjevega doma 29. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 43
+    },
+    "znacke": [
+      "glasbeno gledališče"
+    ]
+  },
+  {
+    "id": "73535824d647ecca7962586cc65fed522fb954ce",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2026-12-29",
+    "ura": "17:15",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Mali dvorani Kinodvora v Ljubljani 29. 12. 2026 ob 17.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "4b150d4463ff2346132214e37156e3c0fa19186a",
+    "kategorija": "kultura",
+    "naslov": "PREPIH: Lene Lekše, Taktike spotikanja (razstava)",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "+MSUM",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mg-lj.si/"
+    ],
+    "opis": "Razstava Lene Lekše Taktike spotikanja iz cikla PREPIH v muzeju +MSUM v Ljubljani, 29. 12. 2026 od 10.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "razstava",
+      "sodobna umetnost"
+    ]
+  },
+  {
+    "id": "346c36e0fcd343be4551457cd24536aa54402920",
+    "kategorija": "kultura",
+    "naslov": "Punčke iz cunj UNICEF (razstava)",
+    "datum": "2026-12-29",
+    "ura": "09:00",
+    "prizorisce": "Ljubljanski grad, Peterokotni stolp",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ljubljanskigrad.si/en/castle-events/"
+    ],
+    "opis": "Razstava punčk iz cunj UNICEF v Peterokotnem stolpu Ljubljanskega gradu, 29. 12. 2026 od 9.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "razstava",
+      "za družine"
+    ]
+  },
+  {
+    "id": "823db28fe24c109854503a30849a7383cc62a423",
+    "kategorija": "kultura",
+    "naslov": "SiTi za dobro musko: Bossa de Novo",
+    "datum": "2026-12-29",
+    "ura": "20:00",
+    "prizorisce": "SiTi Teater BTC",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sititeater.si/spored/"
+    ],
+    "opis": "Zasedba Bossa de Novo nastopi v programu SiTi za dobro musko v SiTi Teatru BTC v Ljubljani 29. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 25
+    },
+    "znacke": [
+      "koncert"
+    ]
+  },
+  {
+    "id": "45db6d737ca2a8a7016d41ad3d1fb10bfff223c7",
+    "kategorija": "kultura",
+    "naslov": "Sod, ki je v vodi preživel dve tisočletji (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Mestni muzej Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava Sod, ki je v vodi preživel dve tisočletji v Mestnem muzeju Ljubljana, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 3,
+      "medijski_signal": 2,
+      "skupaj": 43
+    },
+    "znacke": [
+      "razstava",
+      "arheologija"
+    ]
+  },
+  {
+    "id": "819bdbdc8304605f53d21534e652f18d941fb36e",
+    "kategorija": "kultura",
+    "naslov": "Špela Petrič: Zajesti (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Cukrarna",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava Špele Petrič Zajesti v Cukrarni v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 34
+    },
+    "znacke": [
+      "razstava",
+      "sodobna umetnost"
+    ]
+  },
+  {
+    "id": "3996700713b0170011cecccc0d44894443f4f846",
+    "kategorija": "kultura",
+    "naslov": "Stretch 3789 (razstava)",
+    "datum": "2026-12-29",
+    "ura": "09:00",
+    "prizorisce": "Ljubljanski grad, Galerija S",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.ljubljanskigrad.si/en/castle-events/"
+    ],
+    "opis": "Razstava Stretch 3789 v Galeriji S na Ljubljanskem gradu, 29. 12. 2026 od 9.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "razstava",
+      "neznano"
+    ]
+  },
+  {
+    "id": "981156a37e9b4f917be2719af8d1a077b1609308",
+    "kategorija": "kultura",
+    "naslov": "Strip Core 8926 (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Mestna galerija Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava Strip Core 8926 v Mestni galeriji Ljubljana, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 34
+    },
+    "znacke": [
+      "razstava",
+      "strip"
+    ]
+  },
+  {
+    "id": "45e4e59bb28d80371c894370ae550ff9c79f61e0",
+    "kategorija": "kultura",
+    "naslov": "Tilen Sepič: SNR (razstava)",
+    "datum": "2026-12-29",
+    "ura": "10:00",
+    "prizorisce": "Galerija Vžigalica",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/galerija-vzigalica/"
+    ],
+    "opis": "Razstava Tilna Sepiča SNR v Galeriji Vžigalica v Ljubljani, 29. 12. 2026 od 10.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "razstava",
+      "sodobna umetnost"
+    ]
+  },
+  {
+    "id": "2fd5d29b348a8f1075e2d418574b8d0748702e99",
+    "kategorija": "kultura",
+    "naslov": "Udarni termin",
+    "datum": "2026-12-29",
+    "ura": "18:10",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Udarni termin v Kinodvoru v Ljubljani 29. 12. 2026 ob 18.10.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "b07157c648520f3aba4c5f18ce47b22a6e3780a4",
+    "kategorija": "kultura",
+    "naslov": "untranquil now: Konstelacija pripovedi in odzvenov (razstava)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": "Cukrarna",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/"
+    ],
+    "opis": "Razstava untranquil now: Konstelacija pripovedi in odzvenov v Cukrarni v Ljubljani, na sporedu 29. 12. 2026.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 29
+    },
+    "znacke": [
+      "razstava",
+      "sodobna umetnost"
+    ]
+  },
+  {
+    "id": "57e67b5289278e639eac58f821af6ada6cda32c6",
+    "kategorija": "kultura",
+    "naslov": "Vse, kar je narobe s tabo",
+    "datum": "2026-12-29",
+    "ura": "20:30",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Vse, kar je narobe s tabo v Kinodvoru v Ljubljani 29. 12. 2026 ob 20.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "1fc587e413a832a21060cb011ddbbd4d6c8794ae",
+    "kategorija": "kultura",
+    "naslov": "Zadnja večerja (komedija)",
+    "datum": "2026-12-29",
+    "ura": null,
+    "prizorisce": null,
+    "kraj": "Grosuplje",
+    "viri": [
+      "https://visitgrosuplje.si/dogodki-kategorija/kulturna_prireditev/"
+    ],
+    "opis": "Komedija Zadnja večerja v Grosupljem 29. 12. 2026. Ura in prizorišče nista navedena.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "komedija",
+      "neznano"
+    ]
+  },
+  {
+    "id": "a1c9d1961e135fe2e556649deade346c7a1e2cac",
+    "kategorija": "glasba",
+    "naslov": "Bruno Rački, Petar Grašo",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ],
+    "opis": "Bruno Rački in Petar Grašo nastopita na Kongresnem trgu v Ljubljani 30. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 5,
+      "redkost": 2,
+      "medijski_signal": 3,
+      "skupaj": 76
+    },
+    "znacke": [
+      "mednarodni izvajalec",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "774e70e7e40f5769fe8c4521b8119dda9e503dd0",
+    "kategorija": "glasba",
+    "naslov": "Glasbena predstava Repki in obisk Dedka Mraza",
+    "datum": "2026-12-30",
+    "ura": "18:30",
+    "prizorisce": "Glavni trg",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Glasbena predstava Repki z obiskom Dedka Mraza na Glavnem trgu v Kamniku 30. 12. 2026 ob 18.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 32
+    },
+    "znacke": [
+      "za otroke",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "eda79bc11cabcb3e3218d4dff1893296202941ac",
+    "kategorija": "glasba",
+    "naslov": "Hot Club Ljubljana / Gypsy swing",
+    "datum": "2026-12-30",
+    "ura": "20:00",
+    "prizorisce": "Prulček",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://oazis.app/en/event/hot-club-ljubljana-gypsy-swing-ljubljana-2026-12-30"
+    ],
+    "opis": "Hot Club Ljubljana igra gypsy swing v lokalu Prulček v Ljubljani 30. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "klubski koncert",
+      "swing"
+    ]
+  },
+  {
+    "id": "fd0adfcd578901ae9cc4ec6f5450b1c277fbc64b",
+    "kategorija": "glasba",
+    "naslov": "Jazz Kvartet: Vasja Ceharija",
+    "datum": "2026-12-30",
+    "ura": null,
+    "prizorisce": "Kazina Jazz Club",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Jazz kvartet (Vasja Ceharija) nastopi v Kazina Jazz Clubu v Ljubljani 30. 12. 2026.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "jazz klub",
+      "neznano"
+    ]
+  },
+  {
+    "id": "5150b5ee0c9c3c1084e240b210b02ae599105620",
+    "kategorija": "glasba",
+    "naslov": "Majmunska Posla, Delta Riff, DEMM, Alo!Stari",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Trg francoske revolucije",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
+    ],
+    "opis": "Majmunska Posla, Delta Riff, DEMM in Alo!Stari nastopijo na Trgu francoske revolucije v Ljubljani 30. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 42
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "3edbcb67ad04deeb9e447ab10b1941b380c15c9f",
+    "kategorija": "glasba",
+    "naslov": "Modrijani",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Glavni trg",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Skupina Modrijani nastopi na Glavnem trgu v Kamniku 30. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 60
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "8eae63193ccbcdd2c84fd1cd3f08819b2bb25645",
+    "kategorija": "glasba",
+    "naslov": "Novoletni koncert: Od Straussa do Avsenika",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Rdeča dvorana, kavarna Slamič",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Novoletni koncert Od Straussa do Avsenika v Rdeči dvorani kavarne Slamič v Ljubljani 30. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "novoletni koncert"
+    ]
+  },
+  {
+    "id": "c4675df106edce4e7fae4cb67d7df4db41c2d9d7",
+    "kategorija": "glasba",
+    "naslov": "Pevske jaslice pri sv. Primožu nad Kamnikom",
+    "datum": "2026-12-30",
+    "ura": "17:00",
+    "prizorisce": "Sv. Primož nad Kamnikom",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Pevske jaslice pri sv. Primožu nad Kamnikom 30. 12. 2026 ob 17.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 3,
+      "medijski_signal": 0,
+      "skupaj": 28
+    },
+    "znacke": [
+      "praznično",
+      "lokalna prireditev"
+    ]
+  },
+  {
+    "id": "a19bf6205b41ada95139f33f7aca5a2dc21cc0d9",
+    "kategorija": "glasba",
+    "naslov": "Pink Floyd's The Wall",
+    "datum": "2026-12-30",
+    "ura": "17:00",
+    "prizorisce": "Slovenska filharmonija",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Glasbeni dogodek Pink Floyd's The Wall v Slovenski filharmoniji v Ljubljani 30. 12. 2026 ob 17.00. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 47
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "b5166225fba523326d95b607a6fa563863b4e941",
+    "kategorija": "glasba",
+    "naslov": "Zvita feltna",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
+    ],
+    "opis": "Zasedba Zvita feltna nastopi na Pogačarjevem trgu v Ljubljani 30. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "e0006713f37b5140783be6731a1e58cd229d4511",
+    "kategorija": "kultura",
+    "naslov": "Addamsovi",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/",
+      "https://oazis.app/en/event/mjuzikel-addamsovi-ljubljana-2026-12-30"
+    ],
+    "opis": "Muzikal Addamsovi na Velikem odru Mestnega gledališča ljubljanskega 30. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 44
+    },
+    "znacke": [
+      "muzikal"
+    ]
+  },
+  {
+    "id": "20d1d588d8b98d3a7fe71bfa579e4b03a6bb4d8d",
+    "kategorija": "kultura",
+    "naslov": "Bikec Ferdinand in pozdrav dedka Mraza",
+    "datum": "2026-12-30",
+    "ura": "11:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.lgl.si/spored-predstav",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 30. 12. 2026 ob 11.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 27
+    },
+    "znacke": [
+      "za otroke"
+    ]
+  },
+  {
+    "id": "6d2169af1831768e6fb1bf2ea915efdb814dc66c",
+    "kategorija": "kultura",
+    "naslov": "Božična sreča",
+    "datum": "2026-12-30",
+    "ura": "17:00",
+    "prizorisce": "SiTi Teater BTC",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sititeater.si/spored/"
+    ],
+    "opis": "Predstava Božična sreča v SiTi Teatru BTC v Ljubljani 30. 12. 2026 ob 17.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 22
+    },
+    "znacke": [
+      "praznično"
+    ]
+  },
+  {
+    "id": "85a64ebd68bbfdf2b6cc34c7e0e04670905f46bc",
+    "kategorija": "kultura",
+    "naslov": "Črna kroglica",
+    "datum": "2026-12-30",
+    "ura": "20:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 30. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "d1c3f962c58c6cdea541f3dabce6c1f625eaa638",
+    "kategorija": "kultura",
+    "naslov": "Fackham Hall",
+    "datum": "2026-12-30",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Fackham Hall v Kosovelovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 25
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "d08b2fa311542fd702d1702ed48607a39c0eb726",
+    "kategorija": "kultura",
+    "naslov": "Hotel Alkohol",
+    "datum": "2026-12-30",
+    "ura": "15:10",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Hotel Alkohol v Kinodvoru v Ljubljani 30. 12. 2026 ob 15.10.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "3bd6691f8d03e813372c9d95269134dcaf737d7e",
+    "kategorija": "kultura",
+    "naslov": "Hrestač - Božična zgodba",
+    "datum": "2026-12-30",
+    "ura": "18:00",
+    "prizorisce": "SNG Opera in balet Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
+    ],
+    "opis": "Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 30. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 2,
+      "skupaj": 57
+    },
+    "znacke": [
+      "balet",
+      "praznično"
+    ]
+  },
+  {
+    "id": "3b222ef6308bd0b02978f3605fa0697d39892427",
+    "kategorija": "kultura",
+    "naslov": "Ivana pred morjem",
+    "datum": "2026-12-30",
+    "ura": "20:00",
+    "prizorisce": "SNG Drama, Mala Drama na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Ivana pred morjem v Mali Drami SNG Drama v Ljubljani 30. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "661595c337d0e7bc5c46aea2137d8312b74a326a",
+    "kategorija": "kultura",
+    "naslov": "Jazz",
+    "datum": "2026-12-30",
+    "ura": "20:00",
+    "prizorisce": "Mala scena MGL",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 30. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "7717876140f6bb361b0f2a9ce6cdbf1a129ebb74",
+    "kategorija": "kultura",
+    "naslov": "Kako je Mambo postal velikan",
+    "datum": "2026-12-30",
+    "ura": "10:30",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora 30. 12. 2026 ob 10.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "3fa3dff373327b6b25590bce6ea21392f82e8b49",
+    "kategorija": "kultura",
+    "naslov": "Kar je treba storiti",
+    "datum": "2026-12-30",
+    "ura": "16:45",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Kar je treba storiti v Mali dvorani Kinodvora 30. 12. 2026 ob 16.45.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "44b28f9a7bd399b2027e3f4266b7e9c93ad4731d",
+    "kategorija": "kultura",
+    "naslov": "Keltska utopija",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Keltska utopija v Mali dvorani Kinodvora 30. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "4c036e254eba173dd5af1d344d8d4f9688aef7b3",
+    "kategorija": "kultura",
+    "naslov": "Klasični Artač",
+    "datum": "2026-12-30",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Linhartova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "2d053c1915530dacecc871df2f01162306e14d1e",
+    "kategorija": "kultura",
+    "naslov": "Koncert na Trgu francoske revolucije",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Trg francoske revolucije",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Koncert na Trgu francoske revolucije v Ljubljani 30. 12. 2026 ob 19.00. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 1,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 34
+    },
+    "znacke": [
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "e5b64d4ff4e8fccf6a89910171cb8f14a551847c",
+    "kategorija": "kultura",
+    "naslov": "Koncerti na Pogačarjevem trgu",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Koncertni program na Pogačarjevem trgu v Ljubljani 30. 12. 2026 ob 19.30. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 39
+    },
+    "znacke": [
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "7060ef736144232d59758b69d368b545fb772504",
+    "kategorija": "kultura",
+    "naslov": "Koncertni program na Kongresnem trgu",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Koncertni program na Kongresnem trgu v Ljubljani 30. 12. 2026 ob 19.00. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 1,
+      "medijski_signal": 2,
+      "skupaj": 51
+    },
+    "znacke": [
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "4f6411d1753bb02a08a01e34c8bab5757a64385f",
+    "kategorija": "kultura",
+    "naslov": "Mateja Starič - Leteči Kranjec",
+    "datum": "2026-12-30",
+    "ura": "20:00",
+    "prizorisce": "Cankarjev dom, Dvorana Duše Počkaj",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Mateja Starič - Leteči Kranjec v Dvorani Duše Počkaj Cankarjevega doma 30. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "fa18aa25b0f30e07cfc358d429b6c0201d79ba3f",
+    "kategorija": "kultura",
+    "naslov": "Piaf, Edith Piaf: Vesna Pernarčič",
+    "datum": "2026-12-30",
+    "ura": "20:30",
+    "prizorisce": "Cankarjev dom, Klub CD",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Vesna Pernarčič nastopi v programu Piaf, Edith Piaf v Klubu CD Cankarjevega doma 30. 12. 2026 ob 20.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 43
+    },
+    "znacke": [
+      "glasbeno gledališče"
+    ]
+  },
+  {
+    "id": "99a54f698e97e3b2aca452fd8d81bc27a5f3a203",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2026-12-30",
+    "ura": "17:45",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Kinodvoru v Ljubljani 30. 12. 2026 ob 17.45.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "60ece210c987f9e03d92f9763fc4795615cc054e",
+    "kategorija": "kultura",
+    "naslov": "Prednovoletni koncert: Modrijani",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Mestni oder, Pobočje Malega gradu",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.kamnik.si/objava/1423825",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Skupina Modrijani nastopi na prednovoletnem koncertu na Mestnem odru pod Malim gradom v Kamniku 30. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 60
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "8999bd16ef61dc662351210a63030b0a49a8df5b",
+    "kategorija": "kultura",
+    "naslov": "PREPIH: Eva Bevec, Najlepše mesto na svetu",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "+MSUM",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mg-lj.si/"
+    ],
+    "opis": "Dogodek Eve Bevec Najlepše mesto na svetu iz cikla PREPIH v muzeju +MSUM 30. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 23
+    },
+    "znacke": [
+      "sodobna umetnost"
+    ]
+  },
+  {
+    "id": "8cda67550fa69a5ddf2f2afc8e9f29fef4a6f00a",
+    "kategorija": "kultura",
+    "naslov": "Sergej Prokofjev / Leo Mujić: Pepelka",
+    "datum": "2026-12-30",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Balet Pepelka (Prokofjev, Mujić) v Gallusovi dvorani Cankarjevega doma v Ljubljani 30. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 64
+    },
+    "znacke": [
+      "balet",
+      "velika dvorana"
+    ]
+  },
+  {
+    "id": "74afc44713e695d42dfc4e5c80a22f2573307d1a",
+    "kategorija": "kultura",
+    "naslov": "Skopuh",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "SNG Drama, Veliki oder na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Skopuh na Velikem odru SNG Drama na Litostrojski 56 v Ljubljani 30. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 40
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "80e3f4b66ba12c1cc88272ce9f4b08aa57eec172",
+    "kategorija": "kultura",
+    "naslov": "Wildwood: Skrivnost prepovedanega gozda",
+    "datum": "2026-12-30",
+    "ura": "10:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Wildwood: Skrivnost prepovedanega gozda v Kinodvoru 30. 12. 2026 ob 10.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 29
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "08503dbc330deaf2bedd4e5ef23c75bc4001822c",
+    "kategorija": "sport",
+    "naslov": "Cedevita Olimpija : Aris Thessaloniki (BKT EuroCup, 12. krog)",
+    "datum": "2026-12-30",
+    "ura": "18:30",
+    "prizorisce": "Arena Stožice",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://cedevita.olimpija.com/tekme-cedevita-olimpije/",
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "opis": "Košarkarska tekma Cedevita Olimpija : Aris Thessaloniki v 12. krogu EuroCupa v Areni Stožice 30. 12. 2026 ob 18.30.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 2,
+      "medijski_signal": 3,
+      "skupaj": 72
+    },
+    "znacke": [
+      "mednarodna tekma",
+      "košarka"
+    ]
+  },
+  {
+    "id": "e56ece17ecc73bfa0a0c5d3022a402d53877fbaa",
+    "kategorija": "sport",
+    "naslov": "HK Olimpija Ljubljana : Hydro Fehérvár AV19 (ICE Hockey League)",
+    "datum": "2026-12-30",
+    "ura": "19:15",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/",
+      "https://www.eventim.si/en/artist/hk-olimpija-ljubljana/hk-olimpija-ljubljana-hydro-fehervar-av19-4275734/"
+    ],
+    "opis": "Hokejska tekma lige ICE med HK Olimpija Ljubljana in Hydro Fehérvár AV19 v Hali Tivoli 30. 12. 2026 ob 19.15.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 55
+    },
+    "znacke": [
+      "mednarodna tekma",
+      "hokej"
+    ]
+  },
+  {
+    "id": "fadb93745aabc394ddef1014851688a817faae69",
+    "kategorija": "glasba",
+    "naslov": "New Year's Šalša (Cosmic Sex)",
+    "datum": "2026-12-31",
+    "ura": "23:59",
+    "prizorisce": "Klub Gromka (AKC Metelkova)",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Silvestrski klubski dogodek New Year's Šalša (Cosmic Sex) v klubu Gromka na Metelkovi 31. 12. 2026 ob 23.59.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 25
+    },
+    "znacke": [
+      "silvestrovo",
+      "klubski večer"
+    ]
+  },
+  {
+    "id": "bdbdc8f4f98bf59299d8cb410a77d13db77e019e",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje na prostem s TT bandom",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Glavni trg",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Silvestrovanje na prostem s TT bandom na Glavnem trgu v Kamniku 31. 12. 2026 ob 22.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 3,
+      "medijski_signal": 1,
+      "skupaj": 49
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "59e1b4d49d94f46471ac4b1a157224b23aca57dd",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje z Ines Erbus",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Športni park Vrhnika",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://svet24.si/novice/gospodarstvo/turizem/veseli-december-vrhnika-praznovanje-lucke-1939794",
+      "https://visitvrhnika.si/dogodki/veseli-december-2026-2/"
+    ],
+    "opis": "Silvestrovanje z Ines Erbus v Športnem parku Vrhnika 31. 12. 2026 ob 22.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 3,
+      "redkost": 3,
+      "medijski_signal": 2,
+      "skupaj": 47
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "27b25b725a04c54ce1c2f2becc3a91cbb0a6616e",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje: Eva Boto z bendom, gost Rok Piletič",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Mestni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ],
+    "opis": "Silvestrski nastop Eve Boto z bendom in gostom Rokom Piletičem na Mestnem trgu v Ljubljani 31. 12. 2026 ob 21.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 4,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 67
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "c78edbb9337f9c1723573159a83ad83cb870daf8",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje: Lea Sirk in Samuel Lucas",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ],
+    "opis": "Lea Sirk in Samuel Lucas nastopita na silvestrovanju na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 21.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 5,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 82
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "d0291252274409c5ceab0fa1e909dc45fa711daa",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje: Noctiferia, Koala Voice, Klemen Klemen",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Trg francoske revolucije",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "Noctiferia, Koala Voice in Klemen Klemen nastopijo na silvestrovanju na Trgu francoske revolucije v Ljubljani 31. 12. 2026 ob 21.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 72
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "4bded32bf471b9d5e3d18199fffe384ecb411c18",
+    "kategorija": "glasba",
+    "naslov": "Silvestrovanje: Raubarji, Manca Špik",
+    "datum": "2026-12-31",
+    "ura": "20:30",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ],
+    "opis": "Raubarji in Manca Špik nastopijo na silvestrovanju na Pogačarjevem trgu v Ljubljani 31. 12. 2026 ob 20.30.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 4,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 67
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "0025051f9b5aef5fd7df0d60baca7c45fef461ae",
+    "kategorija": "kultura",
+    "naslov": "(Totalno) katastrofalna večerja",
+    "datum": "2026-12-31",
+    "ura": "19:30",
+    "prizorisce": "Šentjakobsko gledališče Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sentjakobsko-gledalisce.si/mesecni_spored_predstav"
+    ],
+    "opis": "Predstava (Totalno) katastrofalna večerja v Šentjakobskem gledališču Ljubljana 31. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 25
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "f209c07dc6f54c547d6aa7f70f752b48e867146f",
+    "kategorija": "kultura",
+    "naslov": "Bikec Ferdinand in pozdrav dedka Mraza",
+    "datum": "2026-12-31",
+    "ura": "16:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.lgl.si/spored-predstav"
+    ],
+    "opis": "Predstava Bikec Ferdinand s pozdravom dedka Mraza v Lutkovnem gledališču Ljubljana 31. 12. 2026 ob 16.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 27
+    },
+    "znacke": [
+      "za otroke"
+    ]
+  },
+  {
+    "id": "782581228fb352f07003f10056bd02c4660a9beb",
+    "kategorija": "kultura",
+    "naslov": "Boštjan Gombač: Isimangaliso",
+    "datum": "2026-12-31",
+    "ura": "19:00",
+    "prizorisce": "Cankarjev dom, Klub CD",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Boštjan Gombač nastopi s programom Isimangaliso v Klubu CD Cankarjevega doma 31. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 38
+    },
+    "znacke": [
+      "silvestrovo",
+      "koncert"
+    ]
+  },
+  {
+    "id": "b814c680b1ee0267a8f6a09d272c27d7c2247c71",
+    "kategorija": "kultura",
+    "naslov": "Cyrano de Bergerac",
+    "datum": "2026-12-31",
+    "ura": "19:00",
+    "prizorisce": "SNG Drama, Veliki oder na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Cyrano de Bergerac na Velikem odru SNG Drama na Litostrojski 56 v Ljubljani 31. 12. 2026 ob 19.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 47
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "0c94373a320826c52f0da6f66fa6cfe8ac646f8a",
+    "kategorija": "kultura",
+    "naslov": "Hrestač - Božična zgodba",
+    "datum": "2026-12-31",
+    "ura": "18:00",
+    "prizorisce": "SNG Opera in balet Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
+    ],
+    "opis": "Predstava Hrestač - Božična zgodba v SNG Opera in balet Ljubljana 31. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 60
+    },
+    "znacke": [
+      "balet",
+      "praznično"
+    ]
+  },
+  {
+    "id": "2df7cbee8c1d0058aa42e5c49036bb1ff4617cce",
+    "kategorija": "kultura",
+    "naslov": "Jazz",
+    "datum": "2026-12-31",
+    "ura": "20:00",
+    "prizorisce": "Mala scena MGL",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Jazz na Mali sceni Mestnega gledališča ljubljanskega 31. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 38
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "96e9fb84615e4b560faac1f36ad85f487aff1fdb",
+    "kategorija": "kultura",
+    "naslov": "Klasični Artač",
+    "datum": "2026-12-31",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Linhartova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Klasični Artač v Linhartovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "neznano"
+    ]
+  },
+  {
+    "id": "9b3b044cce6e9d8996dae7249df5ce69861a5a78",
+    "kategorija": "kultura",
+    "naslov": "Koncertni program na Kongresnem trgu",
+    "datum": "2026-12-31",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Silvestrski koncertni program na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 19.00. Izvajalci v zapisu niso navedeni.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 3,
+      "medijski_signal": 2,
+      "skupaj": 57
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem",
+      "neznano"
+    ]
+  },
+  {
+    "id": "d3f06056fe8098e36efaf41810bc3260bf3ca2e8",
+    "kategorija": "kultura",
+    "naslov": "Mož iz protja",
+    "datum": "2026-12-31",
+    "ura": "18:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/",
+      "https://www.kinodvor.org/film/moz-iz-protja/"
+    ],
+    "opis": "Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 31. 12. 2026 ob 18.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "54c5aeb1d63ba3aaaf1ae1fc9d4de648ffc0a6a0",
+    "kategorija": "kultura",
+    "naslov": "Otroško silvestrovanje",
+    "datum": "2026-12-31",
+    "ura": "16:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Otroško silvestrovanje na Kongresnem trgu v Ljubljani 31. 12. 2026 ob 16.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 3,
+      "medijski_signal": 2,
+      "skupaj": 57
+    },
+    "znacke": [
+      "silvestrovo",
+      "za otroke",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "2c42877d5298f4fb53b8618d3bb11a190806b148",
+    "kategorija": "kultura",
+    "naslov": "Počitnice v džungli",
+    "datum": "2026-12-31",
+    "ura": "15:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 31. 12. 2026 ob 15.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "d0cd9204ca59cdef042608ed91e653507f074f6c",
+    "kategorija": "kultura",
+    "naslov": "Sergej Prokofjev / Leo Mujić: Pepelka",
+    "datum": "2026-12-31",
+    "ura": "12:00",
+    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Balet Pepelka (Prokofjev, Mujić) v Gallusovi dvorani Cankarjevega doma v Ljubljani 31. 12. 2026 ob 12.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 64
+    },
+    "znacke": [
+      "balet",
+      "velika dvorana"
+    ]
+  },
+  {
+    "id": "ec18d1f3036bad1bdaeb6502e5f49c1817b9f94a",
+    "kategorija": "kultura",
+    "naslov": "Silvestrovanje na prostem",
+    "datum": "2026-12-31",
+    "ura": "16:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Silvestrovanje na prostem na Kongresnem trgu v Ljubljani 31. 12. 2026 od 16.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 3,
+      "obisk": 5,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 77
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "a34fe0d2304c10fa3da63507160e9583613ee7dd",
+    "kategorija": "kultura",
+    "naslov": "Silvestrovanje na prostem s TT bando",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Mestni oder, Pobočje Malega gradu",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "https://dogodki-slovenija.si/dogodki/kamnik/"
+    ],
+    "opis": "Silvestrovanje na prostem s TT bando na Mestnem odru pod Malim gradom v Kamniku 31. 12. 2026 ob 22.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 4,
+      "redkost": 3,
+      "medijski_signal": 1,
+      "skupaj": 49
+    },
+    "znacke": [
+      "silvestrovo",
+      "na prostem"
+    ]
+  },
+  {
+    "id": "eb2f741a741715f6d38f08b8acc9a07237ada9f0",
+    "kategorija": "kultura",
+    "naslov": "Sto nas je",
+    "datum": "2026-12-31",
+    "ura": "20:00",
+    "prizorisce": "SNG Drama, Mala Drama na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Sto nas je v Mali Drami SNG Drama v Ljubljani 31. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 38
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "825de4e20f49e743d72de0c952825423c0a45907",
+    "kategorija": "kultura",
+    "naslov": "Ta veseli dan ali Matiček se ženi",
+    "datum": "2026-12-31",
+    "ura": "19:30",
+    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Ta veseli dan ali Matiček se ženi na Velikem odru Mestnega gledališča ljubljanskega 31. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 47
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "dc4085e60735155f6898d1aecf970ab0ad6931d5",
+    "kategorija": "kultura",
+    "naslov": "Veličastna!",
+    "datum": "2026-12-31",
+    "ura": "20:00",
+    "prizorisce": "SiTi Teater BTC",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sititeater.si/spored/"
+    ],
+    "opis": "Predstava Veličastna! v SiTi Teatru BTC v Ljubljani 31. 12. 2026 ob 20.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 30
+    },
+    "znacke": [
+      "silvestrovo",
+      "gledališče"
+    ]
+  },
+  {
+    "id": "66ad31e4ee097743aeb819fe83e3824f550413f3",
+    "kategorija": "kultura",
+    "naslov": "Virus patološke dobrote",
+    "datum": "2026-12-31",
+    "ura": "19:30",
+    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://vstopnice.cd-cc.si/en/all.html"
+    ],
+    "opis": "Prireditev Virus patološke dobrote v Kosovelovi dvorani Cankarjevega doma 31. 12. 2026 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 27
+    },
+    "znacke": [
+      "silvestrovo",
+      "neznano"
+    ]
+  },
+  {
+    "id": "626e6e57b3d8ad481168efb741ef34be690242e7",
+    "kategorija": "kultura",
+    "naslov": "Zgodilo se bo nocoj",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija Zgodilo se bo nocoj v Kinodvoru v Ljubljani 31. 12. 2026 ob 21.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 25
+    },
+    "znacke": [
+      "silvestrovo",
+      "kino"
+    ]
+  },
+  {
+    "id": "3fb6769ef19c35cc1333a0818950630d4cd553a2",
+    "kategorija": "glasba",
+    "naslov": "DJ Vlad",
+    "datum": "2027-01-01",
+    "ura": "22:00",
+    "prizorisce": "Gala hala",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ],
+    "opis": "DJ Vlad nastopi v Gala hali v Ljubljani 1. 1. 2027 ob 22.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "klubski večer",
+      "neznano"
+    ]
+  },
+  {
+    "id": "168ffa7cacb8abf06ff947d70917c5e0d27de30a",
+    "kategorija": "glasba",
+    "naslov": "Novoletni koncert Orkestra Slovenske filharmonije",
+    "datum": "2027-01-01",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://filharmonija.si/en/concerts/program/",
+      "https://siol.net/trendi/glasba-in-film/novoletni-koncert-slovenske-filharmonije-708146"
+    ],
+    "opis": "Orkester Slovenske filharmonije izvede novoletni koncert v Gallusovi dvorani Cankarjevega doma 1. 1. 2027 ob 18.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 4,
+      "redkost": 4,
+      "medijski_signal": 3,
+      "skupaj": 78
+    },
+    "znacke": [
+      "novoletni koncert",
+      "velika dvorana"
+    ]
+  },
+  {
+    "id": "663af94d9c7abf19c0cd2ea6bac00d3d825b8f9a",
+    "kategorija": "glasba",
+    "naslov": "Queen Sensation",
+    "datum": "2027-01-01",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
+      "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/festive-december"
+    ],
+    "opis": "Zasedba Queen Sensation nastopi na Kongresnem trgu v Ljubljani 1. 1. 2027 ob 19.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 4,
+      "redkost": 3,
+      "medijski_signal": 3,
+      "skupaj": 64
+    },
+    "znacke": [
+      "na prostem"
+    ]
+  },
+  {
+    "id": "ce4925f68fe1db2509e7b3992f783ce999db34ee",
+    "kategorija": "kultura",
+    "naslov": "Črna kroglica",
+    "datum": "2027-01-01",
+    "ura": "16:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 1. 1. 2027 ob 16.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "d968ee6ea100f1747916379ef8eeee3c204fdec6",
+    "kategorija": "kultura",
+    "naslov": "Kako je Mambo postal velikan",
+    "datum": "2027-01-01",
+    "ura": "16:30",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora 1. 1. 2027 ob 16.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "a65832497af0b60a847257ca0ca9d4dcccb8d44d",
+    "kategorija": "kultura",
+    "naslov": "Mož iz protja",
+    "datum": "2027-01-01",
+    "ura": "19:15",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 1. 1. 2027 ob 19.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "09540d980615e99df7c08aaaad76501c66e27b40",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2027-01-01",
+    "ura": "20:30",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Mali dvorani Kinodvora 1. 1. 2027 ob 20.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "7935d0ee86b5045701ed0217ba07deec1d08675e",
+    "kategorija": "kultura",
+    "naslov": "Seks in smrt v najstniškem taboru",
+    "datum": "2027-01-01",
+    "ura": "21:30",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Seks in smrt v najstniškem taboru v Kinodvoru 1. 1. 2027 ob 21.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "f0e492aae8a05931977764aac837d9d30c0d7a97",
+    "kategorija": "glasba",
+    "naslov": "Blood Eagle - Army Of The Dead: Graveyard Shift",
+    "datum": "2027-01-02",
+    "ura": "22:00",
+    "prizorisce": "Publika Bar Klub",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.entrio.si/en/events/ljubljana"
+    ],
+    "opis": "Klubski dogodek Blood Eagle - Army Of The Dead: Graveyard Shift v Publika Bar Klubu 2. 1. 2027 ob 22.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "klubski večer",
+      "neznano"
+    ]
+  },
+  {
+    "id": "793d9baede43d353a11acbf589fa7a9f6d58e1dd",
+    "kategorija": "glasba",
+    "naslov": "Slavko Ivančić",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Jazz Club Ljubljanski grad (Skalna dvorana)",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://www.mojekarte.si/si/zanr/10/glasba/5-1-1-1.html"
+    ],
+    "opis": "Slavko Ivančić nastopi v Jazz Clubu Ljubljanski grad (Skalna dvorana) 2. 1. 2027 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 43
+    },
+    "znacke": [
+      "klubski koncert"
+    ]
+  },
+  {
+    "id": "eef228f2fc2c382fefbff4c7cbf11330c22348a0",
+    "kategorija": "kultura",
+    "naslov": "Črna kroglica",
+    "datum": "2027-01-02",
+    "ura": "20:15",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 2. 1. 2027 ob 20.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "36d85b10280ea43e823d837b0b50d0d902f1591a",
+    "kategorija": "kultura",
+    "naslov": "Kar je treba storiti",
+    "datum": "2027-01-02",
+    "ura": "19:15",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Kar je treba storiti v Mali dvorani Kinodvora 2. 1. 2027 ob 19.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "d108a2c97ea3b075c153f1e55a3e7998ed135d37",
+    "kategorija": "kultura",
+    "naslov": "Minotaver",
+    "datum": "2027-01-02",
+    "ura": "13:20",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Minotaver v Kinodvoru v Ljubljani 2. 1. 2027 ob 13.20.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "45f24618f7682414a78cf0bdea4b5a842d63bedb",
+    "kategorija": "kultura",
+    "naslov": "Pingvin in nagajiva zima",
+    "datum": "2027-01-02",
+    "ura": "10:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Pingvin in nagajiva zima v Kinodvoru v Ljubljani 2. 1. 2027 ob 10.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "e3de01b62504dcbdee5e87277d885d21e5b2d961",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2027-01-02",
+    "ura": "18:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Kinodvoru v Ljubljani 2. 1. 2027 ob 18.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "faede75087793cec51eed0dfff6ada80c094f7d0",
+    "kategorija": "kultura",
+    "naslov": "Počitnice v džungli",
+    "datum": "2027-01-02",
+    "ura": "16:20",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 2. 1. 2027 ob 16.20.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "4d0f80def5f563ef687f4cae950d399bc1971d09",
+    "kategorija": "sport",
+    "naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)",
+    "datum": "2027-01-02",
+    "ura": "17:30",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/",
+      "https://www.flashscore.si/kosarka/slovenija/liga-otp-banka/"
+    ],
+    "opis": "Košarkarska tekma Lige OTP banka med KK Perspektiva Ilirija in Zlatorogom Laško v Hali Tivoli 2. 1. 2027 ob 17.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "košarka"
+    ]
+  },
+  {
+    "id": "ac2941bfeca594c50572b926ffab770e98d77772",
+    "kategorija": "kultura",
+    "naslov": "Črna kroglica",
+    "datum": "2027-01-03",
+    "ura": "11:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 3. 1. 2027 ob 11.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "45655fbfa8426c918d9d4d4fbea00767af16b515",
+    "kategorija": "kultura",
+    "naslov": "Divji konj številka devet",
+    "datum": "2027-01-03",
+    "ura": "16:30",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Divji konj številka devet v Kinodvoru v Ljubljani 3. 1. 2027 ob 16.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "80733f8ee53f6af800972e9179823e0333521870",
+    "kategorija": "kultura",
+    "naslov": "Fjord",
+    "datum": "2027-01-03",
+    "ura": "19:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Fjord v Kinodvoru v Ljubljani 3. 1. 2027 ob 19.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 29
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "b2fca1dafd4ea9f4f7dca4a970db8fc2eeff5878",
+    "kategorija": "kultura",
+    "naslov": "Kako je Mambo postal velikan",
+    "datum": "2027-01-03",
+    "ura": "11:30",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Kako je Mambo postal velikan v Mali dvorani Kinodvora 3. 1. 2027 ob 11.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "ed8b0a8895074a15b96a94391c63cc0b597b32ba",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2027-01-03",
+    "ura": "15:30",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Mali dvorani Kinodvora 3. 1. 2027 ob 15.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "1ce5e326cb7fadc607dd0e76751d697ae1374dfe",
+    "kategorija": "kultura",
+    "naslov": "Počitnice v džungli",
+    "datum": "2027-01-03",
+    "ura": "14:50",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Počitnice v džungli v Kinodvoru v Ljubljani 3. 1. 2027 ob 14.50.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "2dc4f1a48ab6d66d0fab3f806a163e51f6a09310",
+    "kategorija": "kultura",
+    "naslov": "Tematsko javno vodstvo (prva nedelja v mesecu)",
+    "datum": "2027-01-03",
+    "ura": "11:00",
+    "prizorisce": "Moderna galerija (MG+)",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mg-lj.si/"
+    ],
+    "opis": "Tematsko javno vodstvo ob prvi nedelji v mesecu v Moderni galeriji v Ljubljani 3. 1. 2027 ob 11.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "vodstvo"
+    ]
+  },
+  {
+    "id": "9f35aacb531ad96546ce1536e63aa1ff654e05d8",
+    "kategorija": "sport",
+    "naslov": "Cedevita Olimpija : Igokea m:tel (ABA liga, 14. krog)",
+    "datum": "2027-01-03",
+    "ura": "13:00",
+    "prizorisce": "Arena Stožice",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://cedevita.olimpija.com/tekme-cedevita-olimpije/",
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "opis": "Košarkarska tekma 14. kroga lige ABA med Cedevito Olimpijo in Igokeo m:tel v Areni Stožice 3. 1. 2027 ob 13.00.",
+    "odmevnost": {
+      "doseg": 4,
+      "prepoznavnost": 4,
+      "obisk": 3,
+      "redkost": 1,
+      "medijski_signal": 3,
+      "skupaj": 65
+    },
+    "znacke": [
+      "regionalna liga",
+      "košarka"
+    ]
+  },
+  {
+    "id": "6bd0d935bc5ebf3686f97b08834b560fa3f4825e",
+    "kategorija": "sport",
+    "naslov": "HK Olimpija Ljubljana : EC iDM Heat Pumps VSV (ICE Hockey League)",
+    "datum": "2027-01-03",
+    "ura": "15:00",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/",
+      "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"
+    ],
+    "opis": "Hokejska tekma lige ICE med HK Olimpija Ljubljana in EC iDM Heat Pumps VSV v Hali Tivoli 3. 1. 2027 ob 15.00.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 55
+    },
+    "znacke": [
+      "mednarodna tekma",
+      "hokej"
+    ]
+  },
+  {
+    "id": "55146a01c665a20a62ccd4818b28c0abd0357945",
+    "kategorija": "kultura",
+    "naslov": "Človek v morju",
+    "datum": "2027-01-04",
+    "ura": "20:00",
+    "prizorisce": "Mala scena MGL",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Človek v morju na Mali sceni Mestnega gledališča ljubljanskega 4. 1. 2027 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "7d5a9841e6bbecfa427ef6c6033ddccb5d5d3262",
+    "kategorija": "kultura",
+    "naslov": "Divje jagode",
+    "datum": "2027-01-04",
+    "ura": "18:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/",
+      "https://www.kinodvor.org/januarski-ponedeljki-skupaj-sami/"
+    ],
+    "opis": "Projekcija filma Divje jagode iz cikla januarskih ponedeljkov v Kinodvoru 4. 1. 2027 ob 18.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 26
+    },
+    "znacke": [
+      "kino",
+      "filmski cikel"
+    ]
+  },
+  {
+    "id": "13cfb2bd9d4cadd8516f42b15619bb56f727fdb9",
+    "kategorija": "kultura",
+    "naslov": "Hotel Alkohol",
+    "datum": "2027-01-04",
+    "ura": "15:30",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Hotel Alkohol v Kinodvoru v Ljubljani 4. 1. 2027 ob 15.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "de5d22d0513d49260878fd2f640308c1a97526ca",
+    "kategorija": "kultura",
+    "naslov": "Morje",
+    "datum": "2027-01-04",
+    "ura": "19:30",
+    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Morje na Velikem odru Mestnega gledališča ljubljanskega 4. 1. 2027 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "fe8310ed45e0da372ffa085a98b87c3dfa65af43",
+    "kategorija": "kultura",
+    "naslov": "Mož iz protja",
+    "datum": "2027-01-04",
+    "ura": "20:10",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Mož iz protja v Kinodvoru v Ljubljani 4. 1. 2027 ob 20.10.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "4a4bb20ff401fbbebc44eddd67925e8d5fda628f",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2027-01-04",
+    "ura": "16:45",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Mali dvorani Kinodvora 4. 1. 2027 ob 16.45.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "7e8ea61664d3b4912d08fbfe42113d7ae4b61d31",
+    "kategorija": "kultura",
+    "naslov": "Vse sijajne stvari",
+    "datum": "2027-01-04",
+    "ura": "20:00",
+    "prizorisce": "SNG Drama, Mala Drama na Litostrojski 56",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://drama.kupikarto.si/"
+    ],
+    "opis": "Predstava Vse sijajne stvari v Mali Drami SNG Drama v Ljubljani 4. 1. 2027 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "d65cf6558bc38a270a3ac8ecb04d517bdfc31a78",
+    "kategorija": "sport",
+    "naslov": "KK Perspektiva Ilirija : KK Bosna (ABA liga)",
+    "datum": "2027-01-04",
+    "ura": "18:30",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "opis": "Košarkarska tekma lige ABA med KK Perspektiva Ilirija in KK Bosna v Hali Tivoli 4. 1. 2027 ob 18.30.",
+    "odmevnost": {
+      "doseg": 3,
+      "prepoznavnost": 3,
+      "obisk": 3,
+      "redkost": 2,
+      "medijski_signal": 2,
+      "skupaj": 55
+    },
+    "znacke": [
+      "regionalna liga",
+      "košarka"
+    ]
+  },
+  {
+    "id": "bc44b566fe4e1b909d6bb7656463220cab515821",
+    "kategorija": "glasba",
+    "naslov": "Lolita & Jure Pukl: dancing for you",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Cankarjev dom",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://cd-cc.si/en"
+    ],
+    "opis": "Lolita in Jure Pukl nastopita s programom dancing for you v Cankarjevem domu 5. 1. 2027 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 3,
+      "obisk": 2,
+      "redkost": 2,
+      "medijski_signal": 1,
+      "skupaj": 43
+    },
+    "znacke": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "3e3c657f9f73e13e44d24842dd9f74663bb971a1",
+    "kategorija": "kultura",
+    "naslov": "(Totalno) katastrofalna večerja",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Šentjakobsko gledališče Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mojekarte.si/en/organizer/127/sentjakobsko-gledalisce-ljubljana.html"
+    ],
+    "opis": "Predstava (Totalno) katastrofalna večerja v Šentjakobskem gledališču Ljubljana 5. 1. 2027 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 22
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "6203244d7f3f972e4e6d4d054186df6736d434fd",
+    "kategorija": "kultura",
+    "naslov": "Čisto srce",
+    "datum": "2027-01-05",
+    "ura": "19:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Čisto srce v Kinodvoru v Ljubljani 5. 1. 2027 ob 19.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 18
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "9c2cc56bfdf77b7c8b356c78006213e3f6ae72a6",
+    "kategorija": "kultura",
+    "naslov": "Črna kroglica",
+    "datum": "2027-01-05",
+    "ura": "15:50",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Črna kroglica v Kinodvoru v Ljubljani 5. 1. 2027 ob 15.50.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "2b70e78def4503870fa3fb98ae1d24a628b8fbc3",
+    "kategorija": "kultura",
+    "naslov": "Leta",
+    "datum": "2027-01-05",
+    "ura": "20:00",
+    "prizorisce": "Mala scena MGL",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Leta na Mali sceni Mestnega gledališča ljubljanskega 5. 1. 2027 ob 20.00.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 31
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "09ea27d8b3ddd2dcc2e06175e82514f3496c1c51",
+    "kategorija": "kultura",
+    "naslov": "Morje",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ],
+    "opis": "Predstava Morje na Velikem odru Mestnega gledališča ljubljanskega 5. 1. 2027 ob 19.30.",
+    "odmevnost": {
+      "doseg": 2,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 35
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "c98e6e00fafd561ea33162fdaea1ca3e15903cc4",
+    "kategorija": "kultura",
+    "naslov": "Planina",
+    "datum": "2027-01-05",
+    "ura": "16:15",
+    "prizorisce": "Kinodvor, Mala dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ],
+    "opis": "Projekcija filma Planina v Mali dvorani Kinodvora 5. 1. 2027 ob 16.15.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 1,
+      "skupaj": 20
+    },
+    "znacke": [
+      "kino"
+    ]
+  },
+  {
+    "id": "c46b9d94e5a7a2582302f6162ea014b507ac42e4",
+    "kategorija": "kultura",
+    "naslov": "Snežna kraljica",
+    "datum": "2027-01-05",
+    "ura": "17:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.lgl.si/spored-predstav"
+    ],
+    "opis": "Predstava Snežna kraljica na Šentjakobskem odru Lutkovnega gledališča Ljubljana 5. 1. 2027 ob 17.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 2,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 27
+    },
+    "znacke": [
+      "za otroke"
+    ]
+  },
+  {
+    "id": "0e5ebf2200455b08613a8c7467b538a479b04794",
+    "kategorija": "kultura",
+    "naslov": "Stekli psi",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Šentjakobsko gledališče, Mala scena, Vodnikov trg 5",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sentjakobsko-gledalisce.si/mesecni_spored_predstav"
+    ],
+    "opis": "Predstava Stekli psi na Mali sceni Šentjakobskega gledališča, Vodnikov trg 5, 5. 1. 2027 ob 19.30.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 2,
+      "obisk": 1,
+      "redkost": 1,
+      "medijski_signal": 0,
+      "skupaj": 23
+    },
+    "znacke": [
+      "gledališče"
+    ]
+  },
+  {
+    "id": "dcc7ad3515f3995bb1320f1884fed57d5d18e249",
+    "kategorija": "kultura",
+    "naslov": "Strokovno vodstvo z zvočnim performansom po razstavi SNR",
+    "datum": "2027-01-05",
+    "ura": "17:00",
+    "prizorisce": "Galerija Vžigalica",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://mgml.si/sl/galerija-vzigalica/"
+    ],
+    "opis": "Strokovno vodstvo z zvočnim performansom po razstavi SNR v Galeriji Vžigalica 5. 1. 2027 ob 17.00.",
+    "odmevnost": {
+      "doseg": 1,
+      "prepoznavnost": 1,
+      "obisk": 1,
+      "redkost": 2,
+      "medijski_signal": 0,
+      "skupaj": 21
+    },
+    "znacke": [
+      "vodstvo",
+      "performans"
+    ]
+  }
 ]
