@@ -1,56 +1,8 @@
 [
-  {
-    "naslov": "Cedevita Olimpija : Aris Thessaloniki (BKT EuroCup, 12. krog)",
-    "datum": "2026-12-30",
-    "ura": "18:30",
-    "prizorisce": "Arena Stožice",
-    "kraj": "Ljubljana",
-    "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"],
-    "kategorija": "sport"
-  },
-  {
-    "naslov": "HK Olimpija Ljubljana : Hydro Fehérvár AV19 (ICE Hockey League)",
-    "datum": "2026-12-30",
-    "ura": "19:15",
-    "prizorisce": "Hala Tivoli",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.sport-ljubljana.si/dogodki/", "https://www.eventim.si/en/artist/hk-olimpija-ljubljana/hk-olimpija-ljubljana-hydro-fehervar-av19-4275734/"],
-    "kategorija": "sport"
-  },
-  {
-    "naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)",
-    "datum": "2027-01-02",
-    "ura": "17:30",
-    "prizorisce": "Hala Tivoli",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.sport-ljubljana.si/dogodki/", "https://www.flashscore.si/kosarka/slovenija/liga-otp-banka/"],
-    "kategorija": "sport"
-  },
-  {
-    "naslov": "Cedevita Olimpija : Igokea m:tel (ABA liga, 14. krog)",
-    "datum": "2027-01-03",
-    "ura": "13:00",
-    "prizorisce": "Arena Stožice",
-    "kraj": "Ljubljana",
-    "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"],
-    "kategorija": "sport"
-  },
-  {
-    "naslov": "HK Olimpija Ljubljana : EC iDM Heat Pumps VSV (ICE Hockey League)",
-    "datum": "2027-01-03",
-    "ura": "15:00",
-    "prizorisce": "Hala Tivoli",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.sport-ljubljana.si/dogodki/", "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"],
-    "kategorija": "sport"
-  },
-  {
-    "naslov": "KK Perspektiva Ilirija : KK Bosna (ABA liga)",
-    "datum": "2027-01-04",
-    "ura": "18:30",
-    "prizorisce": "Hala Tivoli",
-    "kraj": "Ljubljana",
-    "viri": ["https://www.sport-ljubljana.si/dogodki/"],
-    "kategorija": "sport"
-  }
+  {"naslov": "HK Olimpija Ljubljana : Hydro Fehervar AV 19 (ICE Hockey League)", "datum": "2026-12-30", "ura": "19:15", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "viri": ["https://www.sport-ljubljana.si/dogodki/"], "kategorija": "sport"},
+  {"naslov": "KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)", "datum": "2026-12-30", "ura": "18:30", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"], "kategorija": "sport"},
+  {"naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)", "datum": "2027-01-02", "ura": "17:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "viri": ["https://www.sport-ljubljana.si/dogodki/"], "kategorija": "sport"},
+  {"naslov": "Cedevita Olimpija : Igokea m:tel (ABA liga)", "datum": "2027-01-03", "ura": "13:00", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/dogodki/"], "kategorija": "sport"},
+  {"naslov": "HK Olimpija Ljubljana : EC iDM Heat Pumps VSV (ICE Hockey League)", "datum": "2027-01-03", "ura": "15:00", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "viri": ["https://www.sport-ljubljana.si/dogodki/", "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"], "kategorija": "sport"},
+  {"naslov": "KK Perspektiva Ilirija : KK Bosna (ABA liga)", "datum": "2027-01-04", "ura": "18:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "viri": ["https://www.sport-ljubljana.si/dogodki/"], "kategorija": "sport"}
 ]

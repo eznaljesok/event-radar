@@ -1,37 +1,347 @@
 [
-{"naslov":"Tabu, Ivan Zak","datum":"2026-12-29","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/","https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Čuki","datum":"2026-12-29","ura":"19:00","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/","https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/"]},
-{"naslov":"Manca Fekonja & Peter Mandelj Mejač","datum":"2026-12-29","ura":null,"prizorisce":"Kazina Jazz Club","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Novoletni koncert: Od Straussa do Avsenika","datum":"2026-12-29","ura":"19:30","prizorisce":"Rdeča dvorana, kavarna Slamič","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Tradicionalni novoletni koncert","datum":"2026-12-29","ura":"19:30","prizorisce":"Kavarna Slamič","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Žan Serčič","datum":"2026-12-29","ura":"19:00","prizorisce":"Šotor ZaŽivi december, parkirišče pri Tržnem prostoru","kraj":"Domžale","kategorija":"glasba","viri":["https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/","https://dogodki-slovenija.si/dogodki/domzale/"]},
-{"naslov":"Prednovoletni koncert: Zala Smolnikar - Zalí in Helena Blagne","datum":"2026-12-29","ura":"19:30","prizorisce":"Mestni oder pod Malim gradom","kraj":"Kamnik","kategorija":"glasba","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/","https://www.vsezamojdan.si/kam-po-sloveniji-v-torek-29-decembra-od-koncertov-na-prostem-do-komedij/"]},
-{"naslov":"Zvita feltna","datum":"2026-12-30","ura":"19:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/","https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"]},
-{"naslov":"Bruno Rački, Petar Grašo","datum":"2026-12-30","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Majmunska Posla, Delta Riff, DEMM, Alo!Stari","datum":"2026-12-30","ura":"19:00","prizorisce":"Trg francoske revolucije","kraj":"Ljubljana","kategorija":"glasba","viri":["https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/","https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"]},
-{"naslov":"Jazz Kvartet: Vasja Ceharija","datum":"2026-12-30","ura":null,"prizorisce":"Kazina Jazz Club","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Pink Floyd's The Wall","datum":"2026-12-30","ura":"17:00","prizorisce":"Slovenska filharmonija","kraj":"Ljubljana","kategorija":"glasba","opomba":"en vir (oazis.app) navaja ODPOVEDANO","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Pink Floyd's The Dark Side of the Moon","datum":"2026-12-30","ura":"20:00","prizorisce":"Slovenska filharmonija","kraj":"Ljubljana","kategorija":"glasba","opomba":"en vir (oazis.app) navaja ODPOVEDANO","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Novoletni koncert: Od Straussa do Avsenika","datum":"2026-12-30","ura":"19:30","prizorisce":"Rdeča dvorana, kavarna Slamič","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Tradicionalni novoletni koncert","datum":"2026-12-30","ura":"19:30","prizorisce":"Kavarna Slamič","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Hot Club Ljubljana / Gypsy swing","datum":"2026-12-30","ura":"20:00","prizorisce":"Prulček","kraj":"Ljubljana","kategorija":"glasba","viri":["https://oazis.app/en/event/hot-club-ljubljana-gypsy-swing-ljubljana-2026-12-30"]},
-{"naslov":"Miran Rudan inDesign","datum":"2026-12-30","ura":"19:00","prizorisce":"Šotor ZaŽivi december, parkirišče pri Tržnem prostoru","kraj":"Domžale","kategorija":"glasba","viri":["https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/","https://dogodki-slovenija.si/dogodki/domzale/"]},
-{"naslov":"Pevske jaslice pri sv. Primožu nad Kamnikom","datum":"2026-12-30","ura":"17:00","prizorisce":"Sv. Primož nad Kamnikom","kraj":"Kamnik","kategorija":"glasba","viri":["https://dogodki-slovenija.si/dogodki/kamnik/"]},
-{"naslov":"Glasbena predstava Repki in obisk Dedka Mraza","datum":"2026-12-30","ura":"18:30","prizorisce":"Glavni trg","kraj":"Kamnik","kategorija":"glasba","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"]},
-{"naslov":"Modrijani","datum":"2026-12-30","ura":"19:30","prizorisce":"Glavni trg","kraj":"Kamnik","kategorija":"glasba","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"]},
-{"naslov":"Silvestrovanje: Lea Sirk in Samuel Lucas","datum":"2026-12-31","ura":"21:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://slo24.si/silvestrovanje-na-prostem-2026-program/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Silvestrovanje: Eva Boto z bendom, gost Rok Piletič","datum":"2026-12-31","ura":"21:00","prizorisce":"Mestni trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://slo24.si/silvestrovanje-na-prostem-2026-program/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Silvestrovanje: Raubarji, Manca Špik","datum":"2026-12-31","ura":"20:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://slo24.si/silvestrovanje-na-prostem-2026-program/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Silvestrovanje: Noctiferia, Koala Voice, Klemen Klemen","datum":"2026-12-31","ura":"21:00","prizorisce":"Trg francoske revolucije","kraj":"Ljubljana","kategorija":"glasba","viri":["https://slo24.si/silvestrovanje-na-prostem-2026-program/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/","https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"New Year's Šalša (Cosmic Sex)","datum":"2026-12-31","ura":"23:59","prizorisce":"Klub Gromka (AKC Metelkova)","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Silvestrovanje s skupino Firbci","datum":"2026-12-31","ura":"22:00","prizorisce":"Šotor ZaŽivi december, parkirišče pri Tržnem prostoru","kraj":"Domžale","kategorija":"glasba","viri":["https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/","https://dogodki-slovenija.si/dogodki/domzale/"]},
-{"naslov":"Seks, droge & klasika (koncertno-gledališka predstava)","datum":"2026-12-31","ura":"18:00","prizorisce":"Kulturni dom Franca Bernika","kraj":"Domžale","kategorija":"glasba","viri":["https://dogodki-slovenija.si/dogodki/domzale/"]},
-{"naslov":"Silvestrovanje na prostem s TT bandom","datum":"2026-12-31","ura":"22:00","prizorisce":"Glavni trg","kraj":"Kamnik","kategorija":"glasba","viri":["https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026","https://dogodki-slovenija.si/dogodki/kamnik/"]},
-{"naslov":"Silvestrovanje z Ines Erbus","datum":"2026-12-31","ura":"22:00","prizorisce":"Športni park Vrhnika","kraj":"Vrhnika","kategorija":"glasba","viri":["https://svet24.si/novice/gospodarstvo/turizem/veseli-december-vrhnika-praznovanje-lucke-1939794"]},
-{"naslov":"Queen Sensation","datum":"2027-01-01","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","kategorija":"glasba","viri":["https://evrovizija.com/ljubljana-kdo-vse-bo-zabaval-v-decembru-in-se-na-silvestrovo-2026-27/","https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"]},
-{"naslov":"Novoletni koncert Orkestra Slovenske filharmonije","datum":"2027-01-01","ura":"18:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/","https://filharmonija.si/en/concerts/program/"]},
-{"naslov":"DJ Vlad","datum":"2027-01-01","ura":"22:00","prizorisce":"Gala hala","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"]},
-{"naslov":"Slavko Ivančić","datum":"2027-01-02","ura":"20:00","prizorisce":"Jazz Club Ljubljanski grad (Skalna dvorana)","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/","https://www.mojekarte.si/si/zanr/10/glasba/5-1-1-1.html"]},
-{"naslov":"Blood Eagle - Army Of The Dead: Graveyard Shift","datum":"2027-01-02","ura":"22:00","prizorisce":"Publika Bar Klub","kraj":"Ljubljana","kategorija":"glasba","viri":["https://www.entrio.si/en/events/ljubljana"]},
-{"naslov":"Lolita & Jure Pukl: dancing for you","datum":"2027-01-05","ura":"19:30","prizorisce":"Cankarjev dom","kraj":"Ljubljana","kategorija":"glasba","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/","https://cd-cc.si/en"]}
+  {
+    "naslov": "Bruno Rački, Petar Grašo",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://slo24.si/30-december-2026-kaj-prinasa-sreda/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ]
+  },
+  {
+    "naslov": "Majmunska Posla, Delta Riff, DEMM, Alo!Stari",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Trg francoske revolucije",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
+    ]
+  },
+  {
+    "naslov": "Zvita feltna",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/",
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
+    ]
+  },
+  {
+    "naslov": "Jazz Kvartet: Vasja Ceharija",
+    "datum": "2026-12-30",
+    "ura": null,
+    "prizorisce": "Kazina Jazz Club",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Tradicionalni novoletni koncert (Od Straussa do Avsenika)",
+    "datum": "2026-12-30",
+    "ura": "19:30",
+    "prizorisce": "Kavarna Slamič, Rdeča dvorana",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki.kulturnik.si/?q=koncert",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Miran Rudan inDesign",
+    "datum": "2026-12-30",
+    "ura": "19:00",
+    "prizorisce": "Šotor na parkirišču ob Tržnem prostoru",
+    "kraj": "Domžale",
+    "kategorija": "glasba",
+    "viri": [
+      "https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/"
+    ]
+  },
+  {
+    "naslov": "Pevske jaslice",
+    "datum": "2026-12-30",
+    "ura": "17:00",
+    "prizorisce": "Sv. Primož nad Kamnikom",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  },
+  {
+    "naslov": "Pravljični Kamnik: Repki, prihod Dedka Mraza in Modrijani",
+    "datum": "2026-12-30",
+    "ura": "18:30",
+    "prizorisce": "Mestni oder",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku"
+    ]
+  },
+  {
+    "naslov": "Lea Sirk, Samuel Lucas",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+    ]
+  },
+  {
+    "naslov": "Eva Boto & Band, gost Rok Piletič",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Mestni trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+    ]
+  },
+  {
+    "naslov": "Raubarji, Manca Špik",
+    "datum": "2026-12-31",
+    "ura": "20:30",
+    "prizorisce": "Pogačarjev trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+    ]
+  },
+  {
+    "naslov": "Noctiferia, Koala Voice, Klemen Klemen",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Trg francoske revolucije",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+    ]
+  },
+  {
+    "naslov": "Silvestrovanje z New Casino Bandom",
+    "datum": "2026-12-31",
+    "ura": "20:00",
+    "prizorisce": "Plečnikov trg 1",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "Dance the Year Away: VHS Extravaganza",
+    "datum": "2026-12-31",
+    "ura": "23:00",
+    "prizorisce": "Gala hala",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/",
+      "https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"
+    ]
+  },
+  {
+    "naslov": "Exotica New Year's Eve",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Cvetličarna",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts",
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "K4 x NYE Rave",
+    "datum": "2026-12-31",
+    "ura": "23:00",
+    "prizorisce": "Klub K4",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "Novoletna Šalša (Cosmic Sex)",
+    "datum": "2026-12-31",
+    "ura": "23:59",
+    "prizorisce": "Klub Gromka",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "CH0 NYE",
+    "datum": "2026-12-31",
+    "ura": "23:59",
+    "prizorisce": "Channel Zero",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "Silvestrovanje s skupino Firbci",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Šotor na parkirišču ob Tržnem prostoru",
+    "kraj": "Domžale",
+    "kategorija": "glasba",
+    "viri": [
+      "https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/"
+    ]
+  },
+  {
+    "naslov": "Silvestrovanje na prostem s TT bandom",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Mestni oder",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku"
+    ]
+  },
+  {
+    "naslov": "Silvestrovanje z Ines Erbus",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Športni park Vrhnika",
+    "kraj": "Vrhnika",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki"
+    ]
+  },
+  {
+    "naslov": "Novoletni koncert Orkestra Slovenske filharmonije: Francoski šarm, madžarska strast",
+    "datum": "2027-01-01",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
+      "https://filharmonija.si/en/koncert/new-years-concert/"
+    ]
+  },
+  {
+    "naslov": "Queen Sensation",
+    "datum": "2027-01-01",
+    "ura": "19:00",
+    "prizorisce": "Kongresni trg",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
+      "https://napovednik.com/"
+    ]
+  },
+  {
+    "naslov": "Disco Nero: Prvi Prvi",
+    "datum": "2027-01-01",
+    "ura": "22:00",
+    "prizorisce": "Gala hala",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/",
+      "https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"
+    ]
+  },
+  {
+    "naslov": "Carina / Anonimus / Neki mladci brez imena",
+    "datum": "2027-01-01",
+    "ura": "21:30",
+    "prizorisce": "Menza pri koritu",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "Slavko Ivančić",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Jazz Club Ljubljanski grad",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://napovednik.com/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Green Idiot (Green Day tribute)",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Orto Bar",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Blood Eagle: Army of the Dead, Graveyard Shift",
+    "datum": "2027-01-02",
+    "ura": "22:00",
+    "prizorisce": "Publika",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://zurke.si/en/ljubljana/"
+    ]
+  },
+  {
+    "naslov": "Lolita & Jure Pukl: dancing for you (Cankarjevi torki)",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Cankarjev dom",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "naslov": "Gospodovo razglašenje: ženski komorni zbor Vox Annae z gosti",
+    "datum": "2027-01-06",
+    "ura": "18:40",
+    "prizorisce": "Župnijska cerkev Mekinje",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  }
 ]
