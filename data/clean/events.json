@@ -1,458 +1,160 @@
 [
   {
-    "id": "a1c9d1961e135fe2e556649deade346c7a1e2cac",
+    "id": "ecd73d0d005c886a346676cf4be1996570bfeccc",
     "kategorija": "glasba",
-    "naslov": "Bruno Rački, Petar Grašo",
-    "datum": "2026-12-30",
-    "ura": "19:00",
-    "prizorisce": "Kongresni trg",
+    "naslov": "Akaj b2b Nitz / Nitram / Mila & Ziza / 93kb / Blagch & Senč",
+    "datum": "2026-12-31",
+    "ura": "21:00",
+    "prizorisce": "Kader / Lunapark",
     "kraj": "Ljubljana",
     "viri": [
-      "https://slo24.si/30-december-2026-kaj-prinasa-sreda/",
-      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "fd0adfcd578901ae9cc4ec6f5450b1c277fbc64b",
+    "id": "cc122e601caefa403855ec4ae013fe3387195969",
     "kategorija": "glasba",
-    "naslov": "Jazz Kvartet: Vasja Ceharija",
-    "datum": "2026-12-30",
-    "ura": null,
-    "prizorisce": "Kazina Jazz Club",
+    "naslov": "Balkan New Year 2027",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Square club",
     "kraj": "Ljubljana",
     "viri": [
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "5150b5ee0c9c3c1084e240b210b02ae599105620",
+    "id": "bb49272a0ba2c602805f51a0ebda06b78179765d",
     "kategorija": "glasba",
-    "naslov": "Majmunska Posla, Delta Riff, DEMM, Alo!Stari",
-    "datum": "2026-12-30",
-    "ura": "19:00",
-    "prizorisce": "Trg francoske revolucije",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
-    ]
-  },
-  {
-    "id": "3f1f052385216195340785ed47e8728e53741bfb",
-    "kategorija": "glasba",
-    "naslov": "Pevske jaslice",
-    "datum": "2026-12-30",
+    "naslov": "Četrtkovi koncerti v ljubljanski stolnici: Božične melodije",
+    "datum": "2026-12-31",
     "ura": "17:00",
-    "prizorisce": "Sv. Primož nad Kamnikom",
-    "kraj": "Kamnik",
+    "prizorisce": "Stolnica sv. Nikolaja",
+    "kraj": "Ljubljana",
     "viri": [
-      "https://www.domkulture.org/sl/koledar-prireditev"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "a2b2683d3b76ac6990b1e8aab29cde72ab2346ac",
+    "id": "2e59f16f721109fb6f577a9f4d22b35c63a253b7",
     "kategorija": "glasba",
-    "naslov": "Pravljični Kamnik: Repki, prihod Dedka Mraza in Modrijani",
-    "datum": "2026-12-30",
-    "ura": "18:30",
-    "prizorisce": "Mestni oder",
-    "kraj": "Kamnik",
-    "viri": [
-      "https://www.domkulture.org/sl/koledar-prireditev",
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
-      "https://ljive.si/gledalisce",
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-program-v-regiji-osrednja-slovenija"
-    ]
-  },
-  {
-    "id": "95f4e91d2dee98f575f0ec6ef1020fa3e5344f5c",
-    "kategorija": "glasba",
-    "naslov": "Tradicionalni novoletni koncert (Od Straussa do Avsenika)",
-    "datum": "2026-12-30",
-    "ura": "19:30",
-    "prizorisce": "Kavarna Slamič, Rdeča dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://dogodki.kulturnik.si/?q=koncert",
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
-    ]
-  },
-  {
-    "id": "b5166225fba523326d95b607a6fa563863b4e941",
-    "kategorija": "glasba",
-    "naslov": "Zvita feltna",
-    "datum": "2026-12-30",
-    "ura": "19:00",
-    "prizorisce": "Pogačarjev trg",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://zurke.si/en/ljubljana/",
-      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/"
-    ]
-  },
-  {
-    "id": "6d2169af1831768e6fb1bf2ea915efdb814dc66c",
-    "kategorija": "kultura",
-    "naslov": "Božična sreča",
-    "datum": "2026-12-30",
-    "ura": "17:00",
-    "prizorisce": "SiTi Teater BTC",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "85a64ebd68bbfdf2b6cc34c7e0e04670905f46bc",
-    "kategorija": "kultura",
-    "naslov": "Črna kroglica",
-    "datum": "2026-12-30",
-    "ura": "20:00",
-    "prizorisce": "Kinodvor, Dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "d1c3f962c58c6cdea541f3dabce6c1f625eaa638",
-    "kategorija": "kultura",
-    "naslov": "Fackham Hall",
-    "datum": "2026-12-30",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "aa67bbf5e59b7492ba039dc157c271b6a51eedb9",
-    "kategorija": "kultura",
-    "naslov": "Glasbeni program na Trgu francoske revolucije",
-    "datum": "2026-12-30",
-    "ura": "19:00-23:00",
-    "prizorisce": "Trg francoske revolucije",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
-    ]
-  },
-  {
-    "id": "d08b2fa311542fd702d1702ed48607a39c0eb726",
-    "kategorija": "kultura",
-    "naslov": "Hotel Alkohol",
-    "datum": "2026-12-30",
-    "ura": "15:10",
-    "prizorisce": "Kinodvor, Dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "3bd6691f8d03e813372c9d95269134dcaf737d7e",
-    "kategorija": "kultura",
-    "naslov": "Hrestač - Božična zgodba",
-    "datum": "2026-12-30",
-    "ura": "18:00",
-    "prizorisce": "SNG Opera in balet Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
-    ]
-  },
-  {
-    "id": "dadef34cd1cc2318680d6ffa0409c9cba44c9dd1",
-    "kategorija": "kultura",
-    "naslov": "Ivana pred morjem",
-    "datum": "2026-12-30",
-    "ura": "20:00",
-    "prizorisce": "SNG Drama Ljubljana, Mala Drama",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "2937a6fe0e2df4bf6b230acdeba021c8652dfcc5",
-    "kategorija": "kultura",
-    "naslov": "Jazz",
-    "datum": "2026-12-30",
-    "ura": "20:00",
-    "prizorisce": "Mestno gledališče ljubljansko, Mala scena",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "334817d43b4f637e46ac866481272808821dcd05",
-    "kategorija": "kultura",
-    "naslov": "Kako je Mambo postal velikan (Kinobalon)",
-    "datum": "2026-12-30",
-    "ura": "10:30",
-    "prizorisce": "Kinodvor, Mala dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "3fa3dff373327b6b25590bce6ea21392f82e8b49",
-    "kategorija": "kultura",
-    "naslov": "Kar je treba storiti",
-    "datum": "2026-12-30",
-    "ura": "16:45",
-    "prizorisce": "Kinodvor, Mala dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "44b28f9a7bd399b2027e3f4266b7e9c93ad4731d",
-    "kategorija": "kultura",
-    "naslov": "Keltska utopija",
-    "datum": "2026-12-30",
-    "ura": "19:00",
-    "prizorisce": "Kinodvor, Mala dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "4c036e254eba173dd5af1d344d8d4f9688aef7b3",
-    "kategorija": "kultura",
-    "naslov": "Klasični Artač",
-    "datum": "2026-12-30",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Linhartova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "4f6411d1753bb02a08a01e34c8bab5757a64385f",
-    "kategorija": "kultura",
-    "naslov": "Mateja Starič - Leteči Kranjec",
-    "datum": "2026-12-30",
-    "ura": "20:00",
-    "prizorisce": "Cankarjev dom, Dvorana Duše Počkaj",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "8df360f7bb30785633e5f3947fb6985663953eff",
-    "kategorija": "kultura",
-    "naslov": "Medeja",
-    "datum": "2026-12-30",
-    "ura": "19:30",
-    "prizorisce": "Slovensko mladinsko gledališče, Zgornja dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "fa18aa25b0f30e07cfc358d429b6c0201d79ba3f",
-    "kategorija": "kultura",
-    "naslov": "Piaf, Edith Piaf: Vesna Pernarčič",
-    "datum": "2026-12-30",
-    "ura": "20:30",
-    "prizorisce": "Cankarjev dom, Klub CD",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce",
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "99a54f698e97e3b2aca452fd8d81bc27a5f3a203",
-    "kategorija": "kultura",
-    "naslov": "Planina",
-    "datum": "2026-12-30",
-    "ura": "17:45",
-    "prizorisce": "Kinodvor, Dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "6190a682f802ae8f629513f2b8173dfb0de347b1",
-    "kategorija": "kultura",
-    "naslov": "Praznično vodstvo s penino po razstavi France Podrekar",
-    "datum": "2026-12-30",
-    "ura": "16:30",
-    "prizorisce": "Narodna galerija",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.ng-slo.si/si/dogodki"
-    ]
-  },
-  {
-    "id": "e7eef5d5e8c88b84907011f67c03ec9bac5ca0e5",
-    "kategorija": "kultura",
-    "naslov": "Prepih: Eva Bevec - Najlepše mesto na svetu",
-    "datum": "2026-12-30",
-    "ura": "19:00",
-    "prizorisce": "+MSUM",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.mg-lj.si/si/dogodki/"
-    ]
-  },
-  {
-    "id": "bd5c8132b86bb0cdbf01c60fb2b65e6315248110",
-    "kategorija": "kultura",
-    "naslov": "Sergej Prokofjev - Leo Mujić: Pepelka",
-    "datum": "2026-12-30",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Gallusova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "950fd7c84c388a3cca7a52f0800ca72bfac1951c",
-    "kategorija": "kultura",
-    "naslov": "Skopuh",
-    "datum": "2026-12-30",
-    "ura": "19:30",
-    "prizorisce": "SNG Drama Ljubljana, Veliki oder",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "f44ceb2ffff4e3af9b09fb1161e82c81740f8f10",
-    "kategorija": "kultura",
-    "naslov": "Sprevodi Dedka Mraza",
-    "datum": "2026-12-30",
-    "ura": "17:00-19:00",
-    "prizorisce": "Središče mesta (Breg - Kongresni trg)",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
-    ]
-  },
-  {
-    "id": "f3c5a67d79d4d0b473834a87c95155b0a6d16827",
-    "kategorija": "kultura",
-    "naslov": "Wildwood: Skrivnost prepovedanega gozda (Kinobalon)",
-    "datum": "2026-12-30",
-    "ura": "10:00",
-    "prizorisce": "Kinodvor, Dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "87d1c8a3b84ef1ea2e7f666434cad22b2cf5314a",
-    "kategorija": "sport",
-    "naslov": "HK Olimpija Ljubljana : Hydro Fehervar AV 19 (ICE Hockey League)",
-    "datum": "2026-12-30",
-    "ura": "19:15",
-    "prizorisce": "Hala Tivoli",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.sport-ljubljana.si/dogodki/"
-    ]
-  },
-  {
-    "id": "f334f7f0210bbc550aae64f2e0a0b70f89c92791",
-    "kategorija": "sport",
-    "naslov": "KK Cedevita Olimpija : Aris Thessaloniki (EuroCup)",
-    "datum": "2026-12-30",
-    "ura": "18:30",
-    "prizorisce": "Arena Stožice",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://cedevita.olimpija.com/tekme-cedevita-olimpije/",
-      "https://www.sport-ljubljana.si/dogodki/"
-    ]
-  },
-  {
-    "id": "55be7acae15289abf72cf0cb730c10223617561d",
-    "kategorija": "glasba",
-    "naslov": "CH0 NYE",
+    "naslov": "Ch0 NYE: Terranigma, Marka San, Sunneh, Amis",
     "datum": "2026-12-31",
     "ura": "23:59",
-    "prizorisce": "Channel Zero",
+    "prizorisce": "Channel Zero, AKC Metelkova mesto",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/"
+      "https://oazis.app/evenements/ch0-nye-w-terranigma-marka-san-sunneh-amis-ljubljana",
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "994c8c031baef0bfb5522a85ed5dd57f5629d9a9",
+    "id": "63daecd08c4296053bce693023d2bf0772d6b122",
     "kategorija": "glasba",
-    "naslov": "Dance the Year Away: VHS Extravaganza",
+    "naslov": "ENDE MIT 2026",
     "datum": "2026-12-31",
     "ura": "23:00",
-    "prizorisce": "Gala hala",
+    "prizorisce": "1912 Trnovo",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/",
-      "https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "db26a47f4444d7ad23d301fc1d84cb8a99c240b9",
+    "id": "12649f9d901419dd64d7efad362ac497bbc19d28",
     "kategorija": "glasba",
-    "naslov": "Eva Boto & Band, gost Rok Piletič",
+    "naslov": "Eva Boto z bendom, gost Rok Piletič",
     "datum": "2026-12-31",
     "ura": "21:00",
     "prizorisce": "Mestni trg",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+      "https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/",
+      "https://www.zurnal24.si/slovenija/ljubljana-praznicni-program-december-2026-koncerti-468718",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice",
+      "https://www.domkulture.org/sl/koledar-prireditev",
+      "https://www.visitkamnik.com/sl/novice/pravljicni-kamnik_2026",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
     ]
   },
   {
-    "id": "e1d8b6ac5f14c07c84154524c50774c861aad173",
+    "id": "394e13c98d8ed381095dda074cdc1dcf3bbb5934",
     "kategorija": "glasba",
-    "naslov": "Exotica New Year's Eve",
+    "naslov": "EXOTICA NYE 2026 (Afro House & Latin House)",
     "datum": "2026-12-31",
     "ura": "22:00",
     "prizorisce": "Cvetličarna",
     "kraj": "Ljubljana",
     "viri": [
       "https://allevents.in/ljubljana/concerts",
-      "https://zurke.si/en/ljubljana/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "c63b9ed972a3c514901f1c7a14ab7ed5c3456839",
+    "id": "fc536566577f812002abf3f4efa8507ee80a5b52",
     "kategorija": "glasba",
-    "naslov": "K4 x NYE Rave",
+    "naslov": "Isimangaliso",
     "datum": "2026-12-31",
-    "ura": "23:00",
-    "prizorisce": "Klub K4",
+    "ura": "19:00",
+    "prizorisce": "Cankarjev dom",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/"
+      "https://cd-cc.si/en",
+      "https://dogodki-slovenija.si/en/events/ljubljana/",
+      "https://www.cd-cc.si/"
     ]
   },
   {
-    "id": "639255b03816a6d71f55a6a5dea57f5aa1c5bb6f",
+    "id": "5dcf39fb18c2df440f1504ddba0702359e80f18d",
     "kategorija": "glasba",
-    "naslov": "Lea Sirk, Samuel Lucas",
+    "naslov": "Lea Sirk in Samuel Lucas",
     "datum": "2026-12-31",
     "ura": "21:00",
     "prizorisce": "Kongresni trg",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+      "https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/",
+      "https://www.zurnal24.si/slovenija/ljubljana-praznicni-program-december-2026-koncerti-468718",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
+    ]
+  },
+  {
+    "id": "8855630206735df1c72ed2f47ab367d8c7fc6a0f",
+    "kategorija": "glasba",
+    "naslov": "New Year's Bash",
+    "datum": "2026-12-31",
+    "ura": "22:00",
+    "prizorisce": "Menza pri koritu",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "7f2229de4aa34f32c38e3ff1c1ee5fba79c0bf94",
+    "kategorija": "glasba",
+    "naslov": "New Year's Eve party with New Casino Band",
+    "datum": "2026-12-31",
+    "ura": "18:00",
+    "prizorisce": "The Place",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "6f2751abcaa85a2369e74893216cae4892a1c7f6",
+    "kategorija": "glasba",
+    "naslov": "New Year's Šalša (Cosmic Sex)",
+    "datum": "2026-12-31",
+    "ura": "23:59",
+    "prizorisce": "Klub Gromka, AKC Metelkova",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts",
+      "https://dogodki-slovenija.si/en/events/ljubljana/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
     ]
   },
   {
@@ -464,45 +166,48 @@
     "prizorisce": "Trg francoske revolucije",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+      "https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/",
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
-    "id": "387f569cc5eaf08cadb95cd34cc457f827c49c93",
+    "id": "d3acf7e1259bc51efeb2936668f708128ae2323f",
     "kategorija": "glasba",
-    "naslov": "Novoletna Šalša (Cosmic Sex)",
+    "naslov": "NYE Rave",
     "datum": "2026-12-31",
-    "ura": "23:59",
-    "prizorisce": "Klub Gromka",
+    "ura": "23:00",
+    "prizorisce": "Klub K4",
     "kraj": "Ljubljana",
     "viri": [
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
-      "https://zurke.si/en/ljubljana/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "7409267dc95fc846918f258b620a85c263680e7f",
+    "id": "d754e66e8b94e4eb26ff5c28978fb030216265a2",
     "kategorija": "glasba",
-    "naslov": "Raubarji, Manca Špik",
+    "naslov": "Raubarji in Manca Špik",
     "datum": "2026-12-31",
     "ura": "20:30",
     "prizorisce": "Pogačarjev trg",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem"
+      "https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/",
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
-    "id": "c94c5be120d04fd769f4f6a0f3b2486b36d4c33d",
+    "id": "285b7876ce643ef6c1ed89419838dfada383728a",
     "kategorija": "glasba",
-    "naslov": "Silvestrovanje na prostem s TT bandom",
+    "naslov": "Silvestrovanje na prostem s skupino TT band",
     "datum": "2026-12-31",
     "ura": "22:00",
-    "prizorisce": "Mestni oder",
+    "prizorisce": "Glavni trg (Mestni oder)",
     "kraj": "Kamnik",
     "viri": [
-      "https://www.domkulture.org/sl/koledar-prireditev",
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku"
+      "https://www.kamnik.si/objava/1423434",
+      "https://www.domkulture.org/sl/koledar-prireditev"
     ]
   },
   {
@@ -514,115 +219,167 @@
     "prizorisce": "Športni park Vrhnika",
     "kraj": "Vrhnika",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki",
+      "https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/"
     ]
   },
   {
-    "id": "5d23cb00ab77436a9cc925c140748d058eb0b81d",
+    "id": "6f5eb2aeb8d48c10b681c96dbf1dab4d3765326f",
     "kategorija": "glasba",
-    "naslov": "Silvestrovanje z New Casino Bandom",
+    "naslov": "Silvestrovanje za otroke na Kongresnem trgu",
     "datum": "2026-12-31",
-    "ura": "20:00",
-    "prizorisce": "Plečnikov trg 1",
+    "ura": "16:00",
+    "prizorisce": "Kongresni trg",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/",
+      "https://slo24.si/silvestrovanje-na-prostem-2026-program/"
     ]
   },
   {
-    "id": "f4db84238cca09f02e3b729fa4f8bcbb0b594814",
+    "id": "ef2176f8ca6eab319a5e0b4a92a320034553ebe7",
+    "kategorija": "glasba",
+    "naslov": "Torulsson",
+    "datum": "2026-12-31",
+    "ura": "23:00",
+    "prizorisce": "Gala hala",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "2e2c7ca41fc86b26c70d8f9e60167ada7c94db86",
+    "kategorija": "glasba",
+    "naslov": "Zoričin Disco Jump into 2027",
+    "datum": "2026-12-31",
+    "ura": "20:00",
+    "prizorisce": "Zorica Bar",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "297d9dfd3a5dcadb0ef33fe8183de3c212840ebc",
     "kategorija": "kultura",
     "naslov": "(Totalno) katastrofalna večerja",
     "datum": "2026-12-31",
     "ura": "19:30",
-    "prizorisce": "Šentjakobski oder",
+    "prizorisce": "Šentjakobsko gledališče, Krekov trg 2",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.sentjakobsko-gledalisce.si/vstopnice",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
-    "id": "f209c07dc6f54c547d6aa7f70f752b48e867146f",
+    "id": "fc35dbedf09be5680d20be0705c0f5f9dabd382f",
     "kategorija": "kultura",
-    "naslov": "Bikec Ferdinand in pozdrav dedka Mraza",
+    "naslov": "Bikec Ferdinand",
     "datum": "2026-12-31",
     "ura": "16:00",
-    "prizorisce": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+    "prizorisce": "Lutkovno gledališče Ljubljana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.lgl.si/"
     ]
   },
   {
-    "id": "782581228fb352f07003f10056bd02c4660a9beb",
+    "id": "e2c31b174c5750383bbd13822fd8455062eab41b",
     "kategorija": "kultura",
-    "naslov": "Boštjan Gombač: Isimangaliso",
+    "naslov": "BIO29 – 29. bienale oblikovanja (do 4. 4. 2027)",
     "datum": "2026-12-31",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Klub CD",
+    "ura": null,
+    "prizorisce": "MAO in Mala galerija BS",
     "kraj": "Ljubljana",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
     ]
   },
   {
-    "id": "6f81726f4871c727cb04fc688989deecc9545898",
+    "id": "8916d20780c16f53aec70658f6de5142284b4bca",
     "kategorija": "kultura",
-    "naslov": "Budale",
+    "naslov": "Brecht na slovenskih odrih (razstava do 10. 2. 2027)",
     "datum": "2026-12-31",
-    "ura": "18:00",
-    "prizorisce": "Odiseja, Dvorana 6",
+    "ura": null,
+    "prizorisce": "Slovenski gledališki inštitut – Gledališki muzej",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
     ]
   },
   {
-    "id": "c5a2e8d089ee83d422fc4d260a1d14e2ee1a81f4",
+    "id": "5e509b4464136691da7cdf35376890be95d9b710",
     "kategorija": "kultura",
     "naslov": "Cyrano de Bergerac",
     "datum": "2026-12-31",
     "ura": "19:00",
-    "prizorisce": "SNG Drama Ljubljana, Veliki oder",
+    "prizorisce": "SNG Drama, Veliki oder, Litostrojska 56",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.drama.si/spored"
     ]
   },
   {
-    "id": "0c94373a320826c52f0da6f66fa6cfe8ac646f8a",
+    "id": "a149b1810e0004ae2751ba305a4d351f63a1340f",
     "kategorija": "kultura",
-    "naslov": "Hrestač - Božična zgodba",
+    "naslov": "Hrestač – Božična zgodba (balet)",
     "datum": "2026-12-31",
     "ura": "18:00",
     "prizorisce": "SNG Opera in balet Ljubljana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice",
+      "https://www.napovednik.com/"
     ]
   },
   {
-    "id": "02fd9da67ed0e857cefcb68e06e8a15553e884e3",
+    "id": "2643fbb0d158739a4974908bc0c3759f15258e83",
+    "kategorija": "kultura",
+    "naslov": "Isimangaliso (pripovedovalski koncert)",
+    "datum": "2026-12-31",
+    "ura": "19:00",
+    "prizorisce": "Cankarjev dom, Klub",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
+    ]
+  },
+  {
+    "id": "62093bbfb81690b3edad7ad2a064a20d47821163",
     "kategorija": "kultura",
     "naslov": "Jazz",
     "datum": "2026-12-31",
     "ura": "20:00",
-    "prizorisce": "Mestno gledališče ljubljansko, Mala scena",
+    "prizorisce": "MGL, Mala scena",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
-    "id": "96e9fb84615e4b560faac1f36ad85f487aff1fdb",
+    "id": "59fdbe5f1f164350ee67d55ab1a467cdfd8ec9ff",
     "kategorija": "kultura",
-    "naslov": "Klasični Artač",
+    "naslov": "Lesene jaslice na Ljubljanskem gradu (razstava do 2. 2. 2027)",
     "datum": "2026-12-31",
-    "ura": "18:00",
-    "prizorisce": "Cankarjev dom, Linhartova dvorana",
+    "ura": "09:00",
+    "prizorisce": "Grajska kapela, Ljubljanski grad",
     "kraj": "Ljubljana",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
+    ]
+  },
+  {
+    "id": "efcea61af0c95ae058680cf600fdd7eac202931c",
+    "kategorija": "kultura",
+    "naslov": "Mišek Julijan",
+    "datum": "2026-12-31",
+    "ura": "11:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
@@ -638,6 +395,19 @@
     ]
   },
   {
+    "id": "176dbdeb6b4ebb8d53386844ef7f947405e75afb",
+    "kategorija": "kultura",
+    "naslov": "Pepelka (balet)",
+    "datum": "2026-12-31",
+    "ura": "12:00",
+    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice",
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
+    ]
+  },
+  {
     "id": "2554794c369964f3ee5c0c82746d26b28143aed4",
     "kategorija": "kultura",
     "naslov": "Počitnice v džungli (silvestrska premiera)",
@@ -650,87 +420,112 @@
     ]
   },
   {
-    "id": "79768df195b2108402be9b3a4fd9c876e1fd4758",
+    "id": "b56df73226be2e5a6b73dd638aff33d5da7c37b2",
     "kategorija": "kultura",
-    "naslov": "Sergej Prokofjev - Leo Mujić: Pepelka",
+    "naslov": "Slovenka – avtorski stand-up s Salomé",
     "datum": "2026-12-31",
-    "ura": "12:00",
-    "prizorisce": "Cankarjev dom, Gallusova dvorana",
+    "ura": "19:00",
+    "prizorisce": "KUD Svoboda Črnuče",
     "kraj": "Ljubljana",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
     ]
   },
   {
-    "id": "ec18d1f3036bad1bdaeb6502e5f49c1817b9f94a",
+    "id": "76296d53be44739863f16b4ac0b27baec7efa10b",
     "kategorija": "kultura",
-    "naslov": "Silvestrovanje na prostem",
+    "naslov": "Špela Petrič: Zajesti (razstava do 3. 1. 2027)",
     "datum": "2026-12-31",
-    "ura": "16:00-18:00",
-    "prizorisce": "Kongresni trg",
+    "ura": null,
+    "prizorisce": "Cukrarna",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
     ]
   },
   {
-    "id": "4ab289bacc1ca549a01fc6a8bfe393e1d38843a1",
-    "kategorija": "kultura",
-    "naslov": "Silvestrovanje za otroke",
-    "datum": "2026-12-31",
-    "ura": "16:00-17:10",
-    "prizorisce": "Kongresni trg",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
-    ]
-  },
-  {
-    "id": "737323485130d7803899e63654159b1d1ddfba02",
+    "id": "6497f1a52ae1c00d67d1cdc11b5305722ee01f8c",
     "kategorija": "kultura",
     "naslov": "Sto nas je",
     "datum": "2026-12-31",
     "ura": "20:00",
-    "prizorisce": "SNG Drama Ljubljana, Mala Drama",
+    "prizorisce": "Mala Drama, Litostrojska 56",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.drama.si/spored"
     ]
   },
   {
-    "id": "825de4e20f49e743d72de0c952825423c0a45907",
+    "id": "0a755c722629dc75a00dad9a92db21a3b23cc497",
     "kategorija": "kultura",
     "naslov": "Ta veseli dan ali Matiček se ženi",
     "datum": "2026-12-31",
     "ura": "19:30",
-    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "prizorisce": "MGL, Veliki oder",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
-    "id": "dc4085e60735155f6898d1aecf970ab0ad6931d5",
+    "id": "23a6289578d1d8d66af49b1a4825cb39aaa11c49",
     "kategorija": "kultura",
-    "naslov": "Veličastna!",
+    "naslov": "Tilen Artač s Slovenskim mladinskim orkestrom",
+    "datum": "2026-12-31",
+    "ura": "18:00",
+    "prizorisce": "Cankarjev dom, Linhartova dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
+    ]
+  },
+  {
+    "id": "7d20fd6a4ac915b32e5a18d6309ec2547cf013db",
+    "kategorija": "kultura",
+    "naslov": "Večerni sprehod med lučkami (traja 20. 11. 2026 – 10. 1. 2027)",
+    "datum": "2026-12-31",
+    "ura": "15:00",
+    "prizorisce": "Arboretum Volčji Potok, Radomlje",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-program-v-regiji-osrednja-slovenija"
+    ]
+  },
+  {
+    "id": "de45ac32800864859727e26185725675234c41bb",
+    "kategorija": "kultura",
+    "naslov": "Veličastna! (silvestrska predstava)",
     "datum": "2026-12-31",
     "ura": "20:00",
     "prizorisce": "SiTi Teater BTC",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://mojekarte.valu.si/si/silvestrska-predstava-velicastna/vstopnice-1238835.html",
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
-    "id": "66ad31e4ee097743aeb819fe83e3824f550413f3",
+    "id": "2172df307dbff8f3789390a73d419e08a03db30b",
     "kategorija": "kultura",
-    "naslov": "Virus patološke dobrote",
+    "naslov": "Veseli december na Vrhniki (traja 20. 11. 2026 – 10. 1. 2027)",
+    "datum": "2026-12-31",
+    "ura": null,
+    "prizorisce": "Športni park Vrhnika",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-program-v-regiji-osrednja-slovenija"
+    ]
+  },
+  {
+    "id": "4b42b3c3a6e266fd18dcff25aaf1c718f44787c4",
+    "kategorija": "kultura",
+    "naslov": "Virus patološke dobrote (komedija)",
     "datum": "2026-12-31",
     "ura": "19:30",
     "prizorisce": "Cankarjev dom, Kosovelova dvorana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu-ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice"
     ]
   },
   {
@@ -754,34 +549,34 @@
     "prizorisce": "Menza pri koritu",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/"
+      "https://dogodki-slovenija.si/dogodek/carina-anonimus-neki-mladci-brez-imena/"
     ]
   },
   {
-    "id": "e712b3bee8ff537cc3a664b5dc7d23fafe8c3548",
+    "id": "3fb6769ef19c35cc1333a0818950630d4cd553a2",
     "kategorija": "glasba",
-    "naslov": "Disco Nero: Prvi Prvi",
+    "naslov": "DJ Vlad",
     "datum": "2027-01-01",
     "ura": "22:00",
     "prizorisce": "Gala hala",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/",
-      "https://www.galahala.com/program/koncertna-akademija-kino-siska/34691/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "915749e2a05022d8590c6a4e669e0e45ab8e1590",
+    "id": "168ffa7cacb8abf06ff947d70917c5e0d27de30a",
     "kategorija": "glasba",
-    "naslov": "Novoletni koncert Orkestra Slovenske filharmonije: Francoski šarm, madžarska strast",
+    "naslov": "Novoletni koncert Orkestra Slovenske filharmonije",
     "datum": "2027-01-01",
     "ura": "18:00",
     "prizorisce": "Cankarjev dom, Gallusova dvorana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
       "https://filharmonija.si/en/koncert/new-years-concert/",
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://cd-cc.si/en",
+      "https://filharmonija.si/en/concerts/program/?view=list",
+      "https://vstopnice.cd-cc.si/en/novoletni-koncert-orkestra-slovenske-filharmonije/tickets-227042.html"
     ]
   },
   {
@@ -793,8 +588,6 @@
     "prizorisce": "Kongresni trg",
     "kraj": "Ljubljana",
     "viri": [
-      "https://brezovir.si/veseli-december-v-ljubljani-2026-koncerti-sejmi-in-silvestrovanja-na-prostem/",
-      "https://napovednik.com/",
       "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"
     ]
   },
@@ -811,9 +604,9 @@
     ]
   },
   {
-    "id": "2c193577845a197a169bbf9eef2c494a8937d9ce",
+    "id": "d968ee6ea100f1747916379ef8eeee3c204fdec6",
     "kategorija": "kultura",
-    "naslov": "Kako je Mambo postal velikan (Kinobalon)",
+    "naslov": "Kako je Mambo postal velikan",
     "datum": "2027-01-01",
     "ura": "16:30",
     "prizorisce": "Kinodvor, Mala dvorana",
@@ -832,18 +625,6 @@
     "kraj": "Ljubljana",
     "viri": [
       "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "469448a7114e6e94a02ec1166b30c0b70e9506c1",
-    "kategorija": "kultura",
-    "naslov": "Ognjemet",
-    "datum": "2027-01-01",
-    "ura": "00:00",
-    "prizorisce": "Ljubljanski grad",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/december-v-ljubljani"
     ]
   },
   {
@@ -871,41 +652,41 @@
     ]
   },
   {
-    "id": "c17d9bc129b4829da613b28c804c8e02a44ae04f",
+    "id": "82d9cebffebc13230e44c22807fd5d229fd4188b",
     "kategorija": "glasba",
-    "naslov": "Blood Eagle: Army of the Dead, Graveyard Shift",
-    "datum": "2027-01-02",
-    "ura": "22:00",
-    "prizorisce": "Publika",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://zurke.si/en/ljubljana/"
-    ]
-  },
-  {
-    "id": "c3cb241930c2f985cd6bf85ec9f927440a873edb",
-    "kategorija": "glasba",
-    "naslov": "Green Idiot (Green Day tribute)",
+    "naslov": "Green Idiot - Green Day Tribute Band",
     "datum": "2027-01-02",
     "ura": "20:00",
     "prizorisce": "Orto Bar",
     "kraj": "Ljubljana",
     "viri": [
-      "https://zurke.si/en/ljubljana/",
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
-    "id": "47273bdf5bf8a2aecb7615ce72b7c4eb626331a4",
+    "id": "08c7299a04680ea94574d031e0bddf869e110eb9",
     "kategorija": "glasba",
-    "naslov": "Slavko Ivančić",
+    "naslov": "Jazz Club Ljubljanski grad: Slavko Ivančić",
     "datum": "2027-01-02",
     "ura": "20:00",
-    "prizorisce": "Jazz Club Ljubljanski grad",
+    "prizorisce": "Ljubljanski grad, Skalna dvorana",
     "kraj": "Ljubljana",
     "viri": [
-      "https://napovednik.com/",
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+      "https://www.ljubljanskigrad.si/sl/dogodki/jazz-club-ljubljanski-grad/",
+      "https://dogodki-slovenija.si/en/events/ljubljana/",
+      "https://www.napovednik.com/"
+    ]
+  },
+  {
+    "id": "afabd32bf6db239f5ef87cb576961ad36f17429c",
+    "kategorija": "glasba",
+    "naslov": "Novoletni koncert Orkestra Slovenske filharmonije",
+    "datum": "2027-01-02",
+    "ura": "19:00",
+    "prizorisce": "Cankarjev dom",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.cd-cc.si/"
     ]
   },
   {
@@ -918,30 +699,6 @@
     "kraj": "Ljubljana",
     "viri": [
       "https://www.kinodvor.org/spored/"
-    ]
-  },
-  {
-    "id": "b1c454f756c2b5334fce85f98636905f7b669265",
-    "kategorija": "kultura",
-    "naslov": "Eksplozivna vrsta",
-    "datum": "2027-01-02",
-    "ura": "19:00",
-    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "4b691f7df9aa65ef54f4ae63c42af599f6acc34d",
-    "kategorija": "kultura",
-    "naslov": "Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave",
-    "datum": "2027-01-02",
-    "ura": "16:30",
-    "prizorisce": "Mestni muzej Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://mgml.si/sl/dogodki/"
     ]
   },
   {
@@ -969,9 +726,21 @@
     ]
   },
   {
-    "id": "50b6cfd52a4e278aad8fffc5b08b97b65dac7c2d",
+    "id": "18d9cc6a86db6ef9d2e576ed254f3aec592c8a14",
     "kategorija": "kultura",
-    "naslov": "Pingvin in nagajiva zima (Prvič v kino)",
+    "naslov": "Otroške delavnice na Starem gradu",
+    "datum": "2027-01-02",
+    "ura": "10:00",
+    "prizorisce": "Stari grad nad Kamnikom",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  },
+  {
+    "id": "45f24618f7682414a78cf0bdea4b5a842d63bedb",
+    "kategorija": "kultura",
+    "naslov": "Pingvin in nagajiva zima",
     "datum": "2027-01-02",
     "ura": "10:00",
     "prizorisce": "Kinodvor, Dvorana",
@@ -993,9 +762,9 @@
     ]
   },
   {
-    "id": "cd6f38e3ecd9bf4bf6c510cab7df57d5dab7a357",
+    "id": "faede75087793cec51eed0dfff6ada80c094f7d0",
     "kategorija": "kultura",
-    "naslov": "Počitnice v džungli (Kinobalon)",
+    "naslov": "Počitnice v džungli",
     "datum": "2027-01-02",
     "ura": "16:20",
     "prizorisce": "Kinodvor, Dvorana",
@@ -1013,7 +782,20 @@
     "prizorisce": "Hala Tivoli",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.sport-ljubljana.si/dogodki/"
+      "https://www.sport-ljubljana.si/",
+      "https://www.flashscore.com/basketball/slovenia/liga-otp-banka/"
+    ]
+  },
+  {
+    "id": "1e5dbb729c7c5aadec27929cbcbaf9b8bc7bf85e",
+    "kategorija": "glasba",
+    "naslov": "Missa Nativitatis Domini (Orkester Nova akademija in zbor Glasbene kapele Jezuitskega kolegija)",
+    "datum": "2027-01-03",
+    "ura": "19:00",
+    "prizorisce": "Cerkev sv. Jožefa",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://nova-akademija.si/dogodki"
     ]
   },
   {
@@ -1041,9 +823,9 @@
     ]
   },
   {
-    "id": "b86a3e7495199ff8e5b43e06ca8a52d7aec56524",
+    "id": "80733f8ee53f6af800972e9179823e0333521870",
     "kategorija": "kultura",
-    "naslov": "Fjord (Za zamudnike)",
+    "naslov": "Fjord",
     "datum": "2027-01-03",
     "ura": "19:00",
     "prizorisce": "Kinodvor, Dvorana",
@@ -1053,34 +835,9 @@
     ]
   },
   {
-    "id": "55ef9ddb8547fe6bd3cb605ace27cd7259ace717",
+    "id": "b2fca1dafd4ea9f4f7dca4a970db8fc2eeff5878",
     "kategorija": "kultura",
-    "naslov": "Galina nedeljska ustvarjalnica in varstvo za otroke",
-    "datum": "2027-01-03",
-    "ura": "10:00-13:00",
-    "prizorisce": "Narodna galerija",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.ng-slo.si/si/dogodki"
-    ]
-  },
-  {
-    "id": "91a88e8186b1b88dcd333c3a3d473b0ce3e38791",
-    "kategorija": "kultura",
-    "naslov": "Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape",
-    "datum": "2027-01-03",
-    "ura": "16:30",
-    "prizorisce": "Galerija Jakopič",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://mgml.si/sl/dogodki/",
-      "https://www.ng-slo.si/si/dogodki"
-    ]
-  },
-  {
-    "id": "c99bdf2553ec8aed319940b280221ead2e89714f",
-    "kategorija": "kultura",
-    "naslov": "Kako je Mambo postal velikan (Kinobalon)",
+    "naslov": "Kako je Mambo postal velikan",
     "datum": "2027-01-03",
     "ura": "11:30",
     "prizorisce": "Kinodvor, Mala dvorana",
@@ -1102,9 +859,9 @@
     ]
   },
   {
-    "id": "ebc03874acfef919f069eed0d025b29e2a99a1ed",
+    "id": "1ce5e326cb7fadc607dd0e76751d697ae1374dfe",
     "kategorija": "kultura",
-    "naslov": "Počitnice v džungli (Kinobalon)",
+    "naslov": "Počitnice v džungli",
     "datum": "2027-01-03",
     "ura": "14:50",
     "prizorisce": "Kinodvor, Dvorana",
@@ -1114,52 +871,16 @@
     ]
   },
   {
-    "id": "6b62aab44607173d8965a5f1e914bbbb442fc797",
-    "kategorija": "kultura",
-    "naslov": "Prva nedelja: prost vstop v Stalno zbirko",
-    "datum": "2027-01-03",
-    "ura": "10:00-18:00",
-    "prizorisce": "Narodna galerija",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.ng-slo.si/si/dogodki"
-    ]
-  },
-  {
-    "id": "870f3777ab849071003957abc4a8578f1dc6d7fa",
-    "kategorija": "kultura",
-    "naslov": "Tematska javna vodstva: Prva nedelja v mesecu",
-    "datum": "2027-01-03",
-    "ura": "11:00",
-    "prizorisce": "Moderna galerija (MG+)",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.mg-lj.si/si/dogodki/"
-    ]
-  },
-  {
-    "id": "d76c6ce4f79a07008d09fe67bc96bda0a9a2abd5",
-    "kategorija": "kultura",
-    "naslov": "Vidim stavbe padati kot strele",
-    "datum": "2027-01-03",
-    "ura": "17:00",
-    "prizorisce": "Cankarjev dom, Kosovelova dvorana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://vstopnice.cd-cc.si/en/all.html"
-    ]
-  },
-  {
-    "id": "fca321904521048bb42693668874b9c9a15de03d",
+    "id": "a9cf2540f01268ec4c07de7e75ec12f22db55546",
     "kategorija": "sport",
-    "naslov": "Cedevita Olimpija : Igokea m:tel (ABA liga)",
+    "naslov": "Cedevita Olimpija : Igokea m:tel (AdmiralBet Liga ABA)",
     "datum": "2027-01-03",
     "ura": "13:00",
     "prizorisce": "Arena Stožice",
     "kraj": "Ljubljana",
     "viri": [
       "https://cedevita.olimpija.com/tekme-cedevita-olimpije/",
-      "https://www.sport-ljubljana.si/dogodki/"
+      "https://www.sport-ljubljana.si/"
     ]
   },
   {
@@ -1171,26 +892,38 @@
     "prizorisce": "Hala Tivoli",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.sport-ljubljana.si/dogodki/",
+      "https://www.sport-ljubljana.si/",
       "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"
     ]
   },
   {
-    "id": "3bc5652079c43a18c47ab13647eaf2364cb87660",
+    "id": "e7b44887bcbeefc7a8332d2ba1b634f4283dd4b0",
+    "kategorija": "glasba",
+    "naslov": "Sakralni abonma: APZ100",
+    "datum": "2027-01-04",
+    "ura": "19:30",
+    "prizorisce": "Uršulinska cerkev sv. Trojice",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "1c767b6cda2a3465b1fe3ee21099052e03d31f57",
     "kategorija": "kultura",
     "naslov": "Človek v morju",
     "datum": "2027-01-04",
     "ura": "20:00",
-    "prizorisce": "Mestno gledališče ljubljansko, Mala scena",
+    "prizorisce": "MGL, Mala scena",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
-    "id": "d1f6d633a70c079c44ceb4d1fb200087c29d3e1b",
+    "id": "7d5a9841e6bbecfa427ef6c6033ddccb5d5d3262",
     "kategorija": "kultura",
-    "naslov": "Divje jagode (Ponedeljki)",
+    "naslov": "Divje jagode",
     "datum": "2027-01-04",
     "ura": "18:00",
     "prizorisce": "Kinodvor, Dvorana",
@@ -1212,15 +945,15 @@
     ]
   },
   {
-    "id": "de5d22d0513d49260878fd2f640308c1a97526ca",
+    "id": "8144a152cddd64f49d660469e1b350b3df0a5d1d",
     "kategorija": "kultura",
     "naslov": "Morje",
     "datum": "2027-01-04",
     "ura": "19:30",
-    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "prizorisce": "MGL, Veliki oder",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
@@ -1248,15 +981,15 @@
     ]
   },
   {
-    "id": "b0186d8f9d134999d015a7d4c150093a68a06b8e",
+    "id": "a52f93a870afec9578af2c8e4a65a792a4068f1b",
     "kategorija": "kultura",
     "naslov": "Vse sijajne stvari",
     "datum": "2027-01-04",
     "ura": "20:00",
-    "prizorisce": "SNG Drama Ljubljana, Mala Drama",
+    "prizorisce": "Mala Drama, Litostrojska 56",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.drama.si/spored/2027-01/"
     ]
   },
   {
@@ -1268,27 +1001,26 @@
     "prizorisce": "Hala Tivoli",
     "kraj": "Ljubljana",
     "viri": [
-      "https://www.sport-ljubljana.si/dogodki/"
+      "https://www.sport-ljubljana.si/"
     ]
   },
   {
-    "id": "551b10268af76e27692b979628a51e8609c81d19",
+    "id": "6e7e3e1bf0957c56680f410767f8c9004e59a985",
     "kategorija": "glasba",
-    "naslov": "Lolita & Jure Pukl: dancing for you (Cankarjevi torki)",
+    "naslov": "Lolita & Jure Pukl - dancing for you",
     "datum": "2027-01-05",
     "ura": "19:30",
     "prizorisce": "Cankarjev dom",
     "kraj": "Ljubljana",
     "viri": [
-      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
-      "https://allevents.in/ljubljana/concerts",
-      "https://vstopnice.cd-cc.si/en/all.html"
+      "https://cd-cc.si/en",
+      "https://allevents.in/ljubljana/concerts"
     ]
   },
   {
-    "id": "5109a6619f20e379a288582597ddc0969708ea47",
+    "id": "2249494023f0d79ea8a331388f31cba097a1fa0b",
     "kategorija": "kultura",
-    "naslov": "Čisto srce (odprtje ciklusa Luči, kamera, Bollywood!)",
+    "naslov": "Čisto srce (Luči, kamera, Bollywood!)",
     "datum": "2027-01-05",
     "ura": "19:00",
     "prizorisce": "Kinodvor, Dvorana",
@@ -1310,27 +1042,27 @@
     ]
   },
   {
-    "id": "0fbad2f84da64a6c05e8ca3ba50bae6b61946576",
+    "id": "32cd7dada812849e31df56298a2423fff5796bae",
     "kategorija": "kultura",
     "naslov": "Leta",
     "datum": "2027-01-05",
     "ura": "20:00",
-    "prizorisce": "Mestno gledališče ljubljansko, Mala scena",
+    "prizorisce": "MGL, Mala scena",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
-    "id": "09ea27d8b3ddd2dcc2e06175e82514f3496c1c51",
+    "id": "4640be6da0aa21a616c4aecb71570f9337830795",
     "kategorija": "kultura",
     "naslov": "Morje",
     "datum": "2027-01-05",
     "ura": "19:30",
-    "prizorisce": "Mestno gledališče ljubljansko, Veliki oder",
+    "prizorisce": "MGL, Veliki oder",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.mgl.si/sl/spored/"
     ]
   },
   {
@@ -1354,55 +1086,43 @@
     "prizorisce": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.lgl.si/"
     ]
   },
   {
-    "id": "8daef2f429d6ec2218233180eaaeebdf92841c1a",
+    "id": "f422f35a5bf4a70151ee7e58015a5e3c2f162b82",
     "kategorija": "kultura",
-    "naslov": "Stekli psi",
-    "datum": "2027-01-05",
-    "ura": "19:30",
-    "prizorisce": "Šentjakobsko gledališče, Mala scena",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://ljive.si/gledalisce"
-    ]
-  },
-  {
-    "id": "2e1a0776c815254ffea9e6c1d4be06f3bd905e67",
-    "kategorija": "kultura",
-    "naslov": "Strokovno vodstvo z zvočnim performansom po razstavi SNR Tilna Sepiča",
-    "datum": "2027-01-05",
-    "ura": "17:00",
-    "prizorisce": "Galerija Vžigalica",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://mgml.si/sl/dogodki/"
-    ]
-  },
-  {
-    "id": "bb06ac33e0a48d8dbaa085adc2a22df270f2f2d5",
-    "kategorija": "kultura",
-    "naslov": "Vse sijajne stvari",
+    "naslov": "Vse sijajne stvari (zaključena predstava)",
     "datum": "2027-01-05",
     "ura": "11:00",
-    "prizorisce": "SNG Drama Ljubljana, Mala Drama",
+    "prizorisce": "Mala Drama, Litostrojska 56",
     "kraj": "Ljubljana",
     "viri": [
-      "https://ljive.si/gledalisce"
+      "https://www.drama.si/spored/2027-01/"
     ]
   },
   {
-    "id": "a0149ace7880c93c592651e5966bda14e5585055",
+    "id": "fa545499ae051217f1a495e43f6a8e955b6e7302",
     "kategorija": "glasba",
-    "naslov": "Gospodovo razglašenje: ženski komorni zbor Vox Annae z gosti",
+    "naslov": "Gospodovo razglašenje (ženski komorni zbor Vox Annae z gosti)",
     "datum": "2027-01-06",
     "ura": "18:40",
     "prizorisce": "Župnijska cerkev Mekinje",
     "kraj": "Kamnik",
     "viri": [
       "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  },
+  {
+    "id": "60d415ddbfafb2ce4120fcf3176763673cc17ce6",
+    "kategorija": "glasba",
+    "naslov": "Ljubezni čas: 27 pesmi in molitev za mir",
+    "datum": "2027-01-06",
+    "ura": "20:00",
+    "prizorisce": "Cankarjev dom, dvorana Alme Karlin",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
     ]
   },
   {
@@ -1422,23 +1142,11 @@
     "kategorija": "kultura",
     "naslov": "Galerijski večer: Občutek doma",
     "datum": "2027-01-06",
-    "ura": "18:00-19:10",
+    "ura": "18:00",
     "prizorisce": "Galerija Miha Maleš",
     "kraj": "Kamnik",
     "viri": [
       "https://www.domkulture.org/sl/koledar-prireditev"
-    ]
-  },
-  {
-    "id": "bbe5ae30cf75e47f524f335fef3af9f745faeea5",
-    "kategorija": "kultura",
-    "naslov": "Hrestač - Božična zgodba",
-    "datum": "2027-01-06",
-    "ura": "18:00",
-    "prizorisce": "SNG Opera in balet Ljubljana",
-    "kraj": "Ljubljana",
-    "viri": [
-      "https://www.mojekarte.si/en/organizer/126/sng-opera-in-balet-ljubljana.html"
     ]
   },
   {
@@ -1478,6 +1186,30 @@
     ]
   },
   {
+    "id": "814d25215ac77bd4361b7a2ce7fc0e7693ba0c73",
+    "kategorija": "kultura",
+    "naslov": "Romantične duše",
+    "datum": "2027-01-06",
+    "ura": "19:30",
+    "prizorisce": "MGL, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ]
+  },
+  {
+    "id": "b977498e229474454cacc1cf2603f820dfb107bd",
+    "kategorija": "kultura",
+    "naslov": "Trojanke (predpremiera)",
+    "datum": "2027-01-06",
+    "ura": "20:00",
+    "prizorisce": "MGL, Mala scena",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ]
+  },
+  {
     "id": "ed329ea34a290690f122487d7a448ad11ef8f50f",
     "kategorija": "kultura",
     "naslov": "Vse, kar je narobe s tabo (Kino v plenicah)",
@@ -1487,6 +1219,144 @@
     "kraj": "Ljubljana",
     "viri": [
       "https://www.kinodvor.org/spored/"
+    ]
+  },
+  {
+    "id": "ef3e7bb3ba6f9c1a32acae912f5bc3327d8edb6f",
+    "kategorija": "glasba",
+    "naslov": "Candlelight: Queen vs. ABBA",
+    "datum": "2027-01-07",
+    "ura": "20:30",
+    "prizorisce": "Grand Hotel Union Eurostars",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://feverup.com/en/ljubljana-slovenija/candlelight",
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "id": "dcd01d38c6bb2621fbb8c7f0619aa24ac0d1e84a",
+    "kategorija": "glasba",
+    "naslov": "Candlelight: Vivaldijevi Štirje letni časi in še več",
+    "datum": "2027-01-07",
+    "ura": "18:00",
+    "prizorisce": "Grand Hotel Union Eurostars",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://feverup.com/en/ljubljana-slovenija/candlelight",
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "id": "bed049175ca88ee0cd9e56132263731aefb6da1b",
+    "kategorija": "glasba",
+    "naslov": "Diskoterapija: Rekordman",
+    "datum": "2027-01-07",
+    "ura": "19:00",
+    "prizorisce": "Klub K4",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/"
+    ]
+  },
+  {
+    "id": "18c2c0ce348e53a368f9dde6aadb7c8b21eab52e",
+    "kategorija": "glasba",
+    "naslov": "MetalRock Academy Koncert",
+    "datum": "2027-01-07",
+    "ura": "20:00",
+    "prizorisce": "Orto Bar",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "id": "d759e3a5369af15b454e3be3f5ec36ee5383b8e9",
+    "kategorija": "glasba",
+    "naslov": "Mladi virtuozi: Kitarski duo Vitja in Maks ter Zala Zarja Mesec",
+    "datum": "2027-01-07",
+    "ura": "19:00",
+    "prizorisce": "Križanke, Viteška dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://www.eventim.si/en/event/ljubljana-festival-kitarski-duo-vitja-in-maks-in-z-z-mesec-krizanke-22085526/",
+      "https://www.ljubljanafestival.si/en/for-visitors/venues/venue-krizanke/",
+      "https://www.eventim.si/city/ljubljana-5738/venue/krizanke-92456/"
+    ]
+  },
+  {
+    "id": "e0e4ee27401d4d83d99d375bea8de6db5c1e4780",
+    "kategorija": "kultura",
+    "naslov": "¡Uno, dos, tres... mambo! (Grex Symphoniacorum)",
+    "datum": "2027-01-07",
+    "ura": "19:30",
+    "prizorisce": null,
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://filharmonija.si/en/concerts/program/?view=list"
+    ]
+  },
+  {
+    "id": "eb273066441fa292edb0cab52309da6af101a676",
+    "kategorija": "kultura",
+    "naslov": "Morje",
+    "datum": "2027-01-07",
+    "ura": "19:30",
+    "prizorisce": "MGL, Veliki oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ]
+  },
+  {
+    "id": "00cbd850851b2ec3b77876cb621e38f56bff8564",
+    "kategorija": "kultura",
+    "naslov": "Snežna kraljica",
+    "datum": "2027-01-07",
+    "ura": "17:00",
+    "prizorisce": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.lgl.si/"
+    ]
+  },
+  {
+    "id": "fd6624e53e3fd5e531975b2ed8d30d481b74f49f",
+    "kategorija": "kultura",
+    "naslov": "Trojanke (premiera)",
+    "datum": "2027-01-07",
+    "ura": "20:00",
+    "prizorisce": "MGL, Mala scena",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.mgl.si/sl/spored/"
+    ]
+  },
+  {
+    "id": "34ce7c5a74e21a1ce7fb7d54ab5b56adac9f40cf",
+    "kategorija": "kultura",
+    "naslov": "Zgodilo se bo nocoj",
+    "datum": "2027-01-07",
+    "ura": "20:00",
+    "prizorisce": "Kinodvor, Dvorana",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.kinodvor.org/spored/"
+    ]
+  },
+  {
+    "id": "c41d929e0572a71ca5ddf19dbf54fbe97c29d47e",
+    "kategorija": "sport",
+    "naslov": "ACH Volley : Galatasaray Madeş Istanbul (CEV Liga prvakov)",
+    "datum": "2027-01-07",
+    "ura": "20:15",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://ach-volley.si/en/schedule-results",
+      "https://www.sport-ljubljana.si/"
     ]
   }
 ]
