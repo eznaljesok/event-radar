@@ -5,676 +5,272 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Event Radar — Ljubljana
 BEGIN:VEVENT
-UID:e2c31b174c5750383bbd13822fd8455062eab41b@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:BIO29 – 29. bienale oblikovanja (do 4. 4. 2027)
-LOCATION:MAO in Mala galerija BS\, Ljubljana
-DESCRIPTION:BIO29\, 29. bienale oblikovanja\, je na ogled v MAO in Mali g
- aleriji BS v Ljubljani do 4. 4. 2027. [razstava\, bienale]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
+UID:c2c0f48ac3e8cb08fba9a397c89896abc6d37d47@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ana Čavić: Nit brez konca
+LOCATION:MGLC\, Grad Tivoli\, Ljubljana
+DESCRIPTION:Razstava Ane Čavić z naslovom Nit brez konca je 2. 1. 2027 
+ na sporedu v MGLC\, Grad Tivoli\, v Ljubljani. [razstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:8916d20780c16f53aec70658f6de5142284b4bca@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Brecht na slovenskih odrih (razstava do 10. 2. 2027)
-LOCATION:Slovenski gledališki inštitut – Gledališki muzej\, Ljubljan
- a
-DESCRIPTION:Razstava Brecht na slovenskih odrih je na ogled do 10. 2. 202
- 7 v Gledališkem muzeju Slovenskega gledališkega inštituta v Ljubljani
- . [razstava]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
+UID:ddb401f9002b1627430ae0266cb1001810ff70f7@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:André Kertész\, László Moholy-Nagy\, Robert Capa. Nove perspe
+ ktive\, samosvoje poti.
+LOCATION:Galerija Jakopič\, Ljubljana
+DESCRIPTION:Razstava fotografij Andréja Kertésza\, Lászla Moholy-Nagya
+  in Roberta Cape je 2. 1. 2027 na ogled v Galeriji Jakopič v Ljubljani.
+  [mednarodni avtorji\, fotografija\, razstava]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:76296d53be44739863f16b4ac0b27baec7efa10b@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Špela Petrič: Zajesti (razstava do 3. 1. 2027)
-LOCATION:Cukrarna\, Ljubljana
-DESCRIPTION:Razstava Špele Petrič Zajesti je na ogled v Cukrarni v Ljub
- ljani do 3. 1. 2027. [razstava]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
+UID:16a26eb9e55f9ac8741af0a0381fe07dce873420@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:BIO29 - 29. bienale oblikovanja
+LOCATION:Muzej za arhitekturo in oblikovanje\, Ljubljana
+DESCRIPTION:BIO29\, 29. bienale oblikovanja\, je 2. 1. 2027 na sporedu v 
+ Muzeju za arhitekturo in oblikovanje v Ljubljani. [bienale\, oblikovanje
+ ]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:2172df307dbff8f3789390a73d419e08a03db30b@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Veseli december na Vrhniki (traja 20. 11. 2026 – 10. 1. 2027)
-LOCATION:Športni park Vrhnika\, Vrhnika
-DESCRIPTION:Praznični program Veseli december na Vrhniki poteka od 20. 1
- 1. 2026 do 10. 1. 2027 v Športnem parku Vrhnika. [praznični program]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/praznicni-program-v-regiji-osrednja-slovenija
+UID:68c7df0ad609859a3388523cf7de4e0c8d23d00a@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Brecht na slovenskih odrih
+LOCATION:Slovenski gledališki inštitut - Gledališki muzej\, Ljubljana
+DESCRIPTION:Brecht na slovenskih odrih je 2. 1. 2027 na sporedu v Gledali
+ škem muzeju Slovenskega gledališkega inštituta v Ljubljani. [razstava
+ \, gledališče]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:59fdbe5f1f164350ee67d55ab1a467cdfd8ec9ff@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T090000
-DTEND:20261231T110000
-SUMMARY:Lesene jaslice na Ljubljanskem gradu (razstava do 2. 2. 2027)
-LOCATION:Grajska kapela\, Ljubljanski grad\, Ljubljana
-DESCRIPTION:Razstava lesenih jaslic je na ogled do 2. 2. 2027 v grajski k
- apeli na Ljubljanskem gradu. [razstava\, praznični program]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
+UID:66f8e5444d8140156e11f060d27d3d9a77de4977@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Cigličeva Ljubljana
+LOCATION:Krakovski nasip\, Ljubljana
+DESCRIPTION:Cigličeva Ljubljana je 2. 1. 2027 na sporedu na Krakovskem n
+ asipu v Ljubljani. [na prostem\, neznano]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:efcea61af0c95ae058680cf600fdd7eac202931c@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T110000
-DTEND:20261231T130000
-SUMMARY:Mišek Julijan
-LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
-DESCRIPTION:Predstava Mišek Julijan je na sporedu 31. 12. 2026 ob 11.00 
- v Lutkovnem gledališču Ljubljana. [za otroke\, lutke]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:f99765a031b4848529cfb2e28199928c1b883bc0@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Fkk off (razstava)
+LOCATION:Galerija DKK\, Kamnik
+DESCRIPTION:Razstava Fkk off je 2. 1. 2027 na sporedu v Galeriji DKK v Ka
+ mniku. [razstava]
+URL:https://www.domkulture.org/sl/koledar-prireditev
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:176dbdeb6b4ebb8d53386844ef7f947405e75afb@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T120000
-DTEND:20261231T140000
-SUMMARY:Pepelka (balet)
-LOCATION:Cankarjev dom\, Gallusova dvorana\, Ljubljana
-DESCRIPTION:Balet Pepelka bo 31. 12. 2026 ob 12.00 v Gallusovi dvorani Ca
- nkarjevega doma v Ljubljani. [balet]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:62a221e331f966b61c2e8d7e7afccd8eba683d1c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Jaslice
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava Jaslice je 2. 1. 2027 na sporedu v Ljubljani\; prizo
+ rišče ni navedeno. [razstava\, neznano]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:2554794c369964f3ee5c0c82746d26b28143aed4@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T150000
-DTEND:20261231T170000
-SUMMARY:Počitnice v džungli (silvestrska premiera)
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Silvestrska premiera Počitnic v džungli bo 31. 12. 2026 ob 
- 15.00 v Kinodvoru v Ljubljani. [kino\, premiera]
-URL:https://www.kinodvor.org/spored/
+UID:5fe7b6fe07dda86c122f87159926480389a9d255@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ko ilustracije oživijo
+LOCATION:Ljubljanski grad\, Ljubljana
+DESCRIPTION:Ko ilustracije oživijo je 2. 1. 2027 na sporedu na Ljubljans
+ kem gradu. [neznano]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:7d20fd6a4ac915b32e5a18d6309ec2547cf013db@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T150000
-DTEND:20261231T170000
-SUMMARY:Večerni sprehod med lučkami (traja 20. 11. 2026 – 10. 1. 2027
+UID:49fa9ffcf7ce2f70f3d306a931c2b99fbe835416@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kolaži Sándorja Reisenbüchlerja
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava kolažev Sándorja Reisenbüchlerja je 2. 1. 2027 na
+  sporedu v Ljubljani\; prizorišče ni navedeno. [razstava\, neznano]
+URL:https://napovednik.com/razstave
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:00e116ce0ba40d012b0b4f2756652e82e0d7f64c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Lara Jeranko Marconi: Predani\, narcise (Likovni kritiki izbirajo
  )
-LOCATION:Arboretum Volčji Potok\, Radomlje\, Kamnik
-DESCRIPTION:Večerni sprehod med lučkami poteka od 20. 11. 2026 do 10. 1
- . 2027 v Arboretumu Volčji Potok v Radomljah. [praznične luči\, na pr
- ostem]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/praznicni-program-v-regiji-osrednja-slovenija
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava Lare Jeranko Marconi Predani\, narcise iz cikla Liko
+ vni kritiki izbirajo je 2. 1. 2027 na sporedu v Ljubljani\; prizorišče
+  ni navedeno. [razstava\, neznano]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:6f5eb2aeb8d48c10b681c96dbf1dab4d3765326f@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T160000
-DTEND:20261231T180000
-SUMMARY:Silvestrovanje za otroke na Kongresnem trgu
-LOCATION:Kongresni trg\, Ljubljana
-DESCRIPTION:Silvestrovanje za otroke bo 31. 12. 2026 ob 16.00 na Kongresn
- em trgu v Ljubljani. [za otroke\, na prostem\, silvestrovanje]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:fc35dbedf09be5680d20be0705c0f5f9dabd382f@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T160000
-DTEND:20261231T180000
-SUMMARY:Bikec Ferdinand
-LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
-DESCRIPTION:Predstava Bikec Ferdinand je na sporedu 31. 12. 2026 ob 16.00
-  v Lutkovnem gledališču Ljubljana. [za otroke\, lutke]
-URL:https://www.lgl.si/
+UID:872f7548eee69abc7005993440fd39872ad1e249@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Lesene jaslice na Ljubljanskem gradu
+LOCATION:Ljubljanski grad\, Grajska kapela\, Ljubljana
+DESCRIPTION:Lesene jaslice so 2. 1. 2027 na ogled v Grajski kapeli na Lju
+ bljanskem gradu. [praznični program\, razstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:bb49272a0ba2c602805f51a0ebda06b78179765d@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T170000
-DTEND:20261231T190000
-SUMMARY:Četrtkovi koncerti v ljubljanski stolnici: Božične melodije
-LOCATION:Stolnica sv. Nikolaja\, Ljubljana
-DESCRIPTION:Koncert Božične melodije iz cikla Četrtkovi koncerti bo 31
- . 12. 2026 ob 17.00 v stolnici sv. Nikolaja v Ljubljani. [božični konc
- ert]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:7f2229de4aa34f32c38e3ff1c1ee5fba79c0bf94@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T180000
-DTEND:20261231T200000
-SUMMARY:New Year's Eve party with New Casino Band
-LOCATION:The Place\, Ljubljana
-DESCRIPTION:New Casino Band igra na silvestrski zabavi 31. 12. 2026 ob 18
- .00 na prizorišču The Place v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:a149b1810e0004ae2751ba305a4d351f63a1340f@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T180000
-DTEND:20261231T200000
-SUMMARY:Hrestač – Božična zgodba (balet)
-LOCATION:SNG Opera in balet Ljubljana\, Ljubljana
-DESCRIPTION:Balet Hrestač – Božična zgodba je na sporedu 31. 12. 202
- 6 ob 18.00 v SNG Opera in balet Ljubljana. [balet\, silvestrski večer]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:fc213c08ae1595806317a741432082f566e7a46c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Liminalne vode
+LOCATION:MGLC Švicarija\, Ljubljana
+DESCRIPTION:Razstava Liminalne vode je 2. 1. 2027 na sporedu v MGLC Švic
+ arija v Ljubljani. [razstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:d3f06056fe8098e36efaf41810bc3260bf3ca2e8@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T180000
-DTEND:20261231T200000
-SUMMARY:Mož iz protja
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Mož iz protja je na sporedu Kinodvora v Ljubljani 31. 12. 20
- 26 ob 18.00. [kino]
-URL:https://www.kinodvor.org/spored/
+UID:b214a58522e94dc66334a20b6319f64933650033@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Nateg\, Zateg\, Razteg 3789
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava Nateg\, Zateg\, Razteg 3789 je 2. 1. 2027 na sporedu
+  v Ljubljani\; prizorišče ni navedeno. [razstava\, neznano]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:23a6289578d1d8d66af49b1a4825cb39aaa11c49@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T180000
-DTEND:20261231T200000
-SUMMARY:Tilen Artač s Slovenskim mladinskim orkestrom
-LOCATION:Cankarjev dom\, Linhartova dvorana\, Ljubljana
-DESCRIPTION:Tilen Artač nastopi s Slovenskim mladinskim orkestrom 31. 12
- . 2026 ob 18.00 v Linhartovi dvorani Cankarjevega doma v Ljubljani. [sil
- vestrski večer\, orkester]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:781739212852b3d7470b665814436531d77305e9@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Shirin Salehi: HUM HUM HUM
+LOCATION:Mednarodni grafični likovni center\, Grad Tivoli\, Ljubljana
+DESCRIPTION:Razstava Shirin Salehi HUM HUM HUM je 2. 1. 2027 na sporedu v
+  Mednarodnem grafičnem likovnem centru\, Grad Tivoli\, v Ljubljani. [ra
+ zstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:fc536566577f812002abf3f4efa8507ee80a5b52@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T190000
-DTEND:20261231T210000
-SUMMARY:Isimangaliso
-LOCATION:Cankarjev dom\, Ljubljana
-DESCRIPTION:Dogodek Isimangaliso je na sporedu 31. 12. 2026 ob 19.00 v Ca
- nkarjevem domu v Ljubljani. [silvestrski večer]
-URL:https://cd-cc.si/en
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:5e509b4464136691da7cdf35376890be95d9b710@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T190000
-DTEND:20261231T210000
-SUMMARY:Cyrano de Bergerac
-LOCATION:SNG Drama\, Veliki oder\, Litostrojska 56\, Ljubljana
-DESCRIPTION:Predstava Cyrano de Bergerac je na sporedu 31. 12. 2026 ob 19
- .00 na velikem odru SNG Drama na Litostrojski 56 v Ljubljani. [gledališ
- če\, silvestrski večer]
-URL:https://www.drama.si/spored
+UID:0ac8eff9058510840e596b85ae8176c3f2ff8ba6@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Špela Petrič: Zajesti
+LOCATION:Cukrarna\, Galerija Parter\, Ljubljana
+DESCRIPTION:Razstava Špele Petrič Zajesti je 2. 1. 2027 na sporedu v Ga
+ leriji Parter Cukrarne v Ljubljani. [razstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:2643fbb0d158739a4974908bc0c3759f15258e83@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T190000
-DTEND:20261231T210000
-SUMMARY:Isimangaliso (pripovedovalski koncert)
-LOCATION:Cankarjev dom\, Klub\, Ljubljana
-DESCRIPTION:Pripovedovalski koncert Isimangaliso bo 31. 12. 2026 ob 19.00
-  v Klubu Cankarjevega doma v Ljubljani. [pripovedovanje\, silvestrski ve
- čer]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:b83d6dade5ff38f50d7f5a44c68a97ccccffced3@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ujeti odmevi osrednjeslovenske regije
+LOCATION:Jakopičevo sprehajališče\, Park Tivoli\, Ljubljana
+DESCRIPTION:Ujeti odmevi osrednjeslovenske regije so 2. 1. 2027 na ogled 
+ na Jakopičevem sprehajališču v Parku Tivoli v Ljubljani. [na prostem\
+ , razstava]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:b56df73226be2e5a6b73dd638aff33d5da7c37b2@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T190000
-DTEND:20261231T210000
-SUMMARY:Slovenka – avtorski stand-up s Salomé
-LOCATION:KUD Svoboda Črnuče\, Ljubljana
-DESCRIPTION:Avtorski stand-up Slovenka s Salomé bo 31. 12. 2026 ob 19.00
-  v KUD Svoboda Črnuče v Ljubljani. [stand-up\, silvestrski večer]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/
+UID:aeed6ebc9ae65217153a33f521df7bc9224bf455@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:UNICEF-ove punčke iz cunj
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava UNICEF-ove punčke iz cunj je 2. 1. 2027 na sporedu 
+ v Ljubljani\; prizorišče ni navedeno. [razstava\, neznano]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:297d9dfd3a5dcadb0ef33fe8183de3c212840ebc@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T193000
-DTEND:20261231T213000
-SUMMARY:(Totalno) katastrofalna večerja
-LOCATION:Šentjakobsko gledališče\, Krekov trg 2\, Ljubljana
-DESCRIPTION:Predstava (Totalno) katastrofalna večerja je na sporedu 31. 
- 12. 2026 ob 19.30 v Šentjakobskem gledališču v Ljubljani. [gledališ
- če\, silvestrski večer]
-URL:https://www.sentjakobsko-gledalisce.si/vstopnice
+UID:f52e8e7743b05c98f6e6ca415d57b9ba9f494952@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:untranqil now
+LOCATION:Cukrarna\, Ljubljana
+DESCRIPTION:untranqil now je 2. 1. 2027 na sporedu v Cukrarni v Ljubljani
+ . [neznano]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:0a755c722629dc75a00dad9a92db21a3b23cc497@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T193000
-DTEND:20261231T213000
-SUMMARY:Ta veseli dan ali Matiček se ženi
-LOCATION:MGL\, Veliki oder\, Ljubljana
-DESCRIPTION:Predstava Ta veseli dan ali Matiček se ženi je na sporedu 3
- 1. 12. 2026 ob 19.30 na Velikem odru MGL v Ljubljani. [gledališče\, si
- lvestrski večer]
-URL:https://www.mgl.si/sl/spored/
+UID:d3fa3c820cb0ed672e104689746b32387dfc6663@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:V objemu kina
+LOCATION:Slovenska kinoteka\, Ljubljana
+DESCRIPTION:V objemu kina je 2. 1. 2027 na sporedu v Slovenski kinoteki v
+  Ljubljani. [neznano]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:4b42b3c3a6e266fd18dcff25aaf1c718f44787c4@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T193000
-DTEND:20261231T213000
-SUMMARY:Virus patološke dobrote (komedija)
-LOCATION:Cankarjev dom\, Kosovelova dvorana\, Ljubljana
-DESCRIPTION:Komedija Virus patološke dobrote bo 31. 12. 2026 ob 19.30 v 
- Kosovelovi dvorani Cankarjevega doma v Ljubljani. [komedija\, silvestrsk
- i večer]
-URL:https://pressnews.si/novice/2026-12-30-silvestrovo-v-operi-gledaliscu
- -ali-kinu-kje-v-ljubljani-je-se-mogoce-dobiti-vstopnice
+UID:06401ed7a7918dedefcbf8bebfe077bb3955c22e@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Vesoljna Ljubljana
+LOCATION:Gallusovo nabrežje\, Ljubljana
+DESCRIPTION:Vesoljna Ljubljana je 2. 1. 2027 na sporedu na Gallusovem nab
+ režju v Ljubljani. [na prostem\, neznano]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:2e2c7ca41fc86b26c70d8f9e60167ada7c94db86@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
-SUMMARY:Zoričin Disco Jump into 2027
-LOCATION:Zorica Bar\, Ljubljana
-DESCRIPTION:Disko večer ob prehodu v leto 2027 bo 31. 12. 2026 ob 20.00 
- v baru Zorica v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:62093bbfb81690b3edad7ad2a064a20d47821163@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
-SUMMARY:Jazz
-LOCATION:MGL\, Mala scena\, Ljubljana
-DESCRIPTION:Predstava Jazz je na sporedu 31. 12. 2026 ob 20.00 na Mali sc
- eni MGL v Ljubljani. [gledališče\, silvestrski večer]
-URL:https://www.mgl.si/sl/spored/
+UID:6c831fe9d8fee7ad04c0ced54c653f1990678681@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Vlasta Delimar: Ljubljančani\, preverite\, ali ste živi
+LOCATION:\, Ljubljana
+DESCRIPTION:Razstava Vlaste Delimar Ljubljančani\, preverite\, ali ste 
+ živi je 2. 1. 2027 na sporedu v Ljubljani\; prizorišče ni navedeno. [
+ razstava\, neznano]
+URL:https://napovednik.com/razstave
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:6497f1a52ae1c00d67d1cdc11b5305722ee01f8c@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
-SUMMARY:Sto nas je
-LOCATION:Mala Drama\, Litostrojska 56\, Ljubljana
-DESCRIPTION:Predstava Sto nas je je na sporedu 31. 12. 2026 ob 20.00 v Ma
- li Drami v Ljubljani. [gledališče\, silvestrski večer]
-URL:https://www.drama.si/spored
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:de45ac32800864859727e26185725675234c41bb@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
-SUMMARY:Veličastna! (silvestrska predstava)
-LOCATION:SiTi Teater BTC\, Ljubljana
-DESCRIPTION:Silvestrska predstava Veličastna! bo 31. 12. 2026 ob 20.00 v
-  SiTi Teatru BTC v Ljubljani. [gledališče\, silvestrski večer]
-URL:https://mojekarte.valu.si/si/silvestrska-predstava-velicastna/vstopni
- ce-1238835.html
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:d754e66e8b94e4eb26ff5c28978fb030216265a2@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T203000
-DTEND:20261231T223000
-SUMMARY:Raubarji in Manca Špik
-LOCATION:Pogačarjev trg\, Ljubljana
-DESCRIPTION:Raubarji in Manca Špik nastopijo 31. 12. 2026 ob 20.30 na Po
- gačarjevem trgu v Ljubljani. [silvestrovanje\, na prostem]
-URL:https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognje
- met/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:ecd73d0d005c886a346676cf4be1996570bfeccc@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
-SUMMARY:Akaj b2b Nitz / Nitram / Mila & Ziza / 93kb / Blagch & Senč
-LOCATION:Kader / Lunapark\, Ljubljana
-DESCRIPTION:Akaj b2b Nitz\, Nitram\, Mila & Ziza\, 93kb ter Blagch & Sen
- č so na sporedu 31. 12. 2026 ob 21.00 na prizorišču Kader / Lunapark 
- v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:12649f9d901419dd64d7efad362ac497bbc19d28@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
-SUMMARY:Eva Boto z bendom\, gost Rok Piletič
-LOCATION:Mestni trg\, Ljubljana
-DESCRIPTION:Eva Boto z bendom in gostom Rokom Piletičem nastopi 31. 12. 
- 2026 ob 21.00 na Mestnem trgu v Ljubljani. [silvestrovanje\, na prostem]
-URL:https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognje
- met/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:5dcf39fb18c2df440f1504ddba0702359e80f18d@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
-SUMMARY:Lea Sirk in Samuel Lucas
-LOCATION:Kongresni trg\, Ljubljana
-DESCRIPTION:Lea Sirk in Samuel Lucas nastopita 31. 12. 2026 ob 21.00 na K
- ongresnem trgu v Ljubljani. [silvestrovanje\, na prostem]
-URL:https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognje
- met/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:77a66244b853312a5534c3c6d575ef16027562d9@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
-SUMMARY:Noctiferia\, Koala Voice\, Klemen Klemen
-LOCATION:Trg francoske revolucije\, Ljubljana
-DESCRIPTION:Noctiferia\, Koala Voice in Klemen Klemen nastopijo 31. 12. 2
- 026 ob 21.00 na Trgu francoske revolucije v Ljubljani. [silvestrovanje\,
-  na prostem]
-URL:https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognje
- met/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:626e6e57b3d8ad481168efb741ef34be690242e7@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
-SUMMARY:Zgodilo se bo nocoj
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Zgodilo se bo nocoj je na sporedu Kinodvora v Ljubljani 31. 1
- 2. 2026 ob 21.00. [kino\, silvestrski večer]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:cc122e601caefa403855ec4ae013fe3387195969@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T220000
-DTEND:20261232T000000
-SUMMARY:Balkan New Year 2027
-LOCATION:Square club\, Ljubljana
-DESCRIPTION:Silvestrska zabava Balkan New Year 2027 je napovedana 31. 12.
-  2026 ob 22.00 v Square clubu v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:394e13c98d8ed381095dda074cdc1dcf3bbb5934@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T220000
-DTEND:20261232T000000
-SUMMARY:EXOTICA NYE 2026 (Afro House & Latin House)
-LOCATION:Cvetličarna\, Ljubljana
-DESCRIPTION:Silvestrski večer z glasbo afro house in latin house bo 31. 
- 12. 2026 ob 22.00 v Cvetličarni v Ljubljani. [silvestrovanje\, klubski 
- večer]
-URL:https://allevents.in/ljubljana/concerts
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:8855630206735df1c72ed2f47ab367d8c7fc6a0f@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T220000
-DTEND:20261232T000000
-SUMMARY:New Year's Bash
-LOCATION:Menza pri koritu\, Ljubljana
-DESCRIPTION:Silvestrska zabava New Year's Bash bo 31. 12. 2026 ob 22.00 v
-  Menzi pri koritu v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:285b7876ce643ef6c1ed89419838dfada383728a@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T220000
-DTEND:20261232T000000
-SUMMARY:Silvestrovanje na prostem s skupino TT band
-LOCATION:Glavni trg (Mestni oder)\, Kamnik
-DESCRIPTION:Silvestrovanje s skupino TT band bo 31. 12. 2026 ob 22.00 na 
- mestnem odru na Glavnem trgu v Kamniku. [silvestrovanje\, na prostem]
-URL:https://www.kamnik.si/objava/1423434
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:59e1b4d49d94f46471ac4b1a157224b23aca57dd@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T220000
-DTEND:20261232T000000
-SUMMARY:Silvestrovanje z Ines Erbus
-LOCATION:Športni park Vrhnika\, Vrhnika
-DESCRIPTION:Silvestrovanje z Ines Erbus bo 31. 12. 2026 ob 22.00 v Šport
- nem parku Vrhnika. [silvestrovanje]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/veseli-december-na-vrhniki
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:63daecd08c4296053bce693023d2bf0772d6b122@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T230000
-DTEND:20261232T010000
-SUMMARY:ENDE MIT 2026
-LOCATION:1912 Trnovo\, Ljubljana
-DESCRIPTION:Dogodek ENDE MIT 2026 je napovedan 31. 12. 2026 ob 23.00 na p
- rizorišču 1912 Trnovo v Ljubljani. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:d3acf7e1259bc51efeb2936668f708128ae2323f@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T230000
-DTEND:20261232T010000
-SUMMARY:NYE Rave
-LOCATION:Klub K4\, Ljubljana
-DESCRIPTION:Silvestrski NYE Rave bo 31. 12. 2026 ob 23.00 v klubu K4 v Lj
- ubljani. [silvestrovanje\, klubski večer]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:ef2176f8ca6eab319a5e0b4a92a320034553ebe7@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T230000
-DTEND:20261232T010000
-SUMMARY:Torulsson
-LOCATION:Gala hala\, Ljubljana
-DESCRIPTION:Torulsson nastopi 31. 12. 2026 ob 23.00 v Gala hali v Ljublja
- ni. [silvestrovanje\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:2e59f16f721109fb6f577a9f4d22b35c63a253b7@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T235900
-DTEND:20261232T015900
-SUMMARY:Ch0 NYE: Terranigma\, Marka San\, Sunneh\, Amis
-LOCATION:Channel Zero\, AKC Metelkova mesto\, Ljubljana
-DESCRIPTION:Terranigma\, Marka San\, Sunneh in Amis nastopijo na silvestr
- skem večeru 31. 12. 2026 ob 23.59 v klubu Channel Zero na Metelkovi v L
- jubljani. [silvestrovanje\, klubski večer]
-URL:https://oazis.app/evenements/ch0-nye-w-terranigma-marka-san-sunneh-am
- is-ljubljana
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:6f2751abcaa85a2369e74893216cae4892a1c7f6@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20261231T235900
-DTEND:20261232T015900
-SUMMARY:New Year's Šalša (Cosmic Sex)
-LOCATION:Klub Gromka\, AKC Metelkova\, Ljubljana
-DESCRIPTION:Silvestrski večer New Year's Šalša (Cosmic Sex) bo 31. 12.
-  2026 ob 23.59 v klubu Gromka na Metelkovi v Ljubljani. [silvestrovanje\
- , klubski večer]
-URL:https://allevents.in/ljubljana/concerts
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:ce4925f68fe1db2509e7b3992f783ce999db34ee@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T160000
-DTEND:20270101T180000
-SUMMARY:Črna kroglica
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Črna kroglica je na sporedu Kinodvora v Ljubljani 1. 1. 2027
-  ob 16.00. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:d968ee6ea100f1747916379ef8eeee3c204fdec6@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T163000
-DTEND:20270101T183000
-SUMMARY:Kako je Mambo postal velikan
-LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Kako je Mambo postal velikan je na sporedu Male dvorane Kinod
- vora 1. 1. 2027 ob 16.30. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:168ffa7cacb8abf06ff947d70917c5e0d27de30a@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T180000
-DTEND:20270101T200000
-SUMMARY:Novoletni koncert Orkestra Slovenske filharmonije
-LOCATION:Cankarjev dom\, Gallusova dvorana\, Ljubljana
-DESCRIPTION:Novoletni koncert Orkestra Slovenske filharmonije bo 1. 1. 20
- 27 ob 18.00 v Gallusovi dvorani Cankarjevega doma v Ljubljani. [novoletn
- i koncert\, orkester]
-URL:https://filharmonija.si/en/koncert/new-years-concert/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:663af94d9c7abf19c0cd2ea6bac00d3d825b8f9a@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T190000
-DTEND:20270101T210000
-SUMMARY:Queen Sensation
-LOCATION:Kongresni trg\, Ljubljana
-DESCRIPTION:Queen Sensation nastopijo 1. 1. 2027 ob 19.00 na Kongresnem t
- rgu v Ljubljani. [na prostem\, novoletni program]
-URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
- -ljubljani/glasbeni-program-na-kongresnem-trgu
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:a65832497af0b60a847257ca0ca9d4dcccb8d44d@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T191500
-DTEND:20270101T211500
-SUMMARY:Mož iz protja
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Mož iz protja je na sporedu Kinodvora v Ljubljani 1. 1. 2027
-  ob 19.15. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:09540d980615e99df7c08aaaad76501c66e27b40@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T203000
-DTEND:20270101T223000
-SUMMARY:Planina
-LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora 1. 1. 2027 ob 20
- .30. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:0962ca9fe1fdd8207c5dfbff9624ad2b823c1458@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T213000
-DTEND:20270101T233000
-SUMMARY:Carina / Anonimus / Neki mladci brez imena
-LOCATION:Menza pri koritu\, Ljubljana
-DESCRIPTION:Carina\, Anonimus in Neki mladci brez imena nastopijo 1. 1. 2
- 027 ob 21.30 v Menzi pri koritu v Ljubljani. [neznano]
-URL:https://dogodki-slovenija.si/dogodek/carina-anonimus-neki-mladci-brez
- -imena/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:7935d0ee86b5045701ed0217ba07deec1d08675e@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T213000
-DTEND:20270101T233000
-SUMMARY:Seks in smrt v najstniškem taboru
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Seks in smrt v najstniškem taboru je na sporedu Kinodvora 1.
-  1. 2027 ob 21.30. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:3fb6769ef19c35cc1333a0818950630d4cd553a2@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270101T220000
-DTEND:20270102T000000
-SUMMARY:DJ Vlad
-LOCATION:Gala hala\, Ljubljana
-DESCRIPTION:DJ Vlad nastopi 1. 1. 2027 ob 22.00 v Gala hali v Ljubljani. 
- [klubski večer\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:18d9cc6a86db6ef9d2e576ed254f3aec592c8a14@event-radar
-DTSTAMP:20261231T121755Z
+UID:1f27c5f7e772d06eb33c0c261413582e07473783@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T100000
 DTEND:20270102T120000
-SUMMARY:Otroške delavnice na Starem gradu
+SUMMARY:Otroške delavnice na Starem gradu nad Kamnikom
 LOCATION:Stari grad nad Kamnikom\, Kamnik
 DESCRIPTION:Otroške delavnice bodo 2. 1. 2027 ob 10.00 na Starem gradu n
  ad Kamnikom. [za otroke\, delavnice]
@@ -682,44 +278,22 @@ URL:https://www.domkulture.org/sl/koledar-prireditev
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:45f24618f7682414a78cf0bdea4b5a842d63bedb@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270102T100000
-DTEND:20270102T120000
-SUMMARY:Pingvin in nagajiva zima
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Pingvin in nagajiva zima je na sporedu Kinodvora v Ljubljani 
- 2. 1. 2027 ob 10.00. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:d108a2c97ea3b075c153f1e55a3e7998ed135d37@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270102T132000
-DTEND:20270102T152000
-SUMMARY:Minotaver
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Minotaver je na sporedu Kinodvora v Ljubljani 2. 1. 2027 ob 1
- 3.20. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:faede75087793cec51eed0dfff6ada80c094f7d0@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270102T162000
-DTEND:20270102T182000
-SUMMARY:Počitnice v džungli
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Počitnice v džungli so na sporedu Kinodvora v Ljubljani 2. 
- 1. 2027 ob 16.20. [kino]
-URL:https://www.kinodvor.org/spored/
+UID:4b691f7df9aa65ef54f4ae63c42af599f6acc34d@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270102T163000
+DTEND:20270102T183000
+SUMMARY:Javno vodstvo po razstavi Delci časa: Sodobne arheološke razisk
+ ave
+LOCATION:Mestni muzej Ljubljana\, Ljubljana
+DESCRIPTION:Javno vodstvo po razstavi Delci časa: Sodobne arheološke ra
+ ziskave bo 2. 1. 2027 ob 16.30 v Mestnem muzeju Ljubljana. [vodstvo\, ra
+ zstava]
+URL:https://mgml.si/sl/dogodki/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:4d0f80def5f563ef687f4cae950d399bc1971d09@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T173000
 DTEND:20270102T193000
 SUMMARY:KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)
@@ -727,73 +301,60 @@ LOCATION:Hala Tivoli\, Ljubljana
 DESCRIPTION:KK Perspektiva Ilirija in Zlatorog Laško igrata tekmo Lige O
  TP banka 2. 1. 2027 ob 17.30 v Hali Tivoli v Ljubljani. [košarka\, drž
  avno prvenstvo]
-URL:https://www.sport-ljubljana.si/
+URL:https://www.sport-ljubljana.si/dogodki/
 CATEGORIES:SPORT
 END:VEVENT
 BEGIN:VEVENT
-UID:e3de01b62504dcbdee5e87277d885d21e5b2d961@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270102T180000
-DTEND:20270102T200000
-SUMMARY:Planina
-LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Kinodvora v Ljubljani 2. 1. 2027 ob 18.
- 00. [kino]
-URL:https://www.kinodvor.org/spored/
-CATEGORIES:KULTURA
-END:VEVENT
-BEGIN:VEVENT
-UID:afabd32bf6db239f5ef87cb576961ad36f17429c@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270102T190000
-DTEND:20270102T210000
-SUMMARY:Novoletni koncert Orkestra Slovenske filharmonije
-LOCATION:Cankarjev dom\, Ljubljana
-DESCRIPTION:Novoletni koncert Orkestra Slovenske filharmonije bo 2. 1. 20
- 27 ob 19.00 v Cankarjevem domu v Ljubljani. [novoletni koncert\, orkeste
- r]
-URL:https://www.cd-cc.si/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
 UID:36d85b10280ea43e823d837b0b50d0d902f1591a@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T191500
 DTEND:20270102T211500
 SUMMARY:Kar je treba storiti
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Kar je treba storiti je na sporedu Male dvorane Kinodvora 2. 
- 1. 2027 ob 19.15. [kino]
+DESCRIPTION:Kar je treba storiti je na sporedu Male dvorane Kinodvora v L
+ jubljani 2. 1. 2027 ob 19.15. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:82d9cebffebc13230e44c22807fd5d229fd4188b@event-radar
-DTSTAMP:20261231T121755Z
+UID:083b26dbb9e9af5cd10080c0b2a3527afa660a3e@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T200000
 DTEND:20270102T220000
-SUMMARY:Green Idiot - Green Day Tribute Band
-LOCATION:Orto Bar\, Ljubljana
+SUMMARY:Green Idiot – Green Day Tribute Band
+LOCATION:Orto bar\, Ljubljana
 DESCRIPTION:Green Idiot\, tribute skupina zasedbe Green Day\, nastopi 2. 
- 1. 2027 ob 20.00 v Orto Baru v Ljubljani. [tribute\, rock]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
+ 1. 2027 ob 20.00 v Orto baru v Ljubljani. [tribute\, rock]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
-UID:08c7299a04680ea94574d031e0bddf869e110eb9@event-radar
-DTSTAMP:20261231T121755Z
+UID:2bf91abbb4d1b0c4b451ef4f87a9d01faa29d47d@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T200000
 DTEND:20270102T220000
-SUMMARY:Jazz Club Ljubljanski grad: Slavko Ivančić
+SUMMARY:Noche de Cuba
+LOCATION:Cubana Ljubljana\, Ljubljana
+DESCRIPTION:Večer Noche de Cuba bo 2. 1. 2027 ob 20.00 v lokalu Cubana v
+  Ljubljani. [klubski večer\, neznano]
+URL:https://oazis.app/sorties/ljubljana/janvier-2027
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:5f1f2432d1a69f2eeddd819ca5d9ad566d691cbd@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270102T200000
+DTEND:20270102T220000
+SUMMARY:Slavko Ivančić (Jazz Club Ljubljanski grad)
 LOCATION:Ljubljanski grad\, Skalna dvorana\, Ljubljana
 DESCRIPTION:Slavko Ivančić nastopi v okviru Jazz Cluba Ljubljanski grad
   2. 1. 2027 ob 20.00 v Skalni dvorani. [jazz]
-URL:https://www.ljubljanskigrad.si/sl/dogodki/jazz-club-ljubljanski-grad/
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
 UID:eef228f2fc2c382fefbff4c7cbf11330c22348a0@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270102T201500
 DTEND:20270102T221500
 SUMMARY:Črna kroglica
@@ -804,44 +365,44 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:e66e68d968e55d11d7093f419902fb23a3c4fcf0@event-radar
-DTSTAMP:20261231T121755Z
+UID:ac2941bfeca594c50572b926ffab770e98d77772@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T110000
 DTEND:20270103T130000
-SUMMARY:Črna kroglica (Zajtrk pri Kinodvoru)
+SUMMARY:Črna kroglica
 LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Črna kroglica je v programu Zajtrk pri Kinodvoru na sporedu 
- 3. 1. 2027 ob 11.00 v Ljubljani. [kino]
+DESCRIPTION:Črna kroglica je na sporedu Kinodvora v Ljubljani 3. 1. 2027
+  ob 11.00. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fca1dafd4ea9f4f7dca4a970db8fc2eeff5878@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T113000
 DTEND:20270103T133000
 SUMMARY:Kako je Mambo postal velikan
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
 DESCRIPTION:Kako je Mambo postal velikan je na sporedu Male dvorane Kinod
- vora 3. 1. 2027 ob 11.30. [kino]
+ vora v Ljubljani 3. 1. 2027 ob 11.30. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:a9cf2540f01268ec4c07de7e75ec12f22db55546@event-radar
-DTSTAMP:20261231T121755Z
+UID:6cd5429b8e69f20a2fceaaa92063f6889df56149@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T130000
 DTEND:20270103T150000
-SUMMARY:Cedevita Olimpija : Igokea m:tel (AdmiralBet Liga ABA)
-LOCATION:Arena Stožice\, Ljubljana
+SUMMARY:Cedevita Olimpija : Igokea m:tel (ABA liga)
+LOCATION:Dvorana Stožice\, Ljubljana
 DESCRIPTION:Cedevita Olimpija in Igokea m:tel igrata tekmo lige ABA 3. 1.
-  2027 ob 13.00 v Areni Stožice v Ljubljani. [košarka\, liga ABA]
+  2027 ob 13.00 v dvorani Stožice v Ljubljani. [košarka\, liga ABA]
 URL:https://cedevita.olimpija.com/tekme-cedevita-olimpije/
 CATEGORIES:SPORT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce5e326cb7fadc607dd0e76751d697ae1374dfe@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T145000
 DTEND:20270103T165000
 SUMMARY:Počitnice v džungli
@@ -852,33 +413,34 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:6bd0d935bc5ebf3686f97b08834b560fa3f4825e@event-radar
-DTSTAMP:20261231T121755Z
+UID:fe720988c84c91166a13a050e5127d8fcc458e71@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T150000
 DTEND:20270103T170000
-SUMMARY:HK Olimpija Ljubljana : EC iDM Heat Pumps VSV (ICE Hockey League)
+SUMMARY:HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV (ICE Hockey Leagu
+ e)
 LOCATION:Hala Tivoli\, Ljubljana
-DESCRIPTION:HK Olimpija Ljubljana in EC iDM Heat Pumps VSV igrata tekmo I
- CE Hockey League 3. 1. 2027 ob 15.00 v Hali Tivoli v Ljubljani. [hokej\,
-  mednarodna liga]
-URL:https://www.sport-ljubljana.si/
+DESCRIPTION:HK Olimpija Ljubljana in EC iDM Wärmepumpen VSV igrata tekmo
+  ICE Hockey League 3. 1. 2027 ob 15.00 v Hali Tivoli v Ljubljani. [hokej
+ \, mednarodna liga]
+URL:https://www.sport-ljubljana.si/dogodki/
 CATEGORIES:SPORT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8b0a8895074a15b96a94391c63cc0b597b32ba@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T153000
 DTEND:20270103T173000
 SUMMARY:Planina
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora 3. 1. 2027 ob 15
- .30. [kino]
+DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora v Ljubljani 3. 1
+ . 2027 ob 15.30. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:45655fbfa8426c918d9d4d4fbea00767af16b515@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T163000
 DTEND:20270103T183000
 SUMMARY:Divji konj številka devet
@@ -889,22 +451,48 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:1e5dbb729c7c5aadec27929cbcbaf9b8bc7bf85e@event-radar
-DTSTAMP:20261231T121755Z
+UID:91a88e8186b1b88dcd333c3a3d473b0ce3e38791@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270103T163000
+DTEND:20270103T183000
+SUMMARY:Javno vodstvo po razstavi fotografij Andréja Kertésza\, Lászla
+  Moholy-Nagya in Roberta Cape
+LOCATION:Galerija Jakopič\, Ljubljana
+DESCRIPTION:Javno vodstvo po razstavi fotografij Andréja Kertésza\, Lá
+ szla Moholy-Nagya in Roberta Cape bo 3. 1. 2027 ob 16.30 v Galeriji Jako
+ pič v Ljubljani. [vodstvo\, fotografija]
+URL:https://mgml.si/sl/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:19a08397406bfaea84f9aff12af90a7e21a98008@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T190000
 DTEND:20270103T210000
-SUMMARY:Missa Nativitatis Domini (Orkester Nova akademija in zbor Glasben
- e kapele Jezuitskega kolegija)
-LOCATION:Cerkev sv. Jožefa\, Ljubljana
-DESCRIPTION:Orkester Nova akademija in zbor Glasbene kapele Jezuitskega k
- olegija izvedeta Missa Nativitatis Domini 3. 1. 2027 ob 19.00 v cerkvi s
- v. Jožefa v Ljubljani. [klasična glasba]
-URL:https://nova-akademija.si/dogodki
+SUMMARY:Missa nativitatis Domini (Glasbena kapela Jezuitskega kolegija)
+LOCATION:Ulica Janeza Pavla II. 13\, Ljubljana
+DESCRIPTION:Glasbena kapela Jezuitskega kolegija izvede Missa nativitatis
+  Domini 3. 1. 2027 ob 19.00 na Ulici Janeza Pavla II. 13 v Ljubljani. [k
+ lasična glasba]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
+UID:407bd3817a0f34a3903e8cbbc8ff730814a6574c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270103T190000
+DTEND:20270103T210000
+SUMMARY:Abonma Glasbene kapele - 1. koncert: Missa Nativitatis Domini
+LOCATION:Jezuitska cerkev sv. Jožefa\, Ljubljana
+DESCRIPTION:Prvi koncert Abonmaja Glasbene kapele z deli Missa Nativitati
+ s Domini bo 3. 1. 2027 ob 19.00 v jezuitski cerkvi sv. Jožefa v Ljublja
+ ni. [klasična glasba]
+URL:https://www.mojaobcina.si/ljubljana/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
 UID:80733f8ee53f6af800972e9179823e0333521870@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270103T190000
 DTEND:20270103T210000
 SUMMARY:Fjord
@@ -916,7 +504,7 @@ CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:13cfb2bd9d4cadd8516f42b15619bb56f727fdb9@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T153000
 DTEND:20270104T173000
 SUMMARY:Hotel Alkohol
@@ -928,19 +516,19 @@ CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:4a4bb20ff401fbbebc44eddd67925e8d5fda628f@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T164500
 DTEND:20270104T184500
 SUMMARY:Planina
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora 4. 1. 2027 ob 16
- .45. [kino]
+DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora v Ljubljani 4. 1
+ . 2027 ob 16.45. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:7d5a9841e6bbecfa427ef6c6033ddccb5d5d3262@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T180000
 DTEND:20270104T200000
 SUMMARY:Divje jagode
@@ -951,32 +539,21 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:d65cf6558bc38a270a3ac8ecb04d517bdfc31a78@event-radar
-DTSTAMP:20261231T121755Z
+UID:b1cf04c3cc90717fd4f5348038bc236a6c1fc5f7@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T183000
 DTEND:20270104T203000
-SUMMARY:KK Perspektiva Ilirija : KK Bosna (ABA liga)
+SUMMARY:KK Perspektiva Ilirija : KK Bosna BH Telecom (ABA liga)
 LOCATION:Hala Tivoli\, Ljubljana
-DESCRIPTION:KK Perspektiva Ilirija in KK Bosna igrata tekmo lige ABA 4. 1
- . 2027 ob 18.30 v Hali Tivoli v Ljubljani. [košarka\, liga ABA]
-URL:https://www.sport-ljubljana.si/
+DESCRIPTION:KK Perspektiva Ilirija in KK Bosna BH Telecom igrata tekmo li
+ ge ABA 4. 1. 2027 ob 18.30 v Hali Tivoli v Ljubljani. [košarka\, liga A
+ BA]
+URL:https://www.sport-ljubljana.si/dogodki/
 CATEGORIES:SPORT
 END:VEVENT
 BEGIN:VEVENT
-UID:e7b44887bcbeefc7a8332d2ba1b634f4283dd4b0@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270104T193000
-DTEND:20270104T213000
-SUMMARY:Sakralni abonma: APZ100
-LOCATION:Uršulinska cerkev sv. Trojice\, Ljubljana
-DESCRIPTION:Koncert APZ100 iz Sakralnega abonmaja bo 4. 1. 2027 ob 19.30 
- v uršulinski cerkvi sv. Trojice v Ljubljani. [zborovska glasba]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
 UID:8144a152cddd64f49d660469e1b350b3df0a5d1d@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T193000
 DTEND:20270104T213000
 SUMMARY:Morje
@@ -987,8 +564,21 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
+UID:b62909a1c8b03529add173f3398c76abe51de884@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270104T193000
+DTEND:20270104T213000
+SUMMARY:Otvoritev slikarske razstave Pogledi - razgledi (Unikatna Sanjaln
+ ica)
+LOCATION:Knjižnica Medvode\, Medvode
+DESCRIPTION:Odprtje slikarske razstave Pogledi - razgledi (Unikatna Sanja
+ lnica) bo 4. 1. 2027 ob 19.30 v Knjižnici Medvode. [razstava\, odprtje]
+URL:https://www.mojaobcina.si/medvode/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
 UID:1c767b6cda2a3465b1fe3ee21099052e03d31f57@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T200000
 DTEND:20270104T220000
 SUMMARY:Človek v morju
@@ -999,20 +589,20 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:a52f93a870afec9578af2c8e4a65a792a4068f1b@event-radar
-DTSTAMP:20261231T121755Z
+UID:29f0c79187b07560e42ffd441f2d9871acf66f58@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T200000
 DTEND:20270104T220000
 SUMMARY:Vse sijajne stvari
-LOCATION:Mala Drama\, Litostrojska 56\, Ljubljana
+LOCATION:SNG Drama\, Mala Drama (Litostrojska 56)\, Ljubljana
 DESCRIPTION:Predstava Vse sijajne stvari je na sporedu 4. 1. 2027 ob 20.0
- 0 v Mali Drami v Ljubljani. [gledališče]
-URL:https://www.drama.si/spored/2027-01/
+ 0 v Mali Drami SNG Drama v Ljubljani. [gledališče]
+URL:https://www.drama.si/spored
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:fe8310ed45e0da372ffa085a98b87c3dfa65af43@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270104T201000
 DTEND:20270104T221000
 SUMMARY:Mož iz protja
@@ -1023,20 +613,20 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:f422f35a5bf4a70151ee7e58015a5e3c2f162b82@event-radar
-DTSTAMP:20261231T121755Z
+UID:287cfb86e87ad9be95902fe9f74f7aa1bb90aa8f@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T110000
 DTEND:20270105T130000
-SUMMARY:Vse sijajne stvari (zaključena predstava)
-LOCATION:Mala Drama\, Litostrojska 56\, Ljubljana
-DESCRIPTION:Zaključena predstava Vse sijajne stvari bo 5. 1. 2027 ob 11.
- 00 v Mali Drami v Ljubljani. [gledališče\, zaključena predstava]
-URL:https://www.drama.si/spored/2027-01/
+SUMMARY:Vse sijajne stvari
+LOCATION:SNG Drama\, Mala Drama (Litostrojska 56)\, Ljubljana
+DESCRIPTION:Predstava Vse sijajne stvari je na sporedu 5. 1. 2027 ob 11.0
+ 0 v Mali Drami SNG Drama v Ljubljani. [gledališče]
+URL:https://www.drama.si/spored
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:9c2cc56bfdf77b7c8b356c78006213e3f6ae72a6@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T155000
 DTEND:20270105T175000
 SUMMARY:Črna kroglica
@@ -1048,56 +638,105 @@ CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:c98e6e00fafd561ea33162fdaea1ca3e15903cc4@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T161500
 DTEND:20270105T181500
 SUMMARY:Planina
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora 5. 1. 2027 ob 16
- .15. [kino]
+DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora v Ljubljani 5. 1
+ . 2027 ob 16.15. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:c46b9d94e5a7a2582302f6162ea014b507ac42e4@event-radar
-DTSTAMP:20261231T121755Z
+UID:616be6d86f227edffa83fbc31a56c5f8f1250204@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270105T170000
+DTEND:20270105T190000
+SUMMARY:Bralni klub z Društvom upokojencev Vrhnika
+LOCATION:Društvo upokojencev Vrhnika\, Vrhnika
+DESCRIPTION:Bralni klub z Društvom upokojencev Vrhnika bo 5. 1. 2027 ob 
+ 17.00 v prostorih društva na Vrhniki. [bralni klub]
+URL:https://www.mojaobcina.si/vrhnika/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:2d84c8780e700c4616ac90b6e43543e522360b2b@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270105T170000
+DTEND:20270105T190000
+SUMMARY:Pravljična urica z ustvarjalno delavnico
+LOCATION:Knjižnica Medvode\, Medvode
+DESCRIPTION:Pravljična urica z ustvarjalno delavnico bo 5. 1. 2027 ob 17
+ .00 v Knjižnici Medvode. [za otroke\, delavnice]
+URL:https://www.mojaobcina.si/medvode/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:9e28ffa0a127b8a3cce8fe4c7d3780aed7dc2b1b@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T170000
 DTEND:20270105T190000
 SUMMARY:Snežna kraljica
-LOCATION:Lutkovno gledališče Ljubljana\, Šentjakobski oder\, Ljubljana
+LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
 DESCRIPTION:Predstava Snežna kraljica je na sporedu 5. 1. 2027 ob 17.00 
- na Šentjakobskem odru Lutkovnega gledališča Ljubljana. [za otroke\, l
- utke]
+ v Lutkovnem gledališču Ljubljana. [za otroke\, gledališče]
 URL:https://www.lgl.si/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:2249494023f0d79ea8a331388f31cba097a1fa0b@event-radar
-DTSTAMP:20261231T121755Z
+UID:2e1a0776c815254ffea9e6c1d4be06f3bd905e67@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270105T170000
+DTEND:20270105T190000
+SUMMARY:Strokovno vodstvo z zvočnim performansom po razstavi SNR Tilna S
+ epiča
+LOCATION:Galerija Vžigalica\, Ljubljana
+DESCRIPTION:Strokovno vodstvo z zvočnim performansom po razstavi SNR Til
+ na Sepiča bo 5. 1. 2027 ob 17.00 v Galeriji Vžigalica v Ljubljani. [vo
+ dstvo\, performans]
+URL:https://mgml.si/sl/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:a608830c123ee4a086f9a29a97391ea82c6bb93d@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T190000
 DTEND:20270105T210000
-SUMMARY:Čisto srce (Luči\, kamera\, Bollywood!)
+SUMMARY:Fließgewässer
+LOCATION:PLAC\, Linhartova 43\, Ljubljana
+DESCRIPTION:Glasbeni dogodek Fließgewässer bo 5. 1. 2027 ob 19.00 v pro
+ storu PLAC na Linhartovi 43 v Ljubljani. [neznano]
+URL:https://oazis.app/sorties/ljubljana/janvier-2027
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:6203244d7f3f972e4e6d4d054186df6736d434fd@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270105T190000
+DTEND:20270105T210000
+SUMMARY:Čisto srce
 LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Čisto srce je v programu Luči\, kamera\, Bollywood! na spor
- edu Kinodvora 5. 1. 2027 ob 19.00. [kino\, Bollywood]
+DESCRIPTION:Čisto srce je na sporedu Kinodvora v Ljubljani 5. 1. 2027 ob
+  19.00. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:6e7e3e1bf0957c56680f410767f8c9004e59a985@event-radar
-DTSTAMP:20261231T121755Z
+UID:d0204a9c5f053efcd27febbcc045523e570db915@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T193000
 DTEND:20270105T213000
-SUMMARY:Lolita & Jure Pukl - dancing for you
-LOCATION:Cankarjev dom\, Ljubljana
-DESCRIPTION:Lolita in Jure Pukl s programom dancing for you nastopita 5. 
- 1. 2027 ob 19.30 v Cankarjevem domu v Ljubljani. [koncert]
+SUMMARY:Lolita & Jure Pukl (Cankarjevi torki)
+LOCATION:Cankarjev dom\, Klub CD\, Ljubljana
+DESCRIPTION:Lolita in Jure Pukl nastopita v ciklu Cankarjevi torki 5. 1. 
+ 2027 ob 19.30 v Klubu CD Cankarjevega doma v Ljubljani. [jazz]
 URL:https://cd-cc.si/en
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
 UID:4640be6da0aa21a616c4aecb71570f9337830795@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T193000
 DTEND:20270105T213000
 SUMMARY:Morje
@@ -1108,8 +747,20 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
+UID:9026111070c2ae3ffbcda431503b57cf52dc81d3@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270105T200000
+DTEND:20270105T220000
+SUMMARY:Sozvočja sveta: AUDITE!
+LOCATION:Hostel Celica\, Ljubljana
+DESCRIPTION:Dogodek Sozvočja sveta: AUDITE! bo 5. 1. 2027 ob 20.00 v Hos
+ tlu Celica v Ljubljani. [neznano]
+URL:https://oazis.app/sorties/ljubljana/janvier-2027
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
 UID:32cd7dada812849e31df56298a2423fff5796bae@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270105T200000
 DTEND:20270105T220000
 SUMMARY:Leta
@@ -1120,20 +771,20 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:ed329ea34a290690f122487d7a448ad11ef8f50f@event-radar
-DTSTAMP:20261231T121755Z
+UID:2123bc59151eca0b8e51ed2357e83d37fe2c77c0@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T130000
 DTEND:20270106T150000
-SUMMARY:Vse\, kar je narobe s tabo (Kino v plenicah)
+SUMMARY:Vse\, kar je narobe s tabo
 LOCATION:Kinodvor\, Dvorana\, Ljubljana
-DESCRIPTION:Vse\, kar je narobe s tabo je v programu Kino v plenicah na s
- poredu Kinodvora 6. 1. 2027 ob 13.00. [kino\, za starše z dojenčki]
+DESCRIPTION:Vse\, kar je narobe s tabo je na sporedu Kinodvora v Ljubljan
+ i 6. 1. 2027 ob 13.00. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:8a7d349864596aa4a947f18defc261b6c2a7900a@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T153000
 DTEND:20270106T173000
 SUMMARY:Očetnjava
@@ -1145,19 +796,19 @@ CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:339774b80fdfe217b12af60d75d2c7d55ef4f5b2@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T163000
 DTEND:20270106T183000
 SUMMARY:Planina
 LOCATION:Kinodvor\, Mala dvorana\, Ljubljana
-DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora 6. 1. 2027 ob 16
- .30. [kino]
+DESCRIPTION:Planina je na sporedu Male dvorane Kinodvora v Ljubljani 6. 1
+ . 2027 ob 16.30. [kino]
 URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:19533e6faab78a477b5b6e1e02bac23e500755d4@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T173000
 DTEND:20270106T193000
 SUMMARY:Minotaver
@@ -1169,32 +820,44 @@ CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:499bc633d1c7086512bf9f89f6aac4d7ac7dcea8@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T180000
 DTEND:20270106T200000
 SUMMARY:Galerijski večer: Občutek doma
 LOCATION:Galerija Miha Maleš\, Kamnik
-DESCRIPTION:Galerijski večer Občutek doma bo 6. 1. 2027 ob 18.00 v Gale
- riji Miha Maleš v Kamniku. [galerija]
+DESCRIPTION:Galerijski večer z naslovom Občutek doma bo 6. 1. 2027 ob 1
+ 8.00 v Galeriji Miha Maleš v Kamniku. [galerija]
 URL:https://www.domkulture.org/sl/koledar-prireditev
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:fa545499ae051217f1a495e43f6a8e955b6e7302@event-radar
-DTSTAMP:20261231T121755Z
+UID:5dc9f4d7d0f99c4326cabfde6ea9960f346be36a@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T184000
 DTEND:20270106T204000
-SUMMARY:Gospodovo razglašenje (ženski komorni zbor Vox Annae z gosti)
-LOCATION:Župnijska cerkev Mekinje\, Kamnik
-DESCRIPTION:Ženski komorni zbor Vox Annae z gosti nastopi ob Gospodovem 
- razglašenju 6. 1. 2027 ob 18.40 v župnijski cerkvi v Mekinjah. [zborov
- ska glasba]
+SUMMARY:Koncert ženskega komornega zbora Vox Annae z gosti
+LOCATION:Župnijska cerkev Marijinega vnebovzetja\, Mekinje\, Kamnik
+DESCRIPTION:Ženski komorni zbor Vox Annae z gosti nastopi 6. 1. 2027 ob 
+ 18.40 v župnijski cerkvi Marijinega vnebovzetja v Mekinjah. [zborovska 
+ glasba]
 URL:https://www.domkulture.org/sl/koledar-prireditev
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
+UID:85119dfcaab62bacba96152a55d2c9ee5d2bb821@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270106T193000
+DTEND:20270106T213000
+SUMMARY:Potopis: Jukatan\, Gvatemala in Belize (Janez Mihovec)
+LOCATION:Knjižnica Medvode\, Medvode
+DESCRIPTION:Janez Mihovec predstavi potopis o Jukatanu\, Gvatemali in Bel
+ izeju 6. 1. 2027 ob 19.30 v Knjižnici Medvode. [potopisno predavanje]
+URL:https://www.mojaobcina.si/medvode/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
 UID:814d25215ac77bd4361b7a2ce7fc0e7693ba0c73@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T193000
 DTEND:20270106T213000
 SUMMARY:Romantične duše
@@ -1205,33 +868,20 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:60d415ddbfafb2ce4120fcf3176763673cc17ce6@event-radar
-DTSTAMP:20261231T121755Z
+UID:cd66e1f53ccabdedbd452be0e60e6b570e12d43e@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T200000
 DTEND:20270106T220000
-SUMMARY:Ljubezni čas: 27 pesmi in molitev za mir
-LOCATION:Cankarjev dom\, dvorana Alme Karlin\, Ljubljana
-DESCRIPTION:Dogodek Ljubezni čas: 27 pesmi in molitev za mir bo 6. 1. 20
- 27 ob 20.00 v dvorani Alme Karlin v Cankarjevem domu. [koncert\, neznano
- ]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:b977498e229474454cacc1cf2603f820dfb107bd@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270106T200000
-DTEND:20270106T220000
-SUMMARY:Trojanke (predpremiera)
+SUMMARY:Trojanke
 LOCATION:MGL\, Mala scena\, Ljubljana
-DESCRIPTION:Predpremiera predstave Trojanke bo 6. 1. 2027 ob 20.00 na Mal
- i sceni MGL v Ljubljani. [gledališče\, predpremiera]
+DESCRIPTION:Predstava Trojanke je na sporedu 6. 1. 2027 ob 20.00 na Mali 
+ sceni MGL v Ljubljani. [gledališče]
 URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:39b197257fab9e860c2ae61f6baa41e063879b2b@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270106T203000
 DTEND:20270106T223000
 SUMMARY:Črna kroglica
@@ -1242,72 +892,97 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:00cbd850851b2ec3b77876cb621e38f56bff8564@event-radar
-DTSTAMP:20261231T121755Z
+UID:25de760841e9924cf91c409105686afae0f4f424@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T170000
+DTEND:20270107T190000
+SUMMARY:Četrtkovi koncerti v ljubljanski stolnici
+LOCATION:Stolnica sv. Nikolaja\, Ljubljana
+DESCRIPTION:Koncert iz niza Četrtkovi koncerti bo 7. 1. 2027 ob 17.00 v 
+ stolnici sv. Nikolaja v Ljubljani. [koncertni cikel]
+URL:https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v
+ -ljubljani/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:01c607547eae075cf757addc07d570c82cb5859b@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T170000
+DTEND:20270107T190000
+SUMMARY:Potopis - Kirgizija: S sovjetskim kombijem in konji med gorami
+LOCATION:Cankarjeva knjižnica Vrhnika\, Vrhnika
+DESCRIPTION:Potopisno predavanje o Kirgiziji bo 7. 1. 2027 ob 17.00 v Can
+ karjevi knjižnici Vrhnika. [potopisno predavanje]
+URL:https://www.mojaobcina.si/vrhnika/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:e7ae52d25a0bf1b5114e13f88344d82c426bd800@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T170000
 DTEND:20270107T190000
 SUMMARY:Snežna kraljica
-LOCATION:Lutkovno gledališče Ljubljana\, Šentjakobski oder\, Ljubljana
+LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
 DESCRIPTION:Predstava Snežna kraljica je na sporedu 7. 1. 2027 ob 17.00 
- na Šentjakobskem odru Lutkovnega gledališča Ljubljana. [za otroke\, l
- utke]
+ v Lutkovnem gledališču Ljubljana. [za otroke\, gledališče]
 URL:https://www.lgl.si/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:dcd01d38c6bb2621fbb8c7f0619aa24ac0d1e84a@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270107T180000
-DTEND:20270107T200000
-SUMMARY:Candlelight: Vivaldijevi Štirje letni časi in še več
-LOCATION:Grand Hotel Union Eurostars\, Ljubljana
-DESCRIPTION:Koncert Candlelight z Vivaldijevimi Štirimi letnimi časi bo
-  7. 1. 2027 ob 18.00 v Grand Hotelu Union Eurostars v Ljubljani. [koncer
- t ob svečah\, klasična glasba]
-URL:https://feverup.com/en/ljubljana-slovenija/candlelight
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:bed049175ca88ee0cd9e56132263731aefb6da1b@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270107T190000
-DTEND:20270107T210000
-SUMMARY:Diskoterapija: Rekordman
-LOCATION:Klub K4\, Ljubljana
-DESCRIPTION:Dogodek Diskoterapija: Rekordman bo 7. 1. 2027 ob 19.00 v klu
- bu K4 v Ljubljani. [klubski večer\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:d759e3a5369af15b454e3be3f5ec36ee5383b8e9@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270107T190000
-DTEND:20270107T210000
-SUMMARY:Mladi virtuozi: Kitarski duo Vitja in Maks ter Zala Zarja Mesec
-LOCATION:Križanke\, Viteška dvorana\, Ljubljana
-DESCRIPTION:Kitarski duo Vitja in Maks ter Zala Zarja Mesec nastopijo v o
- kviru Mladih virtuozov 7. 1. 2027 ob 19.00 v Viteški dvorani Križank. 
- [mladi glasbeniki\, klasična glasba]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
-CATEGORIES:GLASBA
-END:VEVENT
-BEGIN:VEVENT
-UID:e0e4ee27401d4d83d99d375bea8de6db5c1e4780@event-radar
-DTSTAMP:20261231T121755Z
-DTSTART:20270107T193000
-DTEND:20270107T213000
-SUMMARY:¡Uno\, dos\, tres... mambo! (Grex Symphoniacorum)
-LOCATION:null\, Ljubljana
-DESCRIPTION:Dogodek ¡Uno\, dos\, tres... mambo! (Grex Symphoniacorum) je
-  napovedan 7. 1. 2027 ob 19.30 v Ljubljani\; prizorišče ni navedeno. [
- koncert\, neznano]
-URL:https://filharmonija.si/en/concerts/program/?view=list
+UID:18d3aaab1179d99cfbab156ccc3ddad9222852dd@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T170000
+DTEND:20270107T190000
+SUMMARY:Vodstvo po razstavi Strip Core 8926 s kuratorkama
+LOCATION:Mestna galerija Ljubljana\, Ljubljana
+DESCRIPTION:Vodstvo po razstavi Strip Core 8926 s kuratorkama bo 7. 1. 20
+ 27 ob 17.00 v Mestni galeriji Ljubljana. [vodstvo\, strip]
+URL:https://mgml.si/sl/dogodki/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
+UID:727607852f6eea47f10c9bb8443a4181594d786e@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T180000
+DTEND:20270107T200000
+SUMMARY:Candlelight: Vivaldijevi Štirje letni časi in več
+LOCATION:Grand Hotel Union Eurostars\, Ljubljana
+DESCRIPTION:Koncert Candlelight z Vivaldijevimi Štirimi letnimi časi in
+  drugimi deli bo 7. 1. 2027 ob 18.00 v Grand Hotelu Union Eurostars v Lj
+ ubljani. [koncert ob svečah]
+URL:https://allevents.in/ljubljana/concerts
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:7cfd0d1d1e8ebf1f5b6b59a117dfdbbace527cc3@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T190000
+DTEND:20270107T210000
+SUMMARY:Mladi virtuozi: Vitja & Maks (kitarski duo)\, Zala Zarja Mesec (h
+ armonika)
+LOCATION:Križanke\, Viteška dvorana\, Ljubljana
+DESCRIPTION:V ciklu Mladi virtuozi nastopijo kitarski duo Vitja & Maks in
+  harmonikarka Zala Zarja Mesec 7. 1. 2027 ob 19.00 v Viteški dvorani Kr
+ ižank v Ljubljani. [klasična glasba\, mladi glasbeniki]
+URL:https://oazis.app/sorties/ljubljana/janvier-2027
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:18c738f5cd425923f6950d350a2e3a3b305c683b@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T193000
+DTEND:20270107T213000
+SUMMARY:¡Uno\, dos\, tres... mambo! (Grex Symphoniacorum)
+LOCATION:Slovenska filharmonija\, Dvorana Marjana Kozine\, Ljubljana
+DESCRIPTION:Grex Symphoniacorum izvede koncert ¡Uno\, dos\, tres... mamb
+ o! 7. 1. 2027 ob 19.30 v Dvorani Marjana Kozine Slovenske filharmonije v
+  Ljubljani. [orkester]
+URL:https://filharmonija.si/en/concerts/program/?view=list
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
 UID:eb273066441fa292edb0cab52309da6af101a676@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T193000
 DTEND:20270107T213000
 SUMMARY:Morje
@@ -1318,32 +993,45 @@ URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:18c2c0ce348e53a368f9dde6aadb7c8b21eab52e@event-radar
-DTSTAMP:20261231T121755Z
+UID:8a44ca7301f19206e83b688388aa48e1255fd02f@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T200000
 DTEND:20270107T220000
-SUMMARY:MetalRock Academy Koncert
-LOCATION:Orto Bar\, Ljubljana
-DESCRIPTION:Koncert MetalRock Academy bo 7. 1. 2027 ob 20.00 v Orto Baru 
- v Ljubljani. [rock\, neznano]
-URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
+SUMMARY:MetalRock Academy koncert
+LOCATION:Orto bar\, Ljubljana
+DESCRIPTION:Koncert MetalRock Academy bo 7. 1. 2027 ob 20.00 v Orto baru 
+ v Ljubljani. [rock\, mladi glasbeniki]
+URL:https://dogodki.kulturnik.si/?q=koncert
 CATEGORIES:GLASBA
 END:VEVENT
 BEGIN:VEVENT
-UID:fd6624e53e3fd5e531975b2ed8d30d481b74f49f@event-radar
-DTSTAMP:20261231T121755Z
+UID:6dcd67706145b9ea8d3011066bbcd78d4e4e2f14@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T200000
 DTEND:20270107T220000
-SUMMARY:Trojanke (premiera)
+SUMMARY:Oliver Frljić: Preklet naj bo izdajalec svoje domovine!
+LOCATION:\, Ljubljana
+DESCRIPTION:Predstava Preklet naj bo izdajalec svoje domovine! Oliverja F
+ rljića je na sporedu 7. 1. 2027 ob 20.00 v Ljubljani\; prizorišče ni 
+ navedeno. [gledališče\, neznano]
+URL:https://napovednik.com/gledalisce
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f1ee7109e9cf9f308580092e6fcb355b30985c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T200000
+DTEND:20270107T220000
+SUMMARY:Trojanke
 LOCATION:MGL\, Mala scena\, Ljubljana
-DESCRIPTION:Premiera predstave Trojanke bo 7. 1. 2027 ob 20.00 na Mali sc
- eni MGL v Ljubljani. [gledališče\, premiera]
+DESCRIPTION:Predstava Trojanke je na sporedu 7. 1. 2027 ob 20.00 na Mali 
+ sceni MGL v Ljubljani. [gledališče]
 URL:https://www.mgl.si/sl/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
 UID:34ce7c5a74e21a1ce7fb7d54ab5b56adac9f40cf@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T200000
 DTEND:20270107T220000
 SUMMARY:Zgodilo se bo nocoj
@@ -1354,28 +1042,423 @@ URL:https://www.kinodvor.org/spored/
 CATEGORIES:KULTURA
 END:VEVENT
 BEGIN:VEVENT
-UID:c41d929e0572a71ca5ddf19dbf54fbe97c29d47e@event-radar
-DTSTAMP:20261231T121755Z
+UID:77cc73b35a49432f4afa27de5ab3e8a247968ab6@event-radar
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T201500
 DTEND:20270107T221500
-SUMMARY:ACH Volley : Galatasaray Madeş Istanbul (CEV Liga prvakov)
+SUMMARY:ACH Volley Ljubljana : Galatasaray Istanbul (CEV Liga prvakov)
 LOCATION:Hala Tivoli\, Ljubljana
-DESCRIPTION:ACH Volley in Galatasaray Madeş Istanbul igrata tekmo odbojk
- arske lige prvakov CEV 7. 1. 2027 ob 20.15 v Hali Tivoli v Ljubljani. [o
- dbojka\, liga prvakov\, mednarodna tekma]
+DESCRIPTION:ACH Volley Ljubljana in Galatasaray Istanbul igrata odbojkars
+ ko tekmo Lige prvakov CEV 7. 1. 2027 ob 20.15 v Hali Tivoli v Ljubljani.
+  [odbojka\, liga prvakov\, mednarodni tekmec]
 URL:https://ach-volley.si/en/schedule-results
 CATEGORIES:SPORT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3e7bb3ba6f9c1a32acae912f5bc3327d8edb6f@event-radar
-DTSTAMP:20261231T121755Z
+DTSTAMP:20270102T173724Z
 DTSTART:20270107T203000
 DTEND:20270107T223000
 SUMMARY:Candlelight: Queen vs. ABBA
 LOCATION:Grand Hotel Union Eurostars\, Ljubljana
 DESCRIPTION:Koncert Candlelight: Queen vs. ABBA bo 7. 1. 2027 ob 20.30 v 
  Grand Hotelu Union Eurostars v Ljubljani. [koncert ob svečah]
-URL:https://feverup.com/en/ljubljana-slovenija/candlelight
+URL:https://allevents.in/ljubljana/concerts
 CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:a80dee70e38588c5ccfaa575de28b1bc92f9c4c9@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270107T210000
+DTEND:20270107T230000
+SUMMARY:JazzKlub Mezzoforte: freestyle karaoke & jam session
+LOCATION:PLAC\, Linhartova 43\, Ljubljana
+DESCRIPTION:JazzKlub Mezzoforte pripravlja freestyle karaoke in jam sessi
+ on 7. 1. 2027 ob 21.00 v prostoru PLAC na Linhartovi 43 v Ljubljani. [ja
+ m session]
+URL:https://oazis.app/sorties/ljubljana/janvier-2027
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a7ffbf80a6a4d4249176a9ed6dd291e4dbea5a@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T110000
+DTEND:20270108T130000
+SUMMARY:Tutti (komorni godalni orkester Akademije za glasbo\, Dan Zhu)
+LOCATION:Akademija za glasbo\, Ljubljana
+DESCRIPTION:Komorni godalni orkester Akademije za glasbo in Dan Zhu nasto
+ pijo na koncertu Tutti 8. 1. 2027 ob 11.00 na Akademiji za glasbo v Ljub
+ ljani. [klasična glasba]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:61f7f451613ca354ee8db5890a9e52c550d9f822@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T140000
+DTEND:20270108T160000
+SUMMARY:Tovarišice v krogu
+LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
+DESCRIPTION:Tovarišice v krogu so na sporedu 8. 1. 2027 ob 14.00 v Lutko
+ vnem gledališču Ljubljana. [gledališče]
+URL:https://www.lgl.si/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d0a2360512f24e57020ee4366eec9bff881fbd@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T180000
+DTEND:20270108T200000
+SUMMARY:Candlelight: Coldplay in Imagine Dragons
+LOCATION:Grand Hotel Union Eurostars\, Ljubljana
+DESCRIPTION:Koncert Candlelight z glasbo Coldplay in Imagine Dragons bo 8
+ . 1. 2027 ob 18.00 v Grand Hotelu Union Eurostars v Ljubljani. [koncert 
+ ob svečah]
+URL:https://allevents.in/ljubljana/concerts
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:651a7ca79ce7b8d9bda7960561b0ee59f8244692@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T190000
+DTEND:20270108T210000
+SUMMARY:Kino Svoboda: Vse\, kar je narobe s tabo
+LOCATION:Kulturni dom Medvode\, Medvode
+DESCRIPTION:Kino Svoboda predvaja Vse\, kar je narobe s tabo 8. 1. 2027 o
+ b 19.00 v Kulturnem domu Medvode. [kino]
+URL:https://www.mojaobcina.si/medvode/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:59428e7d9ead67c3bf8fbfaa27d5e327361d6448@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T190000
+DTEND:20270108T210000
+SUMMARY:Odprtje razstave: Vianney Lefebvre - 10 let v Sloveniji
+LOCATION:Mladinski center Klub Jedro\, Medvode
+DESCRIPTION:Odprtje razstave Vianney Lefebvre - 10 let v Sloveniji bo 8. 
+ 1. 2027 ob 19.00 v Mladinskem centru Klub Jedro v Medvodah. [razstava\, 
+ odprtje]
+URL:https://www.mojaobcina.si/medvode/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:9f87fb6efb336b66babd7a5d048ce14fa24242a7@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T193000
+DTEND:20270108T213000
+SUMMARY:Januarska koncertna matineja: lars from norway\, Suicide by Choic
+ e\, Kresničke
+LOCATION:Mladinski center Kotlovnica\, Kamnik
+DESCRIPTION:Na januarski koncertni matineji nastopijo lars from norway\, 
+ Suicide by Choice in Kresničke 8. 1. 2027 ob 19.30 v Mladinskem centru 
+ Kotlovnica v Kamniku. [koncert v živo]
+URL:https://www.domkulture.org/sl/koledar-prireditev
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:682733be9372fd8f9cc43130290f1444326af708@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T193000
+DTEND:20270108T213000
+SUMMARY:Skozi Pisendlovo prizmo (Orkester Slovenske filharmonije\, Shunsk
+ e Sato)
+LOCATION:Slovenska filharmonija\, Dvorana Marjana Kozine\, Ljubljana
+DESCRIPTION:Orkester Slovenske filharmonije in Shunske Sato nastopijo na 
+ koncertu Skozi Pisendlovo prizmo 8. 1. 2027 ob 19.30 v Dvorani Marjana K
+ ozine v Ljubljani. [mednarodni izvajalec\, klasična glasba]
+URL:https://filharmonija.si/en/concerts/program/?view=list
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:c026e3b0691d3334c15a47a9f5ce823035a8d4c8@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T200000
+DTEND:20270108T220000
+SUMMARY:Koala Voice
+LOCATION:Jazz Club Ljubljanski grad\, Ljubljana
+DESCRIPTION:Koala Voice nastopijo 8. 1. 2027 ob 20.00 v Jazz Clubu Ljublj
+ anski grad. [koncert v živo]
+URL:https://allevents.in/ljubljana/concerts
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:c225c27c8c2dcb3b98b951e05443e12c727fb1bf@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T200000
+DTEND:20270108T220000
+SUMMARY:Nemeček (HR)\, Plesni (SI)
+LOCATION:Gala hala\, Metelkova\, Ljubljana
+DESCRIPTION:Nemeček (HR) in Plesni (SI) nastopita 8. 1. 2027 ob 20.00 v 
+ Gala hali na Metelkovi v Ljubljani. [mednarodni izvajalec\, koncert v ž
+ ivo]
+URL:https://balkanrock.com/kalendar/nemecek-hr-plesni-ljubljana-gala-hala
+ -metelkova-08-01-2027/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:60a958d01081ddbdc142d87d17550deded953fa7@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T200000
+DTEND:20270108T220000
+SUMMARY:Slauc in Band
+LOCATION:Orto bar\, Ljubljana
+DESCRIPTION:Slauc in Band nastopijo 8. 1. 2027 ob 20.00 v Orto baru v Lju
+ bljani. [rock]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:93087b96db1e06cbd1cead0a3186c043fbaa3950@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T200000
+DTEND:20270108T220000
+SUMMARY:Oliver Frljić: Preklet naj bo izdajalec svoje domovine!
+LOCATION:\, Ljubljana
+DESCRIPTION:Predstava Preklet naj bo izdajalec svoje domovine! Oliverja F
+ rljića je na sporedu 8. 1. 2027 ob 20.00 v Ljubljani\; prizorišče ni 
+ navedeno. [gledališče\, neznano]
+URL:https://napovednik.com/gledalisce
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:3c420430b9c65efdc38710da668984c205f01e4c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270108T200000
+DTEND:20270108T220000
+SUMMARY:KK Perspektiva Ilirija : KK Zadar (ABA liga)
+LOCATION:Hala Tivoli\, Ljubljana
+DESCRIPTION:KK Perspektiva Ilirija in KK Zadar igrata tekmo lige ABA 8. 1
+ . 2027 ob 20.00 v Hali Tivoli v Ljubljani. [košarka\, liga ABA]
+URL:https://www.sport-ljubljana.si/dogodki/
+CATEGORIES:SPORT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2916bc557ddcecc36f9593869db1aadd842f95e@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:13. mednarodni odbojkarski turnir Ljubljana Open 2027 (9.-10. jan
+ uar)
+LOCATION:\, Ljubljana
+DESCRIPTION:13. mednarodni odbojkarski turnir Ljubljana Open 2027 bo 9. i
+ n 10. 1. 2027 v Ljubljani. Ura in prizorišče nista navedena. [odbojka\
+ , mednarodni turnir\, neznano]
+URL:https://www.volleyballjubljana.si/tabor-tekmovanja.html
+CATEGORIES:SPORT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a56355e05340b3ee62a06497c599cdefde3275@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Siliko Vrhnika Mkeršmanc : KMN Benedikt - Vitomarci (futsal U17 
+ SFL)
+LOCATION:Športna dvorana pri OŠ Antona Martina Slomška\, Vrhnika
+DESCRIPTION:Siliko Vrhnika Mkeršmanc in KMN Benedikt - Vitomarci igrata 
+ tekmo futsal U17 SFL 9. 1. 2027 v športni dvorani pri OŠ Antona Martin
+ a Slomška na Vrhniki. Ura ni navedena. [futsal\, mladinska tekma\, nezn
+ ano]
+URL:https://www.nzs.si/futsal
+CATEGORIES:SPORT
+END:VEVENT
+BEGIN:VEVENT
+UID:27d9b615d8f369f7adbb6e61077b1f2bad9d8a83@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T100000
+DTEND:20270109T120000
+SUMMARY:Otroške delavnice na Starem gradu nad Kamnikom
+LOCATION:Stari grad nad Kamnikom\, Kamnik
+DESCRIPTION:Otroške delavnice bodo 9. 1. 2027 ob 10.00 na Starem gradu n
+ ad Kamnikom. [za otroke\, delavnice]
+URL:https://www.domkulture.org/sl/koledar-prireditev
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:c856f454f549f02393c75d3cdc92deb669279995@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T100000
+DTEND:20270109T120000
+SUMMARY:Pingvin in nagajiva zima
+LOCATION:Kinodvor\, Dvorana\, Ljubljana
+DESCRIPTION:Pingvin in nagajiva zima je na sporedu Kinodvora v Ljubljani 
+ 9. 1. 2027 ob 10.00. [kino]
+URL:https://www.kinodvor.org/spored/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:a7e84f95c09e00ee014f01954e680ea49d1203fc@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T110000
+DTEND:20270109T130000
+SUMMARY:Snežna kraljica
+LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
+DESCRIPTION:Predstava Snežna kraljica je na sporedu 9. 1. 2027 ob 11.00 
+ v Lutkovnem gledališču Ljubljana. [za otroke\, gledališče]
+URL:https://www.lgl.si/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb1253e0e16146fb52a6f54364ef7176b427a7a@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T163000
+DTEND:20270109T183000
+SUMMARY:Javno vodstvo po razstavi Delci časa: Sodobne arheološke razisk
+ ave
+LOCATION:Mestni muzej Ljubljana\, Ljubljana
+DESCRIPTION:Javno vodstvo po razstavi Delci časa: Sodobne arheološke ra
+ ziskave bo 9. 1. 2027 ob 16.30 v Mestnem muzeju Ljubljana. [vodstvo\, ra
+ zstava]
+URL:https://mgml.si/sl/dogodki/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:eed38843b3d21a9180e5b921e7358b4db33376d7@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T163000
+DTEND:20270109T183000
+SUMMARY:Moj prijatelj Barry
+LOCATION:Kinodvor\, Dvorana\, Ljubljana
+DESCRIPTION:Moj prijatelj Barry je na sporedu Kinodvora v Ljubljani 9. 1.
+  2027 ob 16.30. [kino]
+URL:https://www.kinodvor.org/spored/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:4d03d248e097078fe4dca43ce201dc5a711b6b0e@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T170000
+DTEND:20270109T190000
+SUMMARY:38. novoletni koncert 2027
+LOCATION:Cankarjev dom Vrhnika\, Vrhnika
+DESCRIPTION:38. novoletni koncert bo 9. 1. 2027 ob 17.00 v Cankarjevem do
+ mu Vrhnika. [novoletni koncert\, tradicionalno]
+URL:https://www.mojekarte.si/si/38-novoletni-koncert-2027/vstopnice-12390
+ 88.html
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:a4966ab9486bedc91a9aa7aa1f557b9b0e1665e8@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T170000
+DTEND:20270109T190000
+SUMMARY:Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (druži
+ nski muzikal)
+LOCATION:Cankarjev dom\, Ljubljana
+DESCRIPTION:Družinski muzikal Urška in povodni mož avtorjev Andreja Ro
+ zmana Roze in Janeza Dovča bo 9. 1. 2027 ob 17.00 v Cankarjevem domu v 
+ Ljubljani. [za družine\, muzikal]
+URL:https://www.cd-cc.si/kultura/glasba
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:03685472943f344440e32af4cdea158eda6dbbcb@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T170000
+DTEND:20270109T190000
+SUMMARY:ACH Volley Ljubljana : OK i-Vent Maribor (državno prvenstvo)
+LOCATION:Hala Tivoli\, Ljubljana
+DESCRIPTION:ACH Volley Ljubljana in OK i-Vent Maribor igrata tekmo držav
+ nega prvenstva v odbojki 9. 1. 2027 ob 17.00 v Hali Tivoli v Ljubljani. 
+ [odbojka\, državno prvenstvo]
+URL:https://ach-volley.si/en/schedule-results
+CATEGORIES:SPORT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3904bcc53cfd4db2af318fb474fd3ce3cdfc18b@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T170000
+DTEND:20270109T190000
+SUMMARY:Calcit Volley II : Vital Ljubljana II (odbojka\, ženske)
+LOCATION:OŠ Toma Brejca\, Kamnik
+DESCRIPTION:Ženski ekipi Calcit Volley II in Vital Ljubljana II igrata o
+ dbojkarsko tekmo 9. 1. 2027 ob 17.00 na OŠ Toma Brejca v Kamniku. [odbo
+ jka\, ženske]
+URL:https://www.calcitvolley.si/tekme-v-zivo/
+CATEGORIES:SPORT
+END:VEVENT
+BEGIN:VEVENT
+UID:be0b0483e79ad3a818990370b28c0bbf86d59cbf@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T180000
+DTEND:20270109T200000
+SUMMARY:Tovarišice v krogu
+LOCATION:Lutkovno gledališče Ljubljana\, Ljubljana
+DESCRIPTION:Tovarišice v krogu so na sporedu 9. 1. 2027 ob 18.00 v Lutko
+ vnem gledališču Ljubljana. [gledališče]
+URL:https://www.lgl.si/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:9233e8afbfe3a62ce0bcfd291cfcdc6e72e115a9@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T190000
+DTEND:20270109T210000
+SUMMARY:Božični koncert ŽPZ Biser (Polje)
+LOCATION:Ljubljana Polje\, Ljubljana
+DESCRIPTION:Božični koncert ŽPZ Biser bo 9. 1. 2027 ob 19.00 v Ljublja
+ ni Polju. [zborovska glasba]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:7bdf0c151f211983fcd341873f225dbdbe147c40@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T190000
+DTEND:20270109T210000
+SUMMARY:Let nad kukavičjim gnezdom
+LOCATION:Društveni dom Mekinje\, Kamnik
+DESCRIPTION:Let nad kukavičjim gnezdom je na sporedu 9. 1. 2027 ob 19.00
+  v Društvenem domu Mekinje v Kamniku. [predstava]
+URL:https://www.domkulture.org/sl/koledar-prireditev
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:f4cb620dea1ed66f8c8ecd67fae3e0e2443737b4@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T193000
+DTEND:20270109T213000
+SUMMARY:Morje
+LOCATION:MGL\, Veliki oder\, Ljubljana
+DESCRIPTION:Predstava Morje je na sporedu 9. 1. 2027 ob 19.30 na Velikem 
+ odru MGL v Ljubljani. [gledališče]
+URL:https://www.mgl.si/sl/spored/
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb10efc15b2000b23c493cedfd702636187be28@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T200000
+DTEND:20270109T220000
+SUMMARY:Bliss (Muse tribute)
+LOCATION:Orto bar\, Ljubljana
+DESCRIPTION:Bliss\, tribute skupina zasedbe Muse\, nastopi 9. 1. 2027 ob 
+ 20.00 v Orto baru v Ljubljani. [tribute\, rock]
+URL:https://dogodki-slovenija.si/en/events/ljubljana/concerts/
+CATEGORIES:GLASBA
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b10ff2837a1b28f0d3f15ca442cefd2dc11c15@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T200000
+DTEND:20270109T220000
+SUMMARY:changes
+LOCATION:SNG Drama\, Veliki oder (Litostrojska 56)\, Ljubljana
+DESCRIPTION:changes je na sporedu 9. 1. 2027 ob 20.00 na Velikem odru SNG
+  Drama na Litostrojski 56 v Ljubljani. [gledališče]
+URL:https://www.drama.si/spored
+CATEGORIES:KULTURA
+END:VEVENT
+BEGIN:VEVENT
+UID:b8555626a5a8282270843877ae52070b7692971c@event-radar
+DTSTAMP:20270102T173724Z
+DTSTART:20270109T200000
+DTEND:20270109T220000
+SUMMARY:Trojanke
+LOCATION:MGL\, Mala scena\, Ljubljana
+DESCRIPTION:Predstava Trojanke je na sporedu 9. 1. 2027 ob 20.00 na Mali 
+ sceni MGL v Ljubljani. [gledališče]
+URL:https://www.mgl.si/sl/spored/
+CATEGORIES:KULTURA
 END:VEVENT
 END:VCALENDAR

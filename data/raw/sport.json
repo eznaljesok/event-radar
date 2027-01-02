@@ -1,8 +1,117 @@
 [
-  {"naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)", "datum": "2027-01-02", "ura": "17:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "kategorija": "sport", "viri": ["https://www.sport-ljubljana.si/", "https://www.flashscore.com/basketball/slovenia/liga-otp-banka/"]},
-  {"naslov": "Cedevita Olimpija : Igokea m:tel (AdmiralBet Liga ABA)", "datum": "2027-01-03", "ura": "13:00", "prizorisce": "Arena Stožice", "kraj": "Ljubljana", "kategorija": "sport", "viri": ["https://cedevita.olimpija.com/tekme-cedevita-olimpije/", "https://www.sport-ljubljana.si/"]},
-  {"naslov": "HK Olimpija Ljubljana : EC iDM Heat Pumps VSV (ICE Hockey League)", "datum": "2027-01-03", "ura": "15:00", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "kategorija": "sport", "viri": ["https://www.sport-ljubljana.si/", "https://www.stubhub.com/sg/hk-olimpija-ljubljana-ljubljana-tickets-1-3-2027/event/161704616/"]},
-  {"naslov": "KK Perspektiva Ilirija : KK Bosna (ABA liga)", "datum": "2027-01-04", "ura": "18:30", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "kategorija": "sport", "viri": ["https://www.sport-ljubljana.si/"]},
-  {"naslov": "Kansai Helios Domžale : Krka (Liga OTP banka)", "datum": "2027-01-06", "ura": "18:00", "prizorisce": "ŠD Domžale", "kraj": "Domžale", "kategorija": "sport", "viri": ["https://dogodki-slovenija.si/dogodki/domzale/sport/", "https://www.flashscore.com/basketball/slovenia/liga-otp-banka/"]},
-  {"naslov": "ACH Volley : Galatasaray Madeş Istanbul (CEV Liga prvakov)", "datum": "2027-01-07", "ura": "20:15", "prizorisce": "Hala Tivoli", "kraj": "Ljubljana", "kategorija": "sport", "viri": ["https://ach-volley.si/en/schedule-results", "https://www.sport-ljubljana.si/"]}
+  {
+    "naslov": "KK Perspektiva Ilirija : Zlatorog Laško (Liga OTP banka)",
+    "datum": "2027-01-02",
+    "ura": "17:30",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "Cedevita Olimpija : Igokea m:tel (ABA liga)",
+    "datum": "2027-01-03",
+    "ura": "13:00",
+    "prizorisce": "Dvorana Stožice",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://cedevita.olimpija.com/tekme-cedevita-olimpije/",
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "HK Olimpija Ljubljana : EC iDM Wärmepumpen VSV (ICE Hockey League)",
+    "datum": "2027-01-03",
+    "ura": "15:00",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/",
+      "https://oazis.app/en/event/olimpija-ljubljana-ec-idm-warmepumpen-vsv-ljubljana"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "KK Perspektiva Ilirija : KK Bosna BH Telecom (ABA liga)",
+    "datum": "2027-01-04",
+    "ura": "18:30",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/",
+      "https://www.aba-liga.com/match/140/26/1/Preview"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "ACH Volley Ljubljana : Galatasaray Istanbul (CEV Liga prvakov)",
+    "datum": "2027-01-07",
+    "ura": "20:15",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://ach-volley.si/en/schedule-results",
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "KK Perspektiva Ilirija : KK Zadar (ABA liga)",
+    "datum": "2027-01-08",
+    "ura": "20:00",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "ACH Volley Ljubljana : OK i-Vent Maribor (državno prvenstvo)",
+    "datum": "2027-01-09",
+    "ura": "17:00",
+    "prizorisce": "Hala Tivoli",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://ach-volley.si/en/schedule-results",
+      "https://www.sport-ljubljana.si/dogodki/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "Calcit Volley II : Vital Ljubljana II (odbojka, ženske)",
+    "datum": "2027-01-09",
+    "ura": "17:00",
+    "prizorisce": "OŠ Toma Brejca",
+    "kraj": "Kamnik",
+    "viri": [
+      "https://www.calcitvolley.si/tekme-v-zivo/"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "Siliko Vrhnika Mkeršmanc : KMN Benedikt - Vitomarci (futsal U17 SFL)",
+    "datum": "2027-01-09",
+    "ura": null,
+    "prizorisce": "Športna dvorana pri OŠ Antona Martina Slomška",
+    "kraj": "Vrhnika",
+    "viri": [
+      "https://www.nzs.si/futsal"
+    ],
+    "kategorija": "sport"
+  },
+  {
+    "naslov": "13. mednarodni odbojkarski turnir Ljubljana Open 2027 (9.-10. januar)",
+    "datum": "2027-01-09",
+    "ura": null,
+    "prizorisce": "",
+    "kraj": "Ljubljana",
+    "viri": [
+      "https://www.volleyballjubljana.si/tabor-tekmovanja.html"
+    ],
+    "kategorija": "sport"
+  }
 ]

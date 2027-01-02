@@ -1,44 +1,328 @@
 [
-  {"naslov":"Silvestrovanje za otroke na Kongresnem trgu","datum":"2026-12-31","ura":"16:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/","https://slo24.si/silvestrovanje-na-prostem-2026-program/"],"kategorija":"glasba"},
-  {"naslov":"Četrtkovi koncerti v ljubljanski stolnici: Božične melodije","datum":"2026-12-31","ura":"17:00","prizorisce":"Stolnica sv. Nikolaja","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Seks, droge & klasika","datum":"2026-12-31","ura":"18:00","prizorisce":"Kulturni dom Franca Bernika","kraj":"Domžale","viri":["https://dogodki-slovenija.si/dogodki/domzale/"],"kategorija":"glasba"},
-  {"naslov":"New Year's Eve party with New Casino Band","datum":"2026-12-31","ura":"18:00","prizorisce":"The Place","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Isimangaliso","datum":"2026-12-31","ura":"19:00","prizorisce":"Cankarjev dom","kraj":"Ljubljana","viri":["https://cd-cc.si/en","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Isimangaliso","datum":"2026-12-31","ura":"19:30","prizorisce":"Cankarjev dom","kraj":"Ljubljana","viri":["https://www.cd-cc.si/"],"kategorija":"glasba"},
-  {"naslov":"Raubarji in Manca Špik","datum":"2026-12-31","ura":"20:30","prizorisce":"Pogačarjev trg","kraj":"Ljubljana","viri":["https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/","https://slo24.si/silvestrovanje-na-prostem-2026-program/"],"kategorija":"glasba"},
-  {"naslov":"Lea Sirk in Samuel Lucas","datum":"2026-12-31","ura":"21:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/","https://www.zurnal24.si/slovenija/ljubljana-praznicni-program-december-2026-koncerti-468718"],"kategorija":"glasba"},
-  {"naslov":"Eva Boto z bendom, gost Rok Piletič","datum":"2026-12-31","ura":"21:00","prizorisce":"Mestni trg","kraj":"Ljubljana","viri":["https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/","https://www.zurnal24.si/slovenija/ljubljana-praznicni-program-december-2026-koncerti-468718"],"kategorija":"glasba"},
-  {"naslov":"Noctiferia, Koala Voice, Klemen Klemen","datum":"2026-12-31","ura":"21:00","prizorisce":"Trg francoske revolucije","kraj":"Ljubljana","viri":["https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/","https://slo24.si/silvestrovanje-na-prostem-2026-program/"],"kategorija":"glasba"},
-  {"naslov":"Zoričin Disco Jump into 2027","datum":"2026-12-31","ura":"20:00","prizorisce":"Zorica Bar","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Akaj b2b Nitz / Nitram / Mila & Ziza / 93kb / Blagch & Senč","datum":"2026-12-31","ura":"21:00","prizorisce":"Kader / Lunapark","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Silvestrovanje s Firbci","datum":"2026-12-31","ura":"22:00","prizorisce":"Šotor ZaŽivi december pri Tržnem prostoru","kraj":"Domžale","viri":["https://domzalske-novice.si/silvestrovanje-v-domzalah-2026-skupaj-v-novo-leto/","https://dogodki-slovenija.si/dogodki/domzale/"],"kategorija":"glasba"},
-  {"naslov":"Silvestrovanje na prostem s skupino TT band","datum":"2026-12-31","ura":"22:00","prizorisce":"Glavni trg (Mestni oder)","kraj":"Kamnik","viri":["https://www.kamnik.si/objava/1423434","https://www.domkulture.org/sl/koledar-prireditev"],"kategorija":"glasba"},
-  {"naslov":"Silvestrovanje z Ines Erbus","datum":"2026-12-31","ura":"22:00","prizorisce":"Športni park Vrhnika","kraj":"Vrhnika","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/veseli-december-na-vrhniki","https://www.slovenski-prazniki.si/silvestrovanje-2026-ljubljana-ognjemet/"],"kategorija":"glasba"},
-  {"naslov":"EXOTICA NYE 2026 (Afro House & Latin House)","datum":"2026-12-31","ura":"22:00","prizorisce":"Cvetličarna","kraj":"Ljubljana","viri":["https://allevents.in/ljubljana/concerts","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"New Year's Eve 31.12 @Cirkus","datum":"2026-12-31","ura":"22:00","prizorisce":"Klub Cirkus","kraj":"Ljubljana","viri":["https://allevents.in/ljubljana/concerts","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Balkan New Year 2027","datum":"2026-12-31","ura":"22:00","prizorisce":"Square club","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"New Year's Bash","datum":"2026-12-31","ura":"22:00","prizorisce":"Menza pri koritu","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"NYE Rave","datum":"2026-12-31","ura":"23:00","prizorisce":"Klub K4","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Torulsson","datum":"2026-12-31","ura":"23:00","prizorisce":"Gala hala","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"ENDE MIT 2026","datum":"2026-12-31","ura":"23:00","prizorisce":"1912 Trnovo","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Ch0 NYE: Terranigma, Marka San, Sunneh, Amis","datum":"2026-12-31","ura":"23:59","prizorisce":"Channel Zero, AKC Metelkova mesto","kraj":"Ljubljana","viri":["https://oazis.app/evenements/ch0-nye-w-terranigma-marka-san-sunneh-amis-ljubljana","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"New Year's Šalša (Cosmic Sex)","datum":"2026-12-31","ura":"23:59","prizorisce":"Klub Gromka, AKC Metelkova","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"],"kategorija":"glasba"},
-  {"naslov":"Novoletni koncert Orkestra Slovenske filharmonije","datum":"2027-01-01","ura":"18:00","prizorisce":"Cankarjev dom, Gallusova dvorana","kraj":"Ljubljana","viri":["https://filharmonija.si/en/koncert/new-years-concert/","https://cd-cc.si/en"],"kategorija":"glasba"},
-  {"naslov":"Queen Sensation","datum":"2027-01-01","ura":"19:00","prizorisce":"Kongresni trg","kraj":"Ljubljana","viri":["https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu"],"kategorija":"glasba"},
-  {"naslov":"Carina / Anonimus / Neki mladci brez imena","datum":"2027-01-01","ura":"21:30","prizorisce":"Menza pri koritu","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/dogodek/carina-anonimus-neki-mladci-brez-imena/"],"kategorija":"glasba"},
-  {"naslov":"DJ Vlad","datum":"2027-01-01","ura":"22:00","prizorisce":"Gala hala","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Novoletni koncert Orkestra Slovenske filharmonije","datum":"2027-01-02","ura":"19:00","prizorisce":"Cankarjev dom","kraj":"Ljubljana","viri":["https://www.cd-cc.si/"],"kategorija":"glasba"},
-  {"naslov":"Jazz Club Ljubljanski grad: Slavko Ivančić","datum":"2027-01-02","ura":"20:00","prizorisce":"Ljubljanski grad, Skalna dvorana","kraj":"Ljubljana","viri":["https://www.ljubljanskigrad.si/sl/dogodki/jazz-club-ljubljanski-grad/","https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Green Idiot - Green Day Tribute Band","datum":"2027-01-02","ura":"20:00","prizorisce":"Orto Bar","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Missa Nativitatis Domini (Orkester Nova akademija in zbor Glasbene kapele Jezuitskega kolegija)","datum":"2027-01-03","ura":"19:00","prizorisce":"Cerkev sv. Jožefa","kraj":"Ljubljana","viri":["https://nova-akademija.si/dogodki"],"kategorija":"glasba"},
-  {"naslov":"Sakralni abonma: APZ100","datum":"2027-01-04","ura":"19:30","prizorisce":"Uršulinska cerkev sv. Trojice","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Lolita & Jure Pukl - dancing for you","datum":"2027-01-05","ura":"19:30","prizorisce":"Cankarjev dom","kraj":"Ljubljana","viri":["https://cd-cc.si/en","https://allevents.in/ljubljana/concerts"],"kategorija":"glasba"},
-  {"naslov":"Gospodovo razglašenje (ženski komorni zbor Vox Annae z gosti)","datum":"2027-01-06","ura":"18:40","prizorisce":"Župnijska cerkev Mekinje","kraj":"Kamnik","viri":["https://www.domkulture.org/sl/koledar-prireditev"],"kategorija":"glasba"},
-  {"naslov":"Ljubezni čas: 27 pesmi in molitev za mir","datum":"2027-01-06","ura":"20:00","prizorisce":"Cankarjev dom, dvorana Alme Karlin","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"Candlelight: Vivaldijevi Štirje letni časi in še več","datum":"2027-01-07","ura":"18:00","prizorisce":"Grand Hotel Union Eurostars","kraj":"Ljubljana","viri":["https://feverup.com/en/ljubljana-slovenija/candlelight","https://allevents.in/ljubljana/concerts"],"kategorija":"glasba"},
-  {"naslov":"Mladi virtuozi: Kitarski duo Vitja in Maks ter Zala Zarja Mesec","datum":"2027-01-07","ura":"19:00","prizorisce":"Križanke, Viteška dvorana","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/","https://www.eventim.si/en/event/ljubljana-festival-kitarski-duo-vitja-in-maks-in-z-z-mesec-krizanke-22085526/"],"kategorija":"glasba"},
-  {"naslov":"Diskoterapija: Rekordman","datum":"2027-01-07","ura":"19:00","prizorisce":"Klub K4","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/"],"kategorija":"glasba"},
-  {"naslov":"MetalRock Academy Koncert","datum":"2027-01-07","ura":"20:00","prizorisce":"Orto Bar","kraj":"Ljubljana","viri":["https://dogodki-slovenija.si/en/events/ljubljana/concerts/"],"kategorija":"glasba"},
-  {"naslov":"Candlelight: Queen vs. ABBA","datum":"2027-01-07","ura":"20:30","prizorisce":"Grand Hotel Union Eurostars","kraj":"Ljubljana","viri":["https://feverup.com/en/ljubljana-slovenija/candlelight","https://allevents.in/ljubljana/concerts"],"kategorija":"glasba"},
-  {"naslov":"Koncert profesorjev Akademije za glasbo","datum":"2027-01-07","ura":"20:30","prizorisce":"Blunout","kraj":"Domžale","viri":["https://dogodki-slovenija.si/dogodki/domzale/"],"kategorija":"glasba"}
+  {
+    "naslov": "Slavko Ivančić (Jazz Club Ljubljanski grad)",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Ljubljanski grad, Skalna dvorana",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://oazis.app/sorties/ljubljana/janvier-2027",
+      "https://dogodki.kulturnik.si/"
+    ]
+  },
+  {
+    "naslov": "Green Idiot – Green Day Tribute Band",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Orto bar",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://oazis.app/sorties/ljubljana/janvier-2027",
+      "https://dogodki.kulturnik.si/"
+    ]
+  },
+  {
+    "naslov": "Noche de Cuba",
+    "datum": "2027-01-02",
+    "ura": "20:00",
+    "prizorisce": "Cubana Ljubljana",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Missa nativitatis Domini (Glasbena kapela Jezuitskega kolegija)",
+    "datum": "2027-01-03",
+    "ura": "19:00",
+    "prizorisce": "Ulica Janeza Pavla II. 13",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Lolita & Jure Pukl (Cankarjevi torki)",
+    "datum": "2027-01-05",
+    "ura": "19:30",
+    "prizorisce": "Cankarjev dom, Klub CD",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://cd-cc.si/en",
+      "https://www.cd-cc.si/kultura/glasba",
+      "https://oazis.app/sorties/ljubljana/janvier-2027",
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "naslov": "Fließgewässer",
+    "datum": "2027-01-05",
+    "ura": "19:00",
+    "prizorisce": "PLAC, Linhartova 43",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Sozvočja sveta: AUDITE!",
+    "datum": "2027-01-05",
+    "ura": "20:00",
+    "prizorisce": "Hostel Celica",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Koncert ženskega komornega zbora Vox Annae z gosti",
+    "datum": "2027-01-06",
+    "ura": "18:40",
+    "prizorisce": "Župnijska cerkev Marijinega vnebovzetja, Mekinje",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  },
+  {
+    "naslov": "Četrtkovi koncerti v ljubljanski stolnici",
+    "datum": "2027-01-07",
+    "ura": "17:00",
+    "prizorisce": "Stolnica sv. Nikolaja",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/"
+    ]
+  },
+  {
+    "naslov": "Candlelight: Vivaldijevi Štirje letni časi in več",
+    "datum": "2027-01-07",
+    "ura": "18:00",
+    "prizorisce": "Grand Hotel Union Eurostars",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts",
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Mladi virtuozi: Vitja & Maks (kitarski duo), Zala Zarja Mesec (harmonika)",
+    "datum": "2027-01-07",
+    "ura": "19:00",
+    "prizorisce": "Križanke, Viteška dvorana",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://oazis.app/sorties/ljubljana/janvier-2027",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "¡Uno, dos, tres... mambo! (Grex Symphoniacorum)",
+    "datum": "2027-01-07",
+    "ura": "19:30",
+    "prizorisce": "Slovenska filharmonija, Dvorana Marjana Kozine",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://filharmonija.si/en/concerts/program/?view=list"
+    ]
+  },
+  {
+    "naslov": "MetalRock Academy koncert",
+    "datum": "2027-01-07",
+    "ura": "20:00",
+    "prizorisce": "Orto bar",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki.kulturnik.si/?q=koncert",
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://karlobag.eu/en/music/metalrock-academy-students-bring-young-rock-talent-to-ljubljana-s-orto-bar-for-j-qa41d/"
+    ]
+  },
+  {
+    "naslov": "Candlelight: Queen vs. ABBA",
+    "datum": "2027-01-07",
+    "ura": "20:30",
+    "prizorisce": "Grand Hotel Union Eurostars",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts",
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Koncert profesorjev Akademije za glasbo",
+    "datum": "2027-01-07",
+    "ura": "20:30",
+    "prizorisce": "Blunout",
+    "kraj": "Domžale",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki.kulturnik.si/?q=koncert",
+      "https://dogodki-slovenija.si/dogodki/domzale/"
+    ]
+  },
+  {
+    "naslov": "JazzKlub Mezzoforte: freestyle karaoke & jam session",
+    "datum": "2027-01-07",
+    "ura": "21:00",
+    "prizorisce": "PLAC, Linhartova 43",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://oazis.app/sorties/ljubljana/janvier-2027"
+    ]
+  },
+  {
+    "naslov": "Tutti (komorni godalni orkester Akademije za glasbo, Dan Zhu)",
+    "datum": "2027-01-08",
+    "ura": "11:00",
+    "prizorisce": "Akademija za glasbo",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Candlelight: Coldplay in Imagine Dragons",
+    "datum": "2027-01-08",
+    "ura": "18:00",
+    "prizorisce": "Grand Hotel Union Eurostars",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "naslov": "Skozi Pisendlovo prizmo (Orkester Slovenske filharmonije, Shunske Sato)",
+    "datum": "2027-01-08",
+    "ura": "19:30",
+    "prizorisce": "Slovenska filharmonija, Dvorana Marjana Kozine",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://filharmonija.si/en/concerts/program/?view=list",
+      "https://filharmonija.si/en/koncert/through-the-prism-of-pisendel/"
+    ]
+  },
+  {
+    "naslov": "Januarska koncertna matineja: lars from norway, Suicide by Choice, Kresničke",
+    "datum": "2027-01-08",
+    "ura": "19:30",
+    "prizorisce": "Mladinski center Kotlovnica",
+    "kraj": "Kamnik",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.domkulture.org/sl/koledar-prireditev"
+    ]
+  },
+  {
+    "naslov": "Nemeček (HR), Plesni (SI)",
+    "datum": "2027-01-08",
+    "ura": "20:00",
+    "prizorisce": "Gala hala, Metelkova",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://balkanrock.com/kalendar/nemecek-hr-plesni-ljubljana-gala-hala-metelkova-08-01-2027/",
+      "https://oazis.app/evenements/plesni-si-nemecek-hr-gala-hala"
+    ]
+  },
+  {
+    "naslov": "Slauc in Band",
+    "datum": "2027-01-08",
+    "ura": "20:00",
+    "prizorisce": "Orto bar",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/",
+      "https://karlobag.eu/en/music/slauc-brings-original-rock-to-orto-bar-in-ljubljana-on-january-8-2027-with-tomi-13gs7/"
+    ]
+  },
+  {
+    "naslov": "Koala Voice",
+    "datum": "2027-01-08",
+    "ura": "20:00",
+    "prizorisce": "Jazz Club Ljubljanski grad",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://allevents.in/ljubljana/concerts"
+    ]
+  },
+  {
+    "naslov": "Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (družinski muzikal)",
+    "datum": "2027-01-09",
+    "ura": "17:00",
+    "prizorisce": "Cankarjev dom",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.cd-cc.si/kultura/glasba"
+    ]
+  },
+  {
+    "naslov": "38. novoletni koncert 2027",
+    "datum": "2027-01-09",
+    "ura": "17:00",
+    "prizorisce": "Cankarjev dom Vrhnika",
+    "kraj": "Vrhnika",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.mojekarte.si/si/38-novoletni-koncert-2027/vstopnice-1239088.html",
+      "https://dogodki.kulturnik.si/?q=koncert"
+    ]
+  },
+  {
+    "naslov": "38. novoletni koncert 2027",
+    "datum": "2027-01-09",
+    "ura": "20:00",
+    "prizorisce": "Cankarjev dom Vrhnika",
+    "kraj": "Vrhnika",
+    "kategorija": "glasba",
+    "viri": [
+      "https://www.mojekarte.si/si/38-novoletni-koncert-2027/vstopnice-1239087.html",
+      "https://dogodki.kulturnik.si/?q=koncert"
+    ]
+  },
+  {
+    "naslov": "Božični koncert ŽPZ Biser (Polje)",
+    "datum": "2027-01-09",
+    "ura": "19:00",
+    "prizorisce": "Ljubljana Polje",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  },
+  {
+    "naslov": "Bliss (Muse tribute)",
+    "datum": "2027-01-09",
+    "ura": "20:00",
+    "prizorisce": "Orto bar",
+    "kraj": "Ljubljana",
+    "kategorija": "glasba",
+    "viri": [
+      "https://dogodki-slovenija.si/en/events/ljubljana/concerts/"
+    ]
+  }
 ]
